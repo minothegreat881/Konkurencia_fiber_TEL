@@ -1,0 +1,645 @@
+[
+  {
+    "nr": 91,
+    "operator_name": "Fibris, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.fibris.sk",
+    "urls_tried": [
+      {"url": "https://www.fibris.sk/?q=cennik", "purpose": "pricelist", "status": "ok"},
+      {"url": "http://fibris.sk/files/cennik_internet.pdf", "purpose": "pricelist_pdf", "status": "binary_unparsable"}
+    ],
+    "region": "Liptov (Liptovský Mikuláš, Liptovský Hrádok, Pribylina, Vavrišovo, Kráľova Lehota, Hybe, Jamník, Podtúreň)",
+    "owner_group": "independent",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Provider on Liptov since 2004; offers FTTB fiber, wireless and business packages; bez FUP; Fibris.tv zvlášť značka pre TV s archívom.",
+    "tariffs": [
+      {"tariff_name": "Fiber FTTB", "tariff_category": "internet", "price_raw": "11 €/mes.", "monthly_price_eur": 11.00, "price_notes": "", "vat_included": true, "speed_raw": "100/100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 100, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["50 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTB", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Fiber FTTB 100/100 Mbps 11 € 50 SMS, TV na 14dní"},
+      {"tariff_name": "Fiber Start", "tariff_category": "internet", "price_raw": "13 €/mes.", "monthly_price_eur": 13.00, "price_notes": "", "vat_included": true, "speed_raw": "300/100 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 100, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["50 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Fiber Start 300/100 Mbps 13 €"},
+      {"tariff_name": "Fiber Fast", "tariff_category": "internet", "price_raw": "15 €/mes.", "monthly_price_eur": 15.00, "price_notes": "", "vat_included": true, "speed_raw": "600/100 Mbps", "speed_down_mbps": 600, "speed_up_mbps": 100, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["100 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Fiber Fast 600/100 Mbps 15 €"},
+      {"tariff_name": "Fiber Exclusive", "tariff_category": "internet", "price_raw": "19 €/mes.", "monthly_price_eur": 19.00, "price_notes": "", "vat_included": true, "speed_raw": "1000/100 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 100, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["100 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Fiber Exclusive 1000/100 Mbps 19 €"},
+      {"tariff_name": "Wireless Standard", "tariff_category": "internet", "price_raw": "11 €/mes.", "monthly_price_eur": 11.00, "price_notes": "", "vat_included": true, "speed_raw": "12/5 Mbps", "speed_down_mbps": 12, "speed_up_mbps": 5, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["50 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Standard 12/5 Mbps 11 €"},
+      {"tariff_name": "Wireless Grand", "tariff_category": "internet", "price_raw": "19 €/mes.", "monthly_price_eur": 19.00, "price_notes": "", "vat_included": true, "speed_raw": "150/100 Mbps", "speed_down_mbps": 150, "speed_up_mbps": 100, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["100 SMS", "TV na 14dní"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://www.fibris.sk/?q=cennik", "source_type": "official_pricelist", "raw_excerpt": "Grand 150/100 Mbps 19 €"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 92,
+    "operator_name": "LEVONET, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.levonet.sk",
+    "urls_tried": [
+      {"url": "https://www.levonet.sk/opticky-internet/standard/", "purpose": "pricelist", "status": "ok"},
+      {"url": "https://www.levonet.sk/wp-content/uploads/2024/12/LEVONET_VLAN-CENNIK-TEATRO-01.01.2025.pdf", "purpose": "pricelist_pdf", "status": "binary_unparsable"}
+    ],
+    "region": "Levoča a okolie (Spiš); súvisiace siete V-Lan, Steelnet",
+    "owner_group": "TeatrO (značka; Levonet je lokálny operátor pod značkou TeatrO)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Značka Teatro od Levonetu; ponúka internet, IPTV, VoIP; cenník platný od 1.1.2025",
+    "tariffs": [
+      {"tariff_name": "Optik Basic", "tariff_category": "internet", "price_raw": "11,17 €/mes.", "monthly_price_eur": 11.17, "price_notes": "", "vat_included": true, "speed_raw": "20 Mbps down", "speed_down_mbps": 20, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Zriadenie 0€ pri 24M viazanosti, 49€ pri 12M, 99€ bez viazanosti", "technology": "FTTH", "source_url": "https://www.levonet.sk/opticky-internet/standard/", "source_type": "official_pricelist", "raw_excerpt": "Basic 20 Mbps 11,17 €"},
+      {"tariff_name": "Optik Standard", "tariff_category": "internet", "price_raw": "15,27 €/mes.", "monthly_price_eur": 15.27, "price_notes": "", "vat_included": true, "speed_raw": "60/10 Mbps", "speed_down_mbps": 60, "speed_up_mbps": 10, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.levonet.sk/opticky-internet/standard/", "source_type": "official_pricelist", "raw_excerpt": "Standard 60/10 Mbps 15,27 €"},
+      {"tariff_name": "Optik Rapid", "tariff_category": "internet", "price_raw": "17,32 €/mes.", "monthly_price_eur": 17.32, "price_notes": "", "vat_included": true, "speed_raw": "100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.levonet.sk/opticky-internet/standard/", "source_type": "official_pricelist", "raw_excerpt": "Rapid 100 Mbps 17,32 €"},
+      {"tariff_name": "Optik Giga", "tariff_category": "internet", "price_raw": "21,42 €/mes.", "monthly_price_eur": 21.42, "price_notes": "", "vat_included": true, "speed_raw": "1000 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.levonet.sk/opticky-internet/standard/", "source_type": "official_pricelist", "raw_excerpt": "Giga 1000 Mbps 21,42 €"}
+    ],
+    "bundles": [
+      {"bundle_name": "Standard + Základná TV", "monthly_price_eur": 21.42, "components": ["Optik Standard 60/10", "Základná TV 70 kanálov"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.levonet.sk/opticky-internet/standard/", "raw_excerpt": "Standard 60/10 Mbps + Základná TV (70 kanálov) 21,42 € mesačne, zľava 1,95 €"},
+      {"bundle_name": "Standard + Ideálna TV", "monthly_price_eur": 26.54, "components": ["Optik Standard 60/10", "Ideálna TV"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.levonet.sk/opticky-internet/standard/", "raw_excerpt": "Standard + Ideálna TV 26,54 €"},
+      {"bundle_name": "Standard + Skvelá TV", "monthly_price_eur": 31.67, "components": ["Optik Standard 60/10", "Skvelá TV"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.levonet.sk/opticky-internet/standard/", "raw_excerpt": "Standard + Skvelá TV 31,67 €"}
+    ]
+  },
+  {
+    "nr": 93,
+    "operator_name": "M.S.Profi OPTINET",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://msprofi.sk",
+    "urls_tried": [
+      {"url": "https://msprofi.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.msprofi.sk/index.php/cennik", "purpose": "pricelist", "status": "404"}
+    ],
+    "region": "Východné Slovensko (medzi Košicami a Prešovom: Brestov, Budimír, Drienov, Kráľovce, Suchá Dolina, Bzenov, Lemešany, Ličartovce, Nová Polhora, Miklušovce, Ľubovec, Obišovce, Ploské, Šarišské Bohdanovce, Varhaňovce, Sedlice)",
+    "owner_group": "M.S.Profi skupina (M.S.Profi s.r.o., M.S.Profi INTERNET s.r.o., M.S.Profi FiberNet s.r.o., M.S.Profi net s.r.o.)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Značka OPTINET spoločná s M.S.Profi — optická sieť + 5.8 GHz rádio; cenník verejne nedostupný na webe, zverejnené len 'TV ZADARMO' slogan a '9.90€/mes.' štart",
+    "tariffs": [
+      {"tariff_name": "OPTINET (presný balík nešpecifikovaný)", "tariff_category": "internet", "price_raw": "N/A (cenník nie verejný)", "monthly_price_eur": null, "price_notes": "Cenník uvedený len formulárom; reklama: TV ZADARMO", "vat_included": null, "speed_raw": "N/A", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "N/A", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["IP TV ZADARMO v akcii"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH + 5.8 GHz fixed wireless", "source_url": "https://msprofi.sk/", "source_type": "homepage", "raw_excerpt": "Najrýchlejší optický internet a televízia ZADARMO. Kontakt obchod@msprofi.sk, +421 911 765 824"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 94,
+    "operator_name": "RKnet, s. r. o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.rknet.sk",
+    "urls_tried": [
+      {"url": "https://www.rknet.sk/cennik-sluzieb/", "purpose": "pricelist", "status": "ok"},
+      {"url": "https://www.rknet.sk/domacnost/ruzomberok/baliky/", "purpose": "packages", "status": "locality_locked"}
+    ],
+    "region": "Ružomberok a okolie",
+    "owner_group": "independent",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Internet ŠTANDARD do 500 Mbit; balík 3 v 1 (Internet + TV ZÁKLAD 49 programov + Telefónia) 13,79 €/mes. pri 1-ročnej viazanosti (165,48 € ročne); TV 80 programov 5,54 €; kompletné balíky viazané na lokalitu; ročná platba dáva zľavu (Internet 8,27 €).",
+    "tariffs": [
+      {"tariff_name": "Internet (ročná platba)", "tariff_category": "internet", "price_raw": "8,27 €/mes. pri ročnej platbe", "monthly_price_eur": 8.27, "price_notes": "8,27 € pri ročnej platbe", "vat_included": true, "speed_raw": "do 500 Mbit/s", "speed_down_mbps": 500, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Ročná platba", "technology": "FTTH", "source_url": "https://www.rknet.sk/cennik-sluzieb/", "source_type": "official_pricelist", "raw_excerpt": "Internet 8.27 €/mes. ročne, Televízia s 80 programami 5.54 €"},
+      {"tariff_name": "Televízia 80 programov", "tariff_category": "tv_only", "price_raw": "5,54 €/mes.", "monthly_price_eur": 5.54, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["80 TV programov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://www.rknet.sk/cennik-sluzieb/", "source_type": "official_pricelist", "raw_excerpt": "Televízia s 80 programami 5.54 €"}
+    ],
+    "bundles": [
+      {"bundle_name": "Balík 3 v 1 (Internet + TV ZÁKLAD + Telefónia)", "monthly_price_eur": 13.79, "components": ["Internet ŠTANDARD do 500 Mbit", "TV ZÁKLAD (49 programov)", "Telefónia"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.rknet.sk/domacnost/ruzomberok/baliky/", "raw_excerpt": "Balík 3 v 1: Internet ŠTANDARD + TV ZÁKLAD 49 programov + Telefónia; 13,79 €/mes. pri 12M viazanosti (165,48 € ročne)"}
+    ]
+  },
+  {
+    "nr": 95,
+    "operator_name": "Fiberlan s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.fiberlan.sk",
+    "urls_tried": [
+      {"url": "https://www.fiberlan.sk/", "purpose": "homepage", "status": "under_reconstruction"}
+    ],
+    "region": "Slovensko (bližšie nešpecifikované; FTTB siete)",
+    "owner_group": "independent",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Web v rekonštrukcii; zverejnený len štart cena 10 €/mes. neobmedzený internet. FTTB technológia, upload/download 1:1.",
+    "tariffs": [
+      {"tariff_name": "Neobmedzený internet (základný)", "tariff_category": "internet", "price_raw": "10 €/mes.", "monthly_price_eur": 10.00, "price_notes": "Web v rekonštrukcii; jediná zverejnená cena", "vat_included": null, "speed_raw": "N/A (nezverejnená)", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTB", "source_url": "https://www.fiberlan.sk/", "source_type": "homepage", "raw_excerpt": "NEOBMEDZENÝ INTERNET 10 € / fiberlan@fiberlan.sk / 0940 818 626"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 96,
+    "operator_name": "SihotNET s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.sihot.net",
+    "urls_tried": [
+      {"url": "https://www.sihot.net/cenniky-sluzieb/", "purpose": "pricelist", "status": "ok_prices_not_listed"}
+    ],
+    "region": "Liptovský Mikuláš a okolie (vrátane Dvorníky)",
+    "owner_group": "independent",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Stránka uvádza názvy taríf (START, MAX, MEGA, ULTRA, Doma, DOMAplus) a rýchlosti, ale neuvádza ceny v EUR — odkazuje na PDF dokumenty. STB prenájom 48 € jednorazovo + 1,92 €/mes. Cenník platný od 1.6.2025.",
+    "tariffs": [
+      {"tariff_name": "START (GPON Dvorníky)", "tariff_category": "internet", "price_raw": "N/A (nešpecifikované na webe)", "monthly_price_eur": null, "price_notes": "Cena len v linkovanom PDF", "vat_included": null, "speed_raw": "30/5 Mbps", "speed_down_mbps": 30, "speed_up_mbps": 5, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "GPON", "source_url": "https://www.sihot.net/cenniky-sluzieb/", "source_type": "official_pricelist", "raw_excerpt": "START 30/5 Mbps"},
+      {"tariff_name": "MAX (GPON)", "tariff_category": "internet", "price_raw": "N/A", "monthly_price_eur": null, "price_notes": "", "vat_included": null, "speed_raw": "100/10 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 10, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "GPON", "source_url": "https://www.sihot.net/cenniky-sluzieb/", "source_type": "official_pricelist", "raw_excerpt": "MAX 100/10 Mbps"},
+      {"tariff_name": "ULTRA (GPON)", "tariff_category": "internet", "price_raw": "N/A", "monthly_price_eur": null, "price_notes": "", "vat_included": null, "speed_raw": "550/55 Mbps", "speed_down_mbps": 550, "speed_up_mbps": 55, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "GPON", "source_url": "https://www.sihot.net/cenniky-sluzieb/", "source_type": "official_pricelist", "raw_excerpt": "ULTRA 550/55 Mbps"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 97,
+    "operator_name": "Gemernet s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.gemernet.sk",
+    "urls_tried": [
+      {"url": "https://www.gemernet.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.gemernet.sk/pdf/G-net_cennik_2025_04.pdf", "purpose": "pricelist_pdf", "status": "binary_unparsable"}
+    ],
+    "region": "južné stredné Slovensko (Rimavská Seč, Gemer, Rožňava, >100 obcí); skupina zahŕňa Regiotel Gemer, Regiotel Rimava, G-net, OZ Rozvoj Južného Gemera",
+    "owner_group": "Regiotel / G-net skupina",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Cenník od 13,24 €/mes. s DPH; konektivita 5–1000 Mbit/s; balíček Regiomax DUO 100 za 13,99 € (100/20), DUO 1000 za 20,99 € (1000/100). Cenník primárne v PDF.",
+    "tariffs": [
+      {"tariff_name": "Regiomax DUO 100", "tariff_category": "bundle", "price_raw": "13,99 €/mes.", "monthly_price_eur": 13.99, "price_notes": "Sadzba pri výbere základného TV balíka", "vat_included": true, "speed_raw": "100/20 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 20, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["MINI TV balík v cene"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.gemernet.sk/pdf/G-net_cennik_2025_04.pdf", "source_type": "official_pricelist", "raw_excerpt": "Regiomax DUO 100: 100/20 Mbit/s 13,99 €/mes."},
+      {"tariff_name": "Regiomax DUO 1000", "tariff_category": "bundle", "price_raw": "20,99 €/mes.", "monthly_price_eur": 20.99, "price_notes": "Pri min. 4 spoplatnených TV balíkoch", "vat_included": true, "speed_raw": "1000/100 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 100, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["TV balíky (min 4 základné)"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.gemernet.sk/pdf/G-net_cennik_2025_04.pdf", "source_type": "official_pricelist", "raw_excerpt": "Regiomax DUO 1000: 1000/100 Mbit/s 20,99 €/mes. s min 4 TV balíkmi"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 98,
+    "operator_name": "M.S.Profi FiberNet",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://msprofi.sk",
+    "urls_tried": [
+      {"url": "https://msprofi.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.msprofi.sk/index.php/cennik", "purpose": "pricelist", "status": "404"}
+    ],
+    "region": "východné Slovensko (Ličartovce a okolie; Brestov, Budimír, Drienov, Kráľovce, Klenov, Suchá Dolina, Bzenov, Lemešany, Mirkovce, Nová Polhora, Miklušovce, Ľubovec, Obišovce, Ploské, Šarišské Bohdanovce, Varhaňovce, Sedlice, Radatice)",
+    "owner_group": "M.S.Profi skupina (M.S.Profi FiberNet, s.r.o., IČO 53282281, zal. 12.1.2023)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Samostatná právnická osoba v rámci M.S.Profi; zdieľa web a infraštruktúru s OPTINET. Cenník verejne nie je dostupný — uvádza sa len, že 'simple price list'.",
+    "tariffs": [
+      {"tariff_name": "FiberNet (balík nešpecifikovaný)", "tariff_category": "internet", "price_raw": "N/A (cenník nie verejný)", "monthly_price_eur": null, "price_notes": "Cenník verejne nedostupný", "vat_included": null, "speed_raw": "N/A", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "N/A", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["IP TV v akcii zadarmo"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://msprofi.sk/", "source_type": "homepage", "raw_excerpt": "M.S.Profi FiberNet — spoločný web msprofi.sk; cenník odkaz 404"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 99,
+    "operator_name": "Televízne káblové rozvody, s.r.o. Humenné",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.tkrhumenne.sk",
+    "urls_tried": [
+      {"url": "https://www.tkrhumenne.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.tkrhumenne.sk/wp-content/uploads/2025/04/tarifa-1-2025.pdf", "purpose": "tariff_pdf", "status": "binary_unparsable"}
+    ],
+    "region": "Humenné",
+    "owner_group": "Mestská organizácia Humenné (mesto Humenné)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Mestská káblová spoločnosť od 1997; základný TV balíček od 4,30 €/mes. Cenník primárne v PDF (tarifa-1-2025). Optický internet Home do 500/50 Mbps; Business 500/500 Mbps.",
+    "tariffs": [
+      {"tariff_name": "Základný TV balíček", "tariff_category": "tv_only", "price_raw": "od 4,30 €/mes.", "monthly_price_eur": 4.30, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "kabel", "source_url": "https://www.tkrhumenne.sk/", "source_type": "homepage", "raw_excerpt": "Základný televízny balíček už od 4,30 €"},
+      {"tariff_name": "Optický internet Home 500/50", "tariff_category": "internet", "price_raw": "N/A (PDF)", "monthly_price_eur": null, "price_notes": "Cena len v PDF tarife", "vat_included": null, "speed_raw": "500/50 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 50, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.tkrhumenne.sk/wp-content/uploads/2025/04/tarifa-1-2025.pdf", "source_type": "official_pricelist", "raw_excerpt": "Optický internet Home max. 500/50 Mb/s"},
+      {"tariff_name": "Optický internet Business 500/500", "tariff_category": "internet", "price_raw": "N/A (PDF)", "monthly_price_eur": null, "price_notes": "Cena len v PDF", "vat_included": null, "speed_raw": "500/500 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 500, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.tkrhumenne.sk/wp-content/uploads/2025/04/tarifa-1-2025.pdf", "source_type": "official_pricelist", "raw_excerpt": "Optický internet Business max. 500/500 Mb/s"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 100,
+    "operator_name": "3LOG s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "http://www.3log.sk",
+    "urls_tried": [
+      {"url": "http://www.3log.sk/", "purpose": "homepage", "status": "ECONNREFUSED"},
+      {"url": "https://www.bezdrotovepripojenie.sk/3log-s-r-o", "purpose": "directory", "status": "ok"}
+    ],
+    "region": "Veľké Kapušany, Michalovce, Senné a okolie",
+    "owner_group": "Ing. Eduard Maružan (3LOG s.r.o., IČO 36850942); súvisiaca entita 3LOG tech s.r.o. (IČO 46759204)",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Web 3log.sk nedostupný (ECONNREFUSED); operátor registrovaný na TELEOFF; optika + mikrovlnné spoje; kontakt shock@3log.sk, +421 908 655 779",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 101,
+    "operator_name": "GBS NET",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://www.gbs.eu.sk",
+    "urls_tried": [
+      {"url": "https://www.gbs.eu.sk/", "purpose": "homepage", "status": "ok_no_prices"}
+    ],
+    "region": "Slovensko (bližšie nešpecifikované)",
+    "owner_group": "independent",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Web uvádza: 'Cenník momentálne aktualizujeme'; TDMA dvojpolarizačná technológia. Kontakt 0908 98 98 71, gbs@gbs.eu.sk",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 102,
+    "operator_name": "Darina Švardová BST.Network",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.bst.sk",
+    "urls_tried": [
+      {"url": "https://www.bst.sk/opticky-internet/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Bernolákovo",
+    "owner_group": "Darina Švardová (OSVČ, BST.Network)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Ceny uvedené pri 24M viazanosti s ročnou platbou; flexi / 12M / 24M možnosti; setup zdarma pri 24M; TV 173 programov súčasť balíkov",
+    "tariffs": [
+      {"tariff_name": "Internet S 60", "tariff_category": "internet", "price_raw": "9,89 €/mes.", "monthly_price_eur": 9.89, "price_notes": "pri 24M viazanosti + ročnej platbe", "vat_included": true, "speed_raw": "60/20 Mbps", "speed_down_mbps": 60, "speed_up_mbps": 20, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["Zriadenie zdarma pri 24M"], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "Ročná platba + 24M viazanosť", "technology": "FTTH / wireless", "source_url": "https://www.bst.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "Internet S 60: 60/20 Mbit/s 9,89 € s 24M viazanosťou"},
+      {"tariff_name": "Internet M 400", "tariff_category": "internet", "price_raw": "12,89 €/mes.", "monthly_price_eur": 12.89, "price_notes": "pri 24M viazanosti + ročnej platbe", "vat_included": true, "speed_raw": "400/150 Mbps", "speed_down_mbps": 400, "speed_up_mbps": 150, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["Zriadenie zdarma pri 24M"], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.bst.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "Internet M 400: 400/150 Mbit/s 12,89 €"},
+      {"tariff_name": "Internet L 800", "tariff_category": "internet", "price_raw": "16,89 €/mes.", "monthly_price_eur": 16.89, "price_notes": "pri 24M viazanosti + ročnej platbe", "vat_included": true, "speed_raw": "800/300 Mbps", "speed_down_mbps": 800, "speed_up_mbps": 300, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.bst.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "Internet L 800: 800/300 Mbit/s 16,89 €"},
+      {"tariff_name": "Internet XL 1000", "tariff_category": "internet", "price_raw": "23,89 €/mes.", "monthly_price_eur": 23.89, "price_notes": "pri 24M viazanosti + ročnej platbe", "vat_included": true, "speed_raw": "1000/500 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 500, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.bst.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "Internet XL 1000: 1000/500 Mbit/s 23,89 €"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 103,
+    "operator_name": "IvankaNet s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.ivankanet.sk",
+    "urls_tried": [
+      {"url": "https://www.ivankanet.sk/cennik", "purpose": "pricelist", "status": "ok"},
+      {"url": "https://www.ivankanet.sk/nova-optika", "purpose": "bundles", "status": "ok"}
+    ],
+    "region": "Ivanka pri Dunaji a okolie",
+    "owner_group": "Slovanet, a. s. (akvizícia v 10/2019)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Od 10/2019 pod Slovanetom; pôvodne Wi-Fi operátor (od 2003, ~1000 zákazníkov); buduje FTTH/LTE. Akciovo 400 Mbit/s + TV 11€/mes., alebo combo 17€/mes. Ceny pri ročnej platbe sú nižšie.",
+    "tariffs": [
+      {"tariff_name": "Surf", "tariff_category": "internet", "price_raw": "7,70 €/mes.", "monthly_price_eur": 7.70, "price_notes": "Zriaďovací poplatok 77 €", "vat_included": true, "speed_raw": "1,7/0,7 Mbps", "speed_down_mbps": 2, "speed_up_mbps": 1, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["WiFi router v cene"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Bez/12M/24M viazanosť", "technology": "wireless", "source_url": "https://www.ivankanet.sk/cennik", "source_type": "official_pricelist", "raw_excerpt": "Surf 1,7/0,7 Mbps 7,70 € 77€ zriaďovací"},
+      {"tariff_name": "Senior", "tariff_category": "internet", "price_raw": "9,90 €/mes.", "monthly_price_eur": 9.90, "price_notes": "Len dôchodcovia, zriaďovací 55 €", "vat_included": true, "speed_raw": "3/0,5 Mbps", "speed_down_mbps": 3, "speed_up_mbps": 1, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://www.ivankanet.sk/cennik", "source_type": "official_pricelist", "raw_excerpt": "Senior 3/0,5 Mbps 9,90 €"},
+      {"tariff_name": "Mini", "tariff_category": "internet", "price_raw": "16,60 € (mesačne) / 13,80 € (ročne)", "monthly_price_eur": 16.60, "price_notes": "Zľava pri ročnej platbe 13,80 €", "vat_included": true, "speed_raw": "8/1 Mbps", "speed_down_mbps": 8, "speed_up_mbps": 1, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": 13.80, "promo_months": 12, "promo_notes": "Ročná platba", "technology": "wireless", "source_url": "https://www.ivankanet.sk/cennik", "source_type": "official_pricelist", "raw_excerpt": "Mini 8/1 Mbps 16,60 € mesačne alebo 13,80 € pri ročnej platbe"},
+      {"tariff_name": "Basic", "tariff_category": "internet", "price_raw": "19,90 € / 16,60 € (ročne)", "monthly_price_eur": 19.90, "price_notes": "Ročne 16,60 €", "vat_included": true, "speed_raw": "10/1,5 Mbps", "speed_down_mbps": 10, "speed_up_mbps": 2, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": 16.60, "promo_months": 12, "promo_notes": "Ročná platba", "technology": "wireless", "source_url": "https://www.ivankanet.sk/cennik", "source_type": "official_pricelist", "raw_excerpt": "Basic 10/1,5 Mbps 19,90 € / 16,60 € ročne"},
+      {"tariff_name": "Klasik", "tariff_category": "internet", "price_raw": "24,90 € / 20,80 € (ročne)", "monthly_price_eur": 24.90, "price_notes": "Ročne 20,80 €", "vat_included": true, "speed_raw": "12/2 Mbps", "speed_down_mbps": 12, "speed_up_mbps": 2, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": 20.80, "promo_months": 12, "promo_notes": "Ročná platba", "technology": "wireless", "source_url": "https://www.ivankanet.sk/cennik", "source_type": "official_pricelist", "raw_excerpt": "Klasik 12/2 Mbps 24,90 € / 20,80 € ročne"}
+    ],
+    "bundles": [
+      {"bundle_name": "Nová optika + TV 50 kanálov", "monthly_price_eur": 11.00, "components": ["Optik 400 Mbit/s", "TV 50 kanálov"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.ivankanet.sk/nova-optika", "raw_excerpt": "Akcia: Optika 400 Mbit/s + TV 50 kanálov za 11,00 €/mes."},
+      {"bundle_name": "Optika 1 Gbit + TV", "monthly_price_eur": 17.00, "components": ["Optik 1 Gbit/s", "TV"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.ivankanet.sk/nova-optika", "raw_excerpt": "Optický internet + TV za 17 €/mes."}
+    ]
+  },
+  {
+    "nr": 104,
+    "operator_name": "FERDINANDY, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://ferdinandy.sk",
+    "urls_tried": [
+      {"url": "https://ferdinandy.sk/", "purpose": "homepage", "status": "redirect_to_ferdonet"},
+      {"url": "https://ferdonet.sk/", "purpose": "homepage", "status": "ok_no_prices"}
+    ],
+    "region": "Revúca a okolie",
+    "owner_group": "FERDINANDY, s.r.o. (IČO 43791085, Tomášikova 1177/20, Revúca 050 01, zal. 10.11.2007). Značka Ferdonet.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Optika + 5G v Revúcej a okolí; značka Ferdonet; TV cez SledovanieTV; cenník len v klient zóne klient.ferdonet.sk alebo ferdonet.ekatalog.biz. Kontakt +421 948 753 010",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 105,
+    "operator_name": "Blue Computers s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://www.blue.sk",
+    "urls_tried": [
+      {"url": "https://www.blue.sk/cennik-sluzieb/", "purpose": "pricelist", "status": "ECONNREFUSED"},
+      {"url": "https://www.blue.sk/", "purpose": "homepage", "status": "redirect_to_Tlapnet"}
+    ],
+    "region": "Skalica, Poltár a okolie",
+    "owner_group": "Tlapnet SK, a.s. (blue.sk redirectuje na Tlapnet)",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Blue Computers s.r.o. (Športová 56 / Dr. Clementisa 54, Skalica; zal. 23.5.2004). Web redirectuje na Tlapnet SK — značka prevzatá. Historické ceny: Internet HOME od 12,99 €/mes. do 16 Mbps bez viazanosti",
+    "tariffs": [
+      {"tariff_name": "Internet HOME", "tariff_category": "internet", "price_raw": "od 12,99 €/mes.", "monthly_price_eur": 12.99, "price_notes": "Historická cena pre Skalicu", "vat_included": true, "speed_raw": "do 16 Mbps", "speed_down_mbps": 16, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "METALIC/wireless/fiber", "source_url": "https://www.blue.sk/", "source_type": "homepage_legacy", "raw_excerpt": "Internet HOME — Skalica — od 12,99 €/mes. do 16 Mbps bez viazanosti"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 106,
+    "operator_name": "Powernet",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://powernet.sk",
+    "urls_tried": [
+      {"url": "https://powernet.sk/cennik/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Pečovská Nová Ves (okolie), povodie POWERNET + POWERNET PO",
+    "owner_group": "POWERNET s.r.o. (IČO 55183867, Červenica/S 121, Pečovská Nová Ves); súvisiaca entita POWERNET PO s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Wireless + optika; ceny platné od 1.1.2025 s DPH; setup 49€; TV z IPTV add-on. FUP 1000–2000 GB na optike podľa balíka.",
+    "tariffs": [
+      {"tariff_name": "WIFI 15", "tariff_category": "internet", "price_raw": "12 €/mes.", "monthly_price_eur": 12.00, "price_notes": "", "vat_included": true, "speed_raw": "15/3 Mbit/s", "speed_down_mbps": 15, "speed_up_mbps": 3, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Setup 49€", "technology": "wireless", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "WIFI 15: 15/3 Mbit/s 12 €/mes."},
+      {"tariff_name": "WIFI 20", "tariff_category": "internet", "price_raw": "15 €/mes.", "monthly_price_eur": 15.00, "price_notes": "", "vat_included": true, "speed_raw": "20/5 Mbit/s", "speed_down_mbps": 20, "speed_up_mbps": 5, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "WIFI 20: 20/5 Mbit/s 15 €/mes."},
+      {"tariff_name": "WIFI 30", "tariff_category": "internet", "price_raw": "17 €/mes.", "monthly_price_eur": 17.00, "price_notes": "", "vat_included": true, "speed_raw": "30/8 Mbit/s", "speed_down_mbps": 30, "speed_up_mbps": 8, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "WIFI 30: 30/8 Mbit/s 17 €/mes."},
+      {"tariff_name": "OPTIK 80", "tariff_category": "internet", "price_raw": "15 €/mes.", "monthly_price_eur": 15.00, "price_notes": "", "vat_included": true, "speed_raw": "80/6 Mbit/s", "speed_down_mbps": 80, "speed_up_mbps": 6, "data_limit_raw": "FUP 1000-2000 GB", "data_limit_gb": 1000, "is_unlimited_data": false, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 80: 80/6 Mbit/s 15 €/mes."},
+      {"tariff_name": "OPTIK 300", "tariff_category": "internet", "price_raw": "17 €/mes.", "monthly_price_eur": 17.00, "price_notes": "", "vat_included": true, "speed_raw": "300/20 Mbit/s", "speed_down_mbps": 300, "speed_up_mbps": 20, "data_limit_raw": "FUP 1000-2000 GB", "data_limit_gb": 1000, "is_unlimited_data": false, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 300: 300/20 Mbit/s 17 €/mes."},
+      {"tariff_name": "OPTIK 1000", "tariff_category": "internet", "price_raw": "19 €/mes.", "monthly_price_eur": 19.00, "price_notes": "", "vat_included": true, "speed_raw": "1000/50 Mbit/s", "speed_down_mbps": 1000, "speed_up_mbps": 50, "data_limit_raw": "FUP 1000-2000 GB", "data_limit_gb": 2000, "is_unlimited_data": false, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 1000: 1000/50 Mbit/s 19 €/mes."},
+      {"tariff_name": "TV Balík M", "tariff_category": "tv_only", "price_raw": "10 €/mes.", "monthly_price_eur": 10.00, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["193 kanálov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "BALÍK M: 193 kanálov 10 €/mes."},
+      {"tariff_name": "TV Balík L", "tariff_category": "tv_only", "price_raw": "12,90 €/mes.", "monthly_price_eur": 12.90, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["214 kanálov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://powernet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "BALÍK L: 214 kanálov 12,90 €/mes."}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 107,
+    "operator_name": "M-COM NET s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.mcom.sk",
+    "urls_tried": [
+      {"url": "https://www.mcom.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.mcom.sk/opticky-internet/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Raslavice, Bardejov, Prešov, Svidník a okolie",
+    "owner_group": "M-COM NET s.r.o. (Raslavice). Značka Mcom-Net (tiež TornadoNET)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Na trhu od 2006; viac ako 130 TV staníc; optika 1000/500 Mbps max. Viazanosť 24M.",
+    "tariffs": [
+      {"tariff_name": "OPTIK 75", "tariff_category": "internet", "price_raw": "10,90 €/mes.", "monthly_price_eur": 10.90, "price_notes": "", "vat_included": true, "speed_raw": "75/25 Mbit/s", "speed_down_mbps": 75, "speed_up_mbps": 25, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.mcom.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 75: 75/25 Mbit/s 10,90 €/mes. viazanosť 24M"},
+      {"tariff_name": "OPTIK 500/300", "tariff_category": "internet", "price_raw": "12,90 €/mes.", "monthly_price_eur": 12.90, "price_notes": "Vo vybraných lokalitách", "vat_included": true, "speed_raw": "500/200 Mbit/s", "speed_down_mbps": 500, "speed_up_mbps": 200, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.mcom.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 500/300: 500/200 Mbit/s 12,90 €/mes."},
+      {"tariff_name": "OPTIK 1000/500", "tariff_category": "internet", "price_raw": "16,90 €/mes.", "monthly_price_eur": 16.90, "price_notes": "Vo vybraných lokalitách", "vat_included": true, "speed_raw": "1000/500 Mbit/s", "speed_down_mbps": 1000, "speed_up_mbps": 500, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.mcom.sk/opticky-internet/", "source_type": "official_pricelist", "raw_excerpt": "OPTIK 1000/500: 1000/500 Mbit/s 16,90 €/mes."}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 108,
+    "operator_name": "SkyLAN s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.skylan.sk",
+    "urls_tried": [
+      {"url": "https://www.skylan.sk/internet", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Partizánske, Dolné Vestennice a okolie",
+    "owner_group": "SkyLAN s.r.o. (lokálny, od 2004)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Hlavne FTTH/FTTB + WiFi v okrajových oblastiach; Tango Digitálna IP televízia; bez viazanosti; setup 1 €; 10% zľava pri ročnej platbe",
+    "tariffs": [
+      {"tariff_name": "Sky GPON Lite", "tariff_category": "internet", "price_raw": "9,90 €/mes.", "monthly_price_eur": 9.90, "price_notes": "", "vat_included": true, "speed_raw": "100/10 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 10, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "WiFi router od 1€; setup 1€", "technology": "GPON / FTTH", "source_url": "https://www.skylan.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Sky GPON Lite 100/10 Mbps 9,90 €"},
+      {"tariff_name": "Sky GPON", "tariff_category": "internet", "price_raw": "16,90 €/mes.", "monthly_price_eur": 16.90, "price_notes": "", "vat_included": true, "speed_raw": "1000/100 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 100, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["Možnosť TV add-on 1€"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "GPON / FTTH", "source_url": "https://www.skylan.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Sky GPON 1000/100 Mbps 16,90 €"},
+      {"tariff_name": "Sky GPON BUSINESS", "tariff_category": "internet", "price_raw": "29,90 €/mes.", "monthly_price_eur": 29.90, "price_notes": "", "vat_included": true, "speed_raw": "1000/300 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 300, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["TV add-on 1€"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "GPON / FTTH", "source_url": "https://www.skylan.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Sky GPON BUSINESS 1000/300 Mbps 29,90 €"},
+      {"tariff_name": "Sky WIFI Lite", "tariff_category": "internet", "price_raw": "11,90 €/mes.", "monthly_price_eur": 11.90, "price_notes": "", "vat_included": true, "speed_raw": "8/2 Mbps", "speed_down_mbps": 8, "speed_up_mbps": 2, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "NanoStation od 20€", "technology": "wireless 5GHz", "source_url": "https://www.skylan.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Sky WIFI Lite 8/2 Mbps 11,90 €"},
+      {"tariff_name": "Sky WIFI", "tariff_category": "internet", "price_raw": "16,90 €/mes.", "monthly_price_eur": 16.90, "price_notes": "", "vat_included": true, "speed_raw": "15/5 Mbps", "speed_down_mbps": 15, "speed_up_mbps": 5, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["Verejná IP v cene"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless 5GHz", "source_url": "https://www.skylan.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Sky WIFI 15/5 Mbps 16,90 €"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 109,
+    "operator_name": "belasaNET s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.belasanet.sk",
+    "urls_tried": [
+      {"url": "https://www.belasanet.sk/index.php/baliky", "purpose": "bundles", "status": "redirect_to_belasanet.com"},
+      {"url": "https://belasanet.com/online/index.php/internet", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Moldava nad Bodvou, Turňa nad Bodvou, Drienovec, Mokrance, Zádiel, Dvorníky, Hrhov, Háj, Budulov, Janík, Žarnov (južný Spiš)",
+    "owner_group": "belasaNET s.r.o. (IČO 45487626)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Cenník platný od 1.2.2026 s DPH; viacero taríf podľa lokality: FiberX (Moldava+), FiberX Žarnov, Fiber (Háj/Zádiel), NEXUS/VIA (wireless). Servisný poplatok 2,97 €/mes., dualband router 1,95 €/mes.",
+    "tariffs": [
+      {"tariff_name": "FiberX 200 (Moldava a okolie, 24M)", "tariff_category": "internet", "price_raw": "13,22 €/mes.", "monthly_price_eur": 13.22, "price_notes": "pri 24M viazanosti", "vat_included": true, "speed_raw": "do 150/50 Mbit/s", "speed_down_mbps": 150, "speed_up_mbps": 50, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "Bez viazanosti +1,13 €", "technology": "FTTH", "source_url": "https://belasanet.com/online/index.php/internet", "source_type": "official_pricelist", "raw_excerpt": "FiberX 200: rýchlosť až 150 Mbit/s 13,22 €/mes. 24M"},
+      {"tariff_name": "FiberX 1000 (Moldava a okolie, 24M)", "tariff_category": "internet", "price_raw": "18,35 €/mes.", "monthly_price_eur": 18.35, "price_notes": "pri 24M viazanosti", "vat_included": true, "speed_raw": "1000/300 Mbit/s", "speed_down_mbps": 1000, "speed_up_mbps": 300, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "Bez viazanosti 19,47 €", "technology": "FTTH", "source_url": "https://belasanet.com/online/index.php/internet", "source_type": "official_pricelist", "raw_excerpt": "FiberX 1000: 1000/300 Mbit/s 18,35 €"},
+      {"tariff_name": "FiberX 2000", "tariff_category": "internet", "price_raw": "23,47 €/mes.", "monthly_price_eur": 23.47, "price_notes": "pri 24M", "vat_included": true, "speed_raw": "2000/500 Mbit/s", "speed_down_mbps": 2000, "speed_up_mbps": 500, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://belasanet.com/online/index.php/internet", "source_type": "official_pricelist", "raw_excerpt": "FiberX 2000: 2000/500 Mbit/s 23,47 €"},
+      {"tariff_name": "Fiber 35 (Háj, Zádiel)", "tariff_category": "internet", "price_raw": "13,22 €/mes.", "monthly_price_eur": 13.22, "price_notes": "pri 24M", "vat_included": true, "speed_raw": "35/5 Mbit/s", "speed_down_mbps": 35, "speed_up_mbps": 5, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://belasanet.com/online/index.php/internet", "source_type": "official_pricelist", "raw_excerpt": "Fiber 35: 35/5 Mbit/s 13,22 €"},
+      {"tariff_name": "VIA 100 (wireless 24M)", "tariff_category": "internet", "price_raw": "13,22 €/mes.", "monthly_price_eur": 13.22, "price_notes": "24M", "vat_included": true, "speed_raw": "100/10 Mbit/s", "speed_down_mbps": 100, "speed_up_mbps": 10, "data_limit_raw": "bez FUP", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless 5GHz", "source_url": "https://belasanet.com/online/index.php/internet", "source_type": "official_pricelist", "raw_excerpt": "VIA 100: 100/10 Mbit/s 13,22 €"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 110,
+    "operator_name": "M - TEC PLUS, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://mtecplus.sk",
+    "urls_tried": [
+      {"url": "https://mtecplus.sk/ukazka-strany/cennik/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Šahy (SNP 21, 93601)",
+    "owner_group": "M - TEC PLUS s.r.o. (IČO 44743947, od 2.6.2009). Značka TeatrO Šahy.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Od 2007 (pôvodne M-TEC); značka TeatrO Šahy; ~2000 pripojení; cenník platný od 1.2.2025. TV bundle",
+    "tariffs": [
+      {"tariff_name": "TeatrO Optický Internet S", "tariff_category": "internet", "price_raw": "10,90 €/mes.", "monthly_price_eur": 10.90, "price_notes": "Platný od 1.2.2025", "vat_included": true, "speed_raw": "20/5 Mbps", "speed_down_mbps": 20, "speed_up_mbps": 5, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "TeatrO Optický Internet S 20/5 10,90 €"},
+      {"tariff_name": "TeatrO Optický Internet M", "tariff_category": "internet", "price_raw": "14,80 €/mes.", "monthly_price_eur": 14.80, "price_notes": "", "vat_included": true, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "TeatrO Optický Internet M 100/50 14,80 €"},
+      {"tariff_name": "TeatrO Optický Internet L", "tariff_category": "internet", "price_raw": "16,90 €/mes.", "monthly_price_eur": 16.90, "price_notes": "", "vat_included": true, "speed_raw": "500/150 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 150, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "TeatrO Optický Internet L 500/150 16,90 €"},
+      {"tariff_name": "TeatrO Optický Internet XL", "tariff_category": "internet", "price_raw": "20,00 €/mes.", "monthly_price_eur": 20.00, "price_notes": "", "vat_included": true, "speed_raw": "1000/300 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 300, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "TeatrO Optický Internet XL 1000/300 20,00 €"},
+      {"tariff_name": "Základná TeatrO TV", "tariff_category": "tv_only", "price_raw": "12,00 €/mes.", "monthly_price_eur": 12.00, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["100+ kanálov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "Základná TeatrO TV 100+ kanálov 12,00 €"},
+      {"tariff_name": "Ideálna TeatrO TV", "tariff_category": "tv_only", "price_raw": "17,00 €/mes.", "monthly_price_eur": 17.00, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["140+ kanálov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "Ideálna TeatrO TV 140+ 17,00 €"},
+      {"tariff_name": "Skvelá TeatrO TV", "tariff_category": "tv_only", "price_raw": "22,00 €/mes.", "monthly_price_eur": 22.00, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["170+ kanálov"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "source_type": "official_pricelist", "raw_excerpt": "Skvelá TeatrO TV 170+ 22,00 €"}
+    ],
+    "bundles": [
+      {"bundle_name": "Internet + TV combo", "monthly_price_eur": 22.00, "components": ["Optický Internet (rôzne úrovne)", "Základná TV"], "includes_tv": true, "includes_mobile": false, "source_url": "https://mtecplus.sk/ukazka-strany/cennik/", "raw_excerpt": "Combo balíky od 22,00 € do 39,00 €/mes."}
+    ]
+  },
+  {
+    "nr": 111,
+    "operator_name": "3o media, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.3omedia.sk",
+    "urls_tried": [
+      {"url": "https://www.3omedia.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.3omedia.sk/portal/page.php?id=10", "purpose": "services_nizna", "status": "ok"}
+    ],
+    "region": "Orava (Nižná a okolie)",
+    "owner_group": "3o media, s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Optický internet, DVB-C TV + IPTV s archívom; Internet+TV od 19,90 €/mes.; v Nižnej: 20/5 coax 16,90 €, 30/30 optika 17,90 €; DVB-C od 9,70 €; IPTV od 8,70 €",
+    "tariffs": [
+      {"tariff_name": "Internet (coax) Nižná", "tariff_category": "internet", "price_raw": "16,90 €/mes.", "monthly_price_eur": 16.90, "price_notes": "V obci Nižná", "vat_included": true, "speed_raw": "20/5 Mbit", "speed_down_mbps": 20, "speed_up_mbps": 5, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "DOCSIS/METALIC", "source_url": "https://www.3omedia.sk/portal/page.php?id=10", "source_type": "official_pricelist", "raw_excerpt": "20/5 Mbit coax 16,90 €"},
+      {"tariff_name": "Internet (optika) Nižná", "tariff_category": "internet", "price_raw": "17,90 €/mes.", "monthly_price_eur": 17.90, "price_notes": "V obci Nižná", "vat_included": true, "speed_raw": "30/30 Mbit", "speed_down_mbps": 30, "speed_up_mbps": 30, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.3omedia.sk/portal/page.php?id=10", "source_type": "official_pricelist", "raw_excerpt": "30/30 Mbit optika 17,90 €"},
+      {"tariff_name": "DVB-C Štart TV", "tariff_category": "tv_only", "price_raw": "od 9,70 €/mes.", "monthly_price_eur": 9.70, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["DVB-C Štart"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "DVB-C", "source_url": "https://www.3omedia.sk/", "source_type": "homepage", "raw_excerpt": "DVB-C od 9,70 €/mes."},
+      {"tariff_name": "IPTV s archívom", "tariff_category": "tv_only", "price_raw": "od 8,70 €/mes.", "monthly_price_eur": 8.70, "price_notes": "", "vat_included": true, "speed_raw": "", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": true, "includes_mobile": false, "includes_calls": false, "included_services": ["Archív 7 dní+", "Mobil + TV + web"], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "IPTV", "source_url": "https://www.3omedia.sk/", "source_type": "homepage", "raw_excerpt": "IPTV + Archív od 8,70 €/mes."}
+    ],
+    "bundles": [
+      {"bundle_name": "Internet + TV", "monthly_price_eur": 19.90, "components": ["Internet", "TV"], "includes_tv": true, "includes_mobile": false, "source_url": "https://www.3omedia.sk/", "raw_excerpt": "Internet + TV od 19,90 €/mes."}
+    ]
+  },
+  {
+    "nr": 112,
+    "operator_name": "sasnet s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.sasnet.sk",
+    "urls_tried": [
+      {"url": "https://www.sasnet.sk/", "purpose": "homepage", "status": "ok_no_prices"},
+      {"url": "https://www.sasnet.sk/cennik/", "purpose": "pricelist", "status": "ok_prices_in_images"}
+    ],
+    "region": "Banská Bystrica – Sásová (Javornícka 15, 97411)",
+    "owner_group": "sasnet s.r.o.",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Cenník zverejnený len formou obrázkov (Ceny pre bytové domy, rodinné domy) — texty nečitateľné pre scraper; zmienená suma 11,62 €. Ceny platné od 1.3.2016 (zastaralé).",
+    "tariffs": [
+      {"tariff_name": "Internet (bytové domy)", "tariff_category": "internet", "price_raw": "11,62 € (spomenuté v obrázku)", "monthly_price_eur": 11.62, "price_notes": "Ceny v obrázkoch; detaily nečitateľné", "vat_included": null, "speed_raw": "N/A", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "N/A", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Ceny platné od 1.3.2016", "technology": "METALIC/FTTH", "source_url": "https://www.sasnet.sk/cennik/", "source_type": "official_pricelist", "raw_excerpt": "11,62 eur uvedené v obrázku cenníka"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 113,
+    "operator_name": "KOMNET, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.komnet.sk",
+    "urls_tried": [
+      {"url": "https://www.komnet.sk/internet/cennik/", "purpose": "pricelist", "status": "ok_prices_not_visible"}
+    ],
+    "region": "Nitra, Nové Zámky, Levice, Šaľa (wifi/wireless)",
+    "owner_group": "KOMNET, s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Bez dlhodobých viazanosti; od 16€/mes. verejná IP zdarma. Aktivácia nového balíka 20€; setup od 40€; WiFi rekonf. 10€; sťahovanie 10€+doprava. Internet od 6€/mes. (nejasná rýchlosť); 10 Mbps za 10€. Cenník platný od 1.6.2022 — nekompletne uvedený na webe.",
+    "tariffs": [
+      {"tariff_name": "Internet 10 Mbps", "tariff_category": "internet", "price_raw": "10 €/mes.", "monthly_price_eur": 10.00, "price_notes": "Zverejnené referenčne", "vat_included": true, "speed_raw": "10 Mbps", "speed_down_mbps": 10, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Bez viazanosti", "technology": "wireless", "source_url": "https://www.komnet.sk/internet/cennik/", "source_type": "official_pricelist", "raw_excerpt": "internet od 6€, 10 Mbps za 10€"},
+      {"tariff_name": "Internet štart (základ)", "tariff_category": "internet", "price_raw": "od 6 €/mes.", "monthly_price_eur": 6.00, "price_notes": "", "vat_included": true, "speed_raw": "nešpecifikovaná", "speed_down_mbps": null, "speed_up_mbps": null, "data_limit_raw": "", "data_limit_gb": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "wireless", "source_url": "https://www.komnet.sk/internet/cennik/", "source_type": "official_pricelist", "raw_excerpt": "internet od 6 €/mes."}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 114,
+    "operator_name": "RANSYSTEMS, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://gbely.net",
+    "urls_tried": [
+      {"url": "https://gbely.net/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.gbely.net/internet-domacnosti-optika.html", "purpose": "pricelist_optika", "status": "404"}
+    ],
+    "region": "Gbely, Brodské, Štefanov, Unín, Radimov, Smolinské, Petrova Ves, Adamov (rekr.)",
+    "owner_group": "RANSYSTEMS, s.r.o. (IČO 36268674, Štefánikova 378/31, 908 45 Gbely). Značka Gbelynet.",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Optika 100/300/800 Mbit/s; zriadenie bez viazanosti 150€; Plus balík 6,15 €/mes.; 10% zľava po 3 rokoch; 2–10% zľava pri 3/12M predplatbe.",
+    "tariffs": [
+      {"tariff_name": "Plus balík (upgrade)", "tariff_category": "internet", "price_raw": "6,15 €/mes.", "monthly_price_eur": 6.15, "price_notes": "doplnkový poplatok za upgrade", "vat_included": true, "speed_raw": "navýšená rýchlosť 200+/100+ Mbit/s", "speed_down_mbps": 200, "speed_up_mbps": 100, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "Zriadenie 150€ bez viazanosti; zľava 10% po 3 rokoch", "technology": "FTTH", "source_url": "https://gbely.net/", "source_type": "homepage", "raw_excerpt": "Plus balík 6,15 €/mes. +200/+100 Mbit/s"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 115,
+    "operator_name": "Galaxy media s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_website",
+    "website_url": "",
+    "urls_tried": [
+      {"url": "https://galaxymedia.sk", "purpose": "homepage", "status": "not_found"},
+      {"url": "https://www.foaf.sk/firmy", "purpose": "directory", "status": "ok"}
+    ],
+    "region": "Slovensko (bližšie nešpecifikované)",
+    "owner_group": "Galaxy Media s.r.o. (zal. 21.12.2013)",
+    "has_tv_service": null,
+    "has_mobile_service": false,
+    "notes": "Primárna aktivita uvedená ako 'sprostredkovanie obchodu s rôznym tovarom'; ako ISP registrovaný u regulátora ale verejná webstránka nenájdená cez search engine. Žiadna verejná cenová ponuka.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 116,
+    "operator_name": "M A R T I C O, spol. s r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.martico.sk",
+    "urls_tried": [
+      {"url": "https://www.martico.sk/internet", "purpose": "pricelist", "status": "500"},
+      {"url": "https://www.martico.sk/files/tarifa_cennik_sluzieb_internet_ftth_01_05_2021.pdf", "purpose": "pricelist_pdf_old", "status": "binary_unparsable"},
+      {"url": "https://www.marticonet.sk/files/tarifa_cennik_sluzieb_internet_01_07_2025.pdf", "purpose": "pricelist_pdf_current", "status": "tls_cert_error"}
+    ],
+    "region": "Martin (Východná 14, 036 01) a okolie",
+    "owner_group": "MARTICO, s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Poskytuje internet + digitálnu TV + multi-balíky; Premium Giga do 1000 Mbit/s; v optike vybrané lokality. Cenník v PDF platný od 1.7.2025. Skupina zdieľa web martico.sk + marticonet.sk (TLS certifikát problém).",
+    "tariffs": [
+      {"tariff_name": "Premium Giga (max balík)", "tariff_category": "internet", "price_raw": "N/A (PDF)", "monthly_price_eur": null, "price_notes": "Cena len v PDF tarife 01.07.2025", "vat_included": null, "speed_raw": "do 1000 Mbit/s", "speed_down_mbps": 1000, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.marticonet.sk/files/tarifa_cennik_sluzieb_internet_01_07_2025.pdf", "source_type": "official_pricelist", "raw_excerpt": "Premium Giga do 1000 Mbit/s (vybrané lokality)"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 117,
+    "operator_name": "BELNET SNINA, s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.belnet.sk",
+    "urls_tried": [
+      {"url": "https://bela.belnet.sk/", "purpose": "homepage", "status": "ok"}
+    ],
+    "region": "Snina, Belá nad Cirochou, Humenné, Čukalovce, Dlhé nad Cirochou, Hostovice, Modra nad Cirochou, Pčoliné, Stakčín, Stakčínska Roztoka, Zemplínske Hámre",
+    "owner_group": "BELNET SNINA, s.r.o. (IČO 36496421, Strojárska 3998, 069 01 Snina)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Lokálny operátor — LIR; ponúka internet od 100 Mbit/s za 12,18 €/mes.; VoIP s regionálnou predvoľbou 057/123456. Cenník kompletný nezverejnený.",
+    "tariffs": [
+      {"tariff_name": "Internet 100 Mbit/s", "tariff_category": "internet", "price_raw": "12,18 €/mes.", "monthly_price_eur": 12.18, "price_notes": "", "vat_included": true, "speed_raw": "od 100 Mbit/s", "speed_down_mbps": 100, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": null, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH / wireless", "source_url": "https://bela.belnet.sk/", "source_type": "homepage", "raw_excerpt": "Internet rýchlosť od 100 Mbit/s 12,18 €/mes."}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 118,
+    "operator_name": "Tornalanet s.r.o.",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "error",
+    "website_url": "https://www.tornalanet.sk",
+    "urls_tried": [
+      {"url": "https://www.tornalanet.sk/", "purpose": "homepage", "status": "tls_cert_error"},
+      {"url": "http://www.tornalanet.sk/sluzby.html", "purpose": "services", "status": "not_fetched"}
+    ],
+    "region": "Tornaľa a okolie, južné stredné Slovensko (súčasť Gemernet/Regiomax skupiny)",
+    "owner_group": "Regiotel / G-net skupina (Gemernet s.r.o. a partneri)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Poskytovateľ optického internetu v Tornaľi a okolí od 2008 (Poštová 7); súčasť širšej Regiotel/Gemernet skupiny. REGIOMAX TV (SK/HU programy), VoIP. TLS certifikát problém pri fetchovaní.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 119,
+    "operator_name": "Ing. Petr Martinčík ČadcaNet",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.cadcanet.sk",
+    "urls_tried": [
+      {"url": "https://www.cadcanet.sk/internet", "purpose": "pricelist", "status": "ok"},
+      {"url": "https://www.cadcanet.sk/images/stories/DOKUMENTY/Cennik.pdf", "purpose": "pricelist_pdf", "status": "binary_unparsable"}
+    ],
+    "region": "Čadca, Krásno nad Kysucou, Turzovka, Korňa, Oščadnica, Čierne, Svrčinovec, Raková, Staškov, Zborov nad Bystricou",
+    "owner_group": "Ing. Petr Martinčík (OSVČ, ČadcaNet, Slobody 43, Čadca)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Tarify platné od 1.8.2023; internet optika + UTP/AD + AC + AN (wireless); 24M/12M/bez viazanosti; zľava 1€/mes. pri ročnej platbe",
+    "tariffs": [
+      {"tariff_name": "Mini (24M)", "tariff_category": "internet", "price_raw": "od 11,99 €/mes.", "monthly_price_eur": 11.99, "price_notes": "24M; 12M 12,99; bez viazanosti 13,99", "vat_included": true, "speed_raw": "200 Mbps (optika) / 60/15 (UTP) / 25/5 (AC) / 15/3 (AN)", "speed_down_mbps": 200, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": ["Ročná platba zľava 1€/mes."], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH/wireless", "source_url": "https://www.cadcanet.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Mini od 11,99 €/mes. 200 Mbps optika"},
+      {"tariff_name": "Základný (24M)", "tariff_category": "internet", "price_raw": "od 13,99 €/mes.", "monthly_price_eur": 13.99, "price_notes": "24M; 12M 14,99; bez viazanosti 15,99", "vat_included": true, "speed_raw": "500 Mbps (optika) / 120/30 (UTP) / 40/10 (AC) / 20/4 (AN)", "speed_down_mbps": 500, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH/wireless", "source_url": "https://www.cadcanet.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Základný od 13,99 €/mes. 500 Mbps optika"},
+      {"tariff_name": "Plus (24M) - NOVINKA", "tariff_category": "internet", "price_raw": "od 18,99 €/mes.", "monthly_price_eur": 18.99, "price_notes": "24M; 12M 19,99; bez viazanosti 20,99", "vat_included": true, "speed_raw": "900 Mbps (optika)", "speed_down_mbps": 900, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "NOVINKA", "technology": "FTTH", "source_url": "https://www.cadcanet.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Plus NOVINKA od 18,99 €/mes. 900 Mbps"},
+      {"tariff_name": "Extra (24M)", "tariff_category": "internet", "price_raw": "od 20,99 €/mes.", "monthly_price_eur": 20.99, "price_notes": "24M; 12M 21,99; bez viazanosti 22,99", "vat_included": true, "speed_raw": "1000 Mbps (optika) / 200/50 (UTP) / 60/15 (AC) / 25/5 (AN)", "speed_down_mbps": 1000, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "data_limit_gb": null, "is_unlimited_data": true, "includes_tv": false, "includes_mobile": false, "includes_calls": false, "included_services": [], "binding_months": 24, "promo_eur": null, "promo_months": null, "promo_notes": "", "technology": "FTTH", "source_url": "https://www.cadcanet.sk/internet", "source_type": "official_pricelist", "raw_excerpt": "Extra od 20,99 €/mes. 1000 Mbps optika"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 120,
+    "operator_name": "BitcompOptika",
+    "scraped_at": "2026-04-23T23:30:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://bitcomp.sk",
+    "urls_tried": [
+      {"url": "https://bitcomp.sk/", "purpose": "homepage", "status": "ok_no_prices"}
+    ],
+    "region": "Vráble, Lukáčovce, Alekšince, Andač, Babindol, Klasov, Malé Chyndice, Veľké Chyndice, Nevidzany, Horný Ohaj, Telince, Čifáre, Dyčka, Lúčnica nad Žitavou, Martinová, Michal nad Žitavou, Žitavce, Melek, Nová Ves nad Žitavou",
+    "owner_group": "BitComp s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Značka BitcompOptika v rámci BitComp s.r.o.; pokrytie 95% SR (marketing); priemerná download rýchlosť hostname ~91 Mbit/s. Stránka nenačítava cenník priamo; hodiny Št-Pi 09:00-16:00",
+    "tariffs": [],
+    "bundles": []
+  }
+]

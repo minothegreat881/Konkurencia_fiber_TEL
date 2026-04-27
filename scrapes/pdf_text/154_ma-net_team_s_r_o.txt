@@ -1,0 +1,361 @@
+=== PDF: https://ma-net.sk/wp-content/uploads/2019/02/cennik.pdf ===
+Operator nr: 154
+Operator: Ma-NET Team s.r.o.
+Pages: 7
+
+--- Page 1 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+Cenník služieb
+platný od 1.11.2018
+Všetky ceny sú uvedené vrátane DPH
+1. InterneT
+2. Digitálna TV
+3. Balíky služieb Internet + Televízia
+4. Technické Výkony
+5. Administratívne výkony
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+--- Page 2 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+1. Internet
+1.1 Optický InterneT
+• vysoká rýchlosť pripojenia technológiu FTTH/FTTB
+• bez dátových obmedzení
+Služba MAXIMÁLNA DOSAHOVANÁ Mesačný poplatok
+RÝCHLOSŤ 2*
+InterneT BASIC1* 15/15 Mbit/s 9,90 €
+InterneT STANDARD1* 50/50 Mbit/s 13,90 €
+InterneT RAPID1* 100/100 Mbit/s 15,90 €
+InterneT ULTRA*1*3 1/1 Gbit/s 15,90 €
+1.2 InterneT AIR
+• pripojenie technológiou WIFI 5GHz
+• bez dátových obmedzení
+Služba MAXIMÁLNA DOSAHOVANÁ Mesačný poplatok
+RÝCHLOSŤ 2*
+InterneT AIR 54* 5/1 Mbit/s 9,90 €
+InterneT AIR 104* 10/1 Mbit/s 13,90 €
+InterneT AIR 154* 15/1 Mbit/s 15,90 €
+1*): Vybrané dátové služby pripojenia je možné zriadiť vo vybraných lokalitách, bližšie informácie na našej adrese
+info@ma-net.sk alebo osobne na Zákazníckom centre.
+Technológia pripojenia je FTTH / FTTB - optické pripojenie do budovy alebo priamo k zákazníkovi.
+Všetky služby pripojenia sú dátovo neobmedzené, neaplikujeme tzv. FUP.
+Agregácia je parameter, ktorý v závisloti od štat.pravdebodobnosti súčasne pripojených klientov, ovplyvňuje max.
+dosahovanú aktuálnu rýchlosť pripojenia. Čím viac klientov súčasne využíva šírku pásma v rovnakom čase, tým je
+max. okamžitá rýchlosť nižšia.
+Pri týchto službách je aplikovaná agregácia 1:10 .
+Doplnené informácie na základe nariadenie Európskej únie v zmysle Nariadenia Európskeho parlamentu a Rady
+EU 2015/2120 z 25.11.2015.
+2*): Rýchlosť prístupu k INTERNETU uvedená v Cenníku a reklamných materiáloch je definovaná ako maximálna
+dosahovaná rýchľosť príjimania a odosielania dát za idealnych podmienok . V závisloti na Agregácii a použitej
+technológii môže zákazník očakávať dosahovanie nižžšj ako maximálnej rýchlosti pripojenia tzv bežne dosahovanú
+rýchlosť, ktorú si môže overiť na meračoch internetového pripojenia. Bežne dostupná rýchlosť pripojenia je 65%
+maximálnej proklamovanej rýchlosti, ktorú môže zákazník očakávať v priebehu celých 24 hod. V prípade zníženia
+rýchlosti prístupu na minimálnu hodnotu , ktorá je pri agregácii 1:10 10% z maximálnej, môže byť negatívne
+ovplyvnené alebo znemožnené využívanie dátovo náročnejších služieb. Uvedené hodnoty rýchlostí sú na strane
+klienta podmienené spôsobom pripojenia a kvalitou koncových zariadení(Wifi pripojenia v domácnosti , tablet
+notebook wifi router, zarušené prostredie wifi signálu). Na kvalitu pripojenia k volne dostupným službám vplýva aj
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+--- Page 3 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+vyťaženie serverov, v dôsledku ich kapacít. Trvalo alebo opakujúco sa vyskytujúce odchýlky od daných parametrov
+služby je potrebné nahlásiť operátorovi ,každý podnet sa rieši individuálne.
+Informácia pre klienta o prenosovej rýchlosti pre štandardný program STANDARD:
+Pri maximálnej rýchlosti 50Mbps je možne stiahnuť (DVD) za 25min, CD za 3min a mp3 subor za 1 sec.
+Pri bežne dostupnej rýchlosti 19,5Mbps je možne stiahnuť (DVD) za 33min, CD za 7min a mp3 subor za 2 sec.
+3*): Službu InterneT ULTRA je možné zriadiť len vo vybraných lokalitách Poltár, s ohľadom na dostupnosť
+technológie pripojenia FTTH. Agregácia je parameter, ktorý v závislosti od pravdepodobnosti súčasne pripojených
+klientov, ovplyvňuje max. dosahovanú aktuálnu rýchlosť pripojenia. Čím viac klientov súčasne využíva šírku pásma
+v rovnakom čase, tým je max. okamžitá rýchlosť nižšia. Pri službe Internet ULTRA je agregácia 1:50.
+4*): Technológia pripojenia je Wifi 5GHz - rádiové pripojenie priamo k zákazníkovi na jeho objekte.
+Všetky služby pripojenia sú dátovo neobmedzené, neaplikujeme tzv. FUP.
+Agregácia je parameter, ktorý v závisloti od štat.pravdebodobnosti súčasne pripojených klientov, ovplyvňuje
+max.dosahovu aktualnu rýchlosť pripojenia. Čím viac klientov súčasne využíva šírku pásma v rovnakom čase, tým
+je max. okamžitá rýchlosť nižšia.
+Pri týchto službách je aplikovaná agregácia 1:10.
+1.3 Doplnkové služby k službe Internet
+Statická verejná IP adresa 3,95 €/mes.
+Emailová schránka v tvare názov @ ma-net.sk 0 €
+Wifi Router 1xWAN 4xLAN 100Mbit 802.11 bgn - predaj 19 €
+Prenájom FTTH prevodník GPON ONU1 - jednoportoý prevodník 1,50 €/mes.
+39,00 €
+Prenájom Wifi Router 1xWAN GPON / 4xGB LAN Wifi 5GHz A C
+jednorazova platba
+Prenájom Wifi Router 1xWAN GPON / 4xGB LAN Wifi 5GHz A C 2,90 €/mes.
+1.4 Zriadenie služby
+Cena za zriadenie zahŕňa výkon inštalácie štandardnej prípojky v domácnosti od bodu napojenia ku 1.koncovému
+zariadeniu zákazníka( PC alebo Router).50m opt.kábla, optická zásuvka, patchcord, a 20m ftp kábla CAT5E. Práca a
+materiál využitý naviac bude účtovaný v zmysle aktuálneho cenníka.
+Zriadenie služby Viazanosť Cena s DPH
+Optický InterneT 24 mesiacov 1,00 €
+Optický InterneT 12 mesiacov 49,00 €
+Optický InterneT Bez viazanosti 79,00 €
+InterneT AIR 24 mesiacov 1,00 €
+InterneT AIR 12 mesiacov 45,00 €
+InterneT AIR Bez viazanosti 65,00 €
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+--- Page 4 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+2.Digitálna TV - TV2GO
+Archív - Prehrajte si až 7 dní dozadu V cene balíka PreZAČIATOK
+Nahrávanie - Nahrajte si až 30 hodín obľúbenej zábavy V cene balíka PreZAČIATOK
+Interaktívne funkcie - Dajte si pauzu Vráťte sa na V cene balíka PreZAČIATOK
+začiatok
+Mobilná TV- Sledujte rôzne programy až na 5 V cene balíka PreZAČIATOK
+zariadeniach súčasne
+• Službu Digitálnej Televízie TV2GO so STBoxom je možné zriadiť len vo vybraných lokalitách,
+bližšie informácie na našej adrese info@ma-net.sk alebo telefonicky .
+Dostupné TV Balíčky CENA / mes.
+TV PreZAČIATOK – základný štartovací balík TV 5,50 €
+Šport a Zábava 3,90 €
+Rodina 3,90 €
+Voľný čas 3,90 €
+Mix – balík Šport a Zábava + Rodina +Voľný čas 9,90 €
+Mojich 5 - vlastný výber 5 tich kanálov z dostupných kanálov ponuky 4,40 €
+Komplet
+Mojich 10 - vlastný výber 10 tich kanálov z dostupných kanálov ponuky 8,20 €
+Komplet
+Mojich 15 - vlastný výber 15 tich kanálov z dostupných kanálov ponuky 11,20 €
+Komplet
+HBO pack – HBO HD, HBO2 HD, HBO3 HD 7,90 €
+Cinemax – Cinemax1 HD, Cinemax2 HD 2,00 €
+HBO Go – online videotéka HBO 2,00 €
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+--- Page 5 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+Službu retransmisie zabezpečuje spoločnosť Telly CE s.r.o.
+Programová ponuka: Cena s DPH
+mesačne
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+Komplet
+Pre začiatok Pre
+Začiatok
+5,50 €
+MixBalík
+šport
+a
+zábava
+Šport a Zábava
+3,90 €
+Rodina
+Rodina
+3,90 €
+Volný
+čas
+Jednotka HD, Dvojka HD, Markiza HD, Doma HD, JOJ HD, JOJ Plus HD, Dajto
+HD, WAU HD, TA3 HD, ČT1 HD, ČT2 HD, ČT24 HD, Barrandov Family,
+FilmBox, France 24, Arena Sport2, ČT:D/ČTartHD, NovaInternationalHD,
+NoeTV, Óčko, PrimaPlusHD, PrimaComedyCentral, ŠlágrTV, TVLux, TUTYHD,
+KinoSvět, FashionTV, Rebel2 SlušnejkanálTV, TV5Monde, Rebel, Relax,
+Retro, TV5Monde, ORF1, ORF2, RTLTelevision, RTL2, Deutsche welle
+AutoMotorSport_HD, Eurosport_1, Eurosport_2, Sport1HD, Sport2HD,
+ArenaSport1_HD, Discovery_Channel, GolfChannel, LeoTV/ExtasyTV*,
+TLC, Investigation Discovery, CNN_International
+CBSReality, DisneyChannel, E!HD, FineLiving, JimJam, Minimax, Nickelodeon
+MTV, Nickelodeon Junior, Spektrum HD, TV Paprika, VH 1, VH1 Classic,
+Viasat History, Viasat Nature,
+Volný čas
+AMC, AXN, CS Film/CS Mini/Horor film, Fishing&Hunting, Film Europe HD,
+Film+, Filmbox Plus, History Channel, National Geographic, Viasat Explore, 3,90 €
+Mix = Sport +Rodina+Volný čas 9,90 €
+HBO pack HBO HD,HBO 2 HD, HBO 3 HD 7,90 €
+CINEMAX Cinemax HD, Cinemax2 HD 2,00 €
+HBO Go Online videotéka HBO 2,00 €
+Komplet všetky dostupné kanály 35,70 €
+AMC Animal Planet HD Arena Sport 1 HD Auto Motor und Sport HD AXN AXN
+Black AXN White CBS Reality Cinemax HD Cinemax 2 HD CNN Int. CS Film CS mini
+Československo HD Discovery HD Showcase Discovery Science Discovery Science HD
+DTX HD Duck TV E! HD English Club TV Eurosport 1 HD Eurosport 2 HD Extasy Extreme
+Sports Festival HD Film+ FilmBox Plus FilmBox Premium HD Film Europe Channel HD
+Fishing & Hunting Golf Channel History Channel Horor Film Hustler TV Investigation
+Discovery Investigation Discovery HD JimJam JOJ Cinema HD Leo TV Minimax MTV
+MTV Dance International MTV Hits International MTV Live HD MTV Rocks
+International Nat Geo Wild National Geographic HD Nickelodeon Nickelodeon Junior
+Nova Sport 1 HD Nova Sport 2 HD Private TV ProSieben Rik SAT.1 Spektrum HD Sport
+1 HD Sport 2 HD TV Paprika VH1 VH1 Classic Viasat Explore Viasat History Viasat
+Nature Crime and Investigation
+Programové ponuky a ceny môžu býť menené v závislosti na podmienkach poskytovateľov
+obsahu, autorských zväzov, legislatívy a kurzu USD.
+Prenájom 1.STB do jednej domácnosti 49,00 EUR jednorázovo 1,9/mes
+Prenájom 2.STB do jednej domácnosti 69,00 EUR jednorázovo 2,9/mes
+3.STB do jednej domácnosti 99,00 EUR jednorázovo -
+4.STB do jednej domácnosti 99,00 EUR jednorázovo -
+
+--- Page 6 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+3. Balíky služieb INTERNET + IPTV
+Balík je zvýhodnená služba InterneT a Televízia objednané spolu na rovnakú dobu viazanosti
+zmluvy a zahŕňa voliteľný tarif InterneT a Televízie .Počas viazanosti je možne meniť typ
+doplnkového TV balíčka.
+InterneT Basic InterneT STANDARD InterneT RAPID/ULTRA
+TV PreZAČIATOK 15,4 18,9 20,4
+TV PreZAČIATOK+1 18,8 22,3 23,8
+z balíkov Sport,Rodina,Volný čas
+TV PreZAČIATOK+2 22,2 25,7 27,2
+z balíkov Sport,Rodina,Volný čas
+TV PreZAČIATOK+MIX 23,8 27,3 28,8
+balík Sport,Rodina,Volný čas
+4. Technické Výkony
+Premiestnenie koncového bodu pripojenia 33
+Konfigurácia Routra dodaného našou spoločnosťou 5
+Konfigurácia Routra zakúpeného mimo našej spoločnosti 15
+Servisný zásah technika 1/2hod.
+15
+v prípade ak nie je porucha spôsobená zo strany poskytovateľa
+Diagnostika PC 1hod. 20
+Diagnostika Siete 1hod. 30
+Zváranie optického vlákna 1ks 10
+Uloženie optických vlákien do optickej kazety za každých 12 vlákien
+25
+minimálne 12 vlákien
+Meranie optického vlákna 1ks 20
+Cestovné náklady / 1km 0,5
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+--- Page 7 ---
+Cenník služieb Ma-NET Team s.r.o. platný od 1.11.2018
+5. Administratívne výkony
+Zaslanie upomienky poštou 1,5
+Zmena zmluvy 5
+Znovupripojenie služby po odpojení z dôvodu nezaplatenia faktúry 15
+Znovupripojenie služby po odpojení na žiadosť zákazníka 5
+Pokuta za predčasné vypovedanie viazanej zmluvy
+100
+porušenie zmluvných podmienok
+Ma-NET Team s.r.o., Sklárska 506/24, 987 01 Poltár,www.ma-net.sk, info@ma-net.sk
+
+
+=== EXTRACTED TABLES ===
+
+Table p.2 #1:
+Služba | MAXIMÁLNA DOSAHOVANÁ
+RÝCHLOSŤ 2* | Mesačný poplatok
+ | 15/15 Mbit/s | 
+ | 50/50 Mbit/s | 
+ | 100/100 Mbit/s | 
+
+Table p.2 #2:
+Služba | MAXIMÁLNA DOSAHOVANÁ
+RÝCHLOSŤ 2* | Mesačný poplatok
+ | 5/1 Mbit/s | 
+ | 10/1 Mbit/s | 
+
+Table p.3 #1:
+Statická verejná IP adresa | 3,95 €/mes.
+
+Table p.3 #2:
+Wifi Router 1xWAN 4xLAN 100Mbit 802.11 bgn - predaj | 19 €
+
+Table p.3 #3:
+Prenájom Wifi Router 1xWAN GPON / 4xGB LAN Wifi 5GHz A C | 39,00 €
+jednorazova platba
+
+Table p.3 #4:
+Zriadenie služby | Viazanosť | Cena s DPH
+ | 24 mesiacov | 
+ | 12 mesiacov | 
+ | Bez viazanosti | 
+ | 24 mesiacov | 
+ | 12 mesiacov | 
+
+Table p.4 #1:
+Archív - Prehrajte si až 7 dní dozadu | V cene balíka PreZAČIATOK
+
+Table p.4 #2:
+Interaktívne funkcie - Dajte si pauzu Vráťte sa na
+začiatok | V cene balíka PreZAČIATOK
+
+Table p.4 #3:
+Dostupné TV Balíčky | CENA / mes.
+TV PreZAČIATOK – základný štartovací balík TV | 5,50 €
+
+Table p.4 #4:
+Rodina | 3,90 €
+
+Table p.4 #5:
+Mix – balík Šport a Zábava + Rodina +Voľný čas | 9,90 €
+
+Table p.4 #6:
+Mojich 10 - vlastný výber 10 tich kanálov z dostupných kanálov ponuky
+Komplet | 8,20 €
+
+Table p.4 #7:
+HBO pack – HBO HD, HBO2 HD, HBO3 HD | 7,90 €
+
+Table p.4 #8:
+HBO Go – online videotéka HBO | 2,00 €
+
+Table p.5 #1:
+ |  |  | mesačne
+ | Pre začiatok Pre
+Začiatok Jednotka HD, Dvojka HD, Markiza HD, Doma HD, JOJ HD, JOJ Plus HD, Dajto
+HD, WAU HD, TA3 HD, ČT1 HD, ČT2 HD, ČT24 HD, Barrandov Family,
+FilmBox, France 24, Arena Sport2, ČT:D/ČTartHD, NovaInternationalHD,
+NoeTV, Óčko, PrimaPlusHD, PrimaComedyCentral, ŠlágrTV, TVLux, TUTYHD,
+KinoSvět, FashionTV, Rebel2 SlušnejkanálTV, TV5Monde, Rebel, Relax,
+Retro, TV5Monde, ORF1, ORF2, RTLTelevision, RTL2, Deutsche welle 5,50 € |  | 
+Komplet |  | šport Šport a Zábava
+a AutoMotorSport_HD, Eurosport_1, Eurosport_2, Sport1HD, Sport2HD,
+zábava
+ArenaSport1_HD, Discovery_Channel, GolfChannel, LeoTV/ExtasyTV*,
+TLC, Investigation Discovery, CNN_International 3,90 € | 
+ | MixBalík | Rodina
+CBSReality, DisneyChannel, E!HD, FineLiving, JimJam, Minimax, Nickelodeon
+Rodina
+MTV, Nickelodeon Junior, Spektrum HD, TV Paprika, VH 1, VH1 Classic,
+Viasat History, Viasat Nature, 3,90 € | 
+ |  | Volný Volný čas
+AMC, AXN, CS Film/CS Mini/Horor film, Fishing&Hunting, Film Europe HD,
+čas Film+, Filmbox Plus, History Channel, National Geographic, Viasat Explore, 3,90 € | 
+ | Mix = Sport +Rodina+Volný čas 9,90 € |  | 
+ | HBO pack HBO HD,HBO 2 HD, HBO 3 HD 7,90 € |  | 
+ | CINEMAX Cinemax HD, Cinemax2 HD 2,00 € |  | 
+ | HBO Go Online videotéka HBO 2,00 € |  | 
+Komplet všetky dostupné kanály 35,70 €
+AMC Animal Planet HD Arena Sport 1 HD Auto Motor und Sport HD AXN AXN
+Black AXN White CBS Reality Cinemax HD Cinemax 2 HD CNN Int. CS Film CS mini
+Československo HD Discovery HD Showcase Discovery Science Discovery Science HD
+DTX HD Duck TV E! HD English Club TV Eurosport 1 HD Eurosport 2 HD Extasy Extreme
+Sports Festival HD Film+ FilmBox Plus FilmBox Premium HD Film Europe Channel HD
+Fishing & Hunting Golf Channel History Channel Horor Film Hustler TV Investigation
+Discovery Investigation Discovery HD JimJam JOJ Cinema HD Leo TV Minimax MTV
+MTV Dance International MTV Hits International MTV Live HD MTV Rocks
+International Nat Geo Wild National Geographic HD Nickelodeon Nickelodeon Junior
+Nova Sport 1 HD Nova Sport 2 HD Private TV ProSieben Rik SAT.1 Spektrum HD Sport
+1 HD Sport 2 HD TV Paprika VH1 VH1 Classic Viasat Explore Viasat History Viasat
+Nature Crime and Investigation |  |  | 
+
+Table p.6 #1:
+ | InterneT Basic | InterneT STANDARD | InterneT RAPID/ULTRA
+TV PreZAČIATOK | 15,4 | 18,9 | 
+TV PreZAČIATOK+1
+z balíkov Sport,Rodina,Volný čas | 18,8 | 22,3 | 
+TV PreZAČIATOK+2
+z balíkov Sport,Rodina,Volný čas | 22,2 | 25,7 | 
+TV PreZAČIATOK+MIX
+balík Sport,Rodina,Volný čas |  |  | 
+
+Table p.6 #2:
+Konfigurácia Routra dodaného našou spoločnosťou | 5
+
+Table p.6 #3:
+Servisný zásah technika 1/2hod.
+v prípade ak nie je porucha spôsobená zo strany poskytovateľa | 15
+
+Table p.6 #4:
+Diagnostika Siete 1hod. | 30
+
+Table p.6 #5:
+Uloženie optických vlákien do optickej kazety za každých 12 vlákien
+minimálne 12 vlákien | 25
+
+Table p.6 #6:
+Cestovné náklady / 1km | 0,5
+
+Table p.7 #1:
+Zmena zmluvy | 5
+
+Table p.7 #2:
+Znovupripojenie služby po odpojení na žiadosť zákazníka | 5

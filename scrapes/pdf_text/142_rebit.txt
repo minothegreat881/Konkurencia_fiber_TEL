@@ -1,0 +1,376 @@
+=== PDF: https://rebit.sk/dokumenty/na-stiahnutie/bbx_cennik_tarifa_20230904.pdf ===
+Operator nr: 142
+Operator: Rebit
+Pages: 2
+
+--- Page 1 ---
+Cenník (Tarifa) poskytovaných služieb BBX s.r.o. a SnailNet, s.r.o.
+Jednorazový Maximálna
+Balíky služieb M e s a č n ý Prehľad doplnkových služieb
+inštalačný Objem dát proklamovaná* Technológia FUP Televízia*1 TV archív Podpora TV platforiem
+(bez viazanosti) poplatok (v cene)
+poplatok rýchlosť prenosu dát
+50 Mbps pre
+sťahovanie dát
+50 Mbps pre
+odosielanie dát
+100 Mbps pre
+Gigabitový WiFi router sťahovanie dát Optický internet + Slovenské a české áno OTT televízna nie verejnoprávne (na vybraných TV
+77.00 € 100 Mbps pre služba REBIT.tv kanály kanáloch) odosielanie dát
+Gigabitový 100 Mbps pre
+WiFi router TV box sťahovanie dát Optický internet + áno
+IPTV (televízia cez nie (na vybraných TV
+77.00 € 77.00 € 100 Mbps pre TV box) + OTT kanáloch) TV box BBX + REBIT.tv na 5
+odosielanie dát
+zariadeniach súčasne: Smartfón (iOS,
+Gigabitový 100 Mbps pre Android), Android TV, AppleTV, Samsung
+WiFi router TV box sťahovanie dát Optický internet + Plná televízna SmartTV, Chromecast, Enigma, Kodi, PC
+IPTV (televízia cez nie ponuka XXL
+100 Mbps pre TV box) + OTT (183 kanálov)
+77.00 € 77.00 €
+odosielanie dát
+750 Mbps pre
+18.70 € 77.00 € bez sťahovanie dát Op O t T ic T k ý te in le te ví r z n n e a t + Slo v v e e re n j s n k o é p r a á č v e ne sk é (na vyb á ra n n o ý c h T V s ú R č E a B s I n T e . t : v S n m a a r 5 t f ó z n a ( r i i O a S d , e A n n i d a r c oi h d ),
+obmedzenia 750 Mbps pre služba REBIT.tv kanály kanáloch) Android TV, AppleTV, Samsung SmartTV, Chromecast, Enigma, Kodi, PC
+odosielanie dát
+Gigabitový 750 Mbps pre
+WiFi router TV box sťahovanie dát áno
+(na vybraných TV
+77.00 € 77.00 € 750 Mbps pre kanáloch) TV box BBX + REBIT.tv na 5
+odosielanie dát
+zariadeniach súčasne: Smartfón (iOS,
+W Gi i g F a i b ro it u o t v e ý r TV box s 7 ť 5 a 0 h o M v b a p n s ie p d r á e t Plná televízna áno A S n m d a r o r t i T d V ) , , A C n h d r r o o m i d e T c a V s , t A , E pp n l i e g T m V a , , S K a o m di s , u P n C g Verejná IPv4 adresa
+nie ponuka XXL ( n a v y b r a n ý c h T V
+750 Mbps pre (183 kanálov) kanáloch)
+77.00 € 77.00 €
+odosielanie dát
+Gigabitový 30 Mbps pre
+REBIT NET WiFi router Anténa bez sťahovanie dát Internet cez anténu Slovenské a české áno AIR + TV 13.70 € 77.00 € + OTT televízna dynamická*2 verejnoprávne (na vybraných TV
+ŠTART 77.00 € 77.00 € obmedzenia 10 Mbps pre služba REBIT.tv kanály kanáloch)
+odosielanie dát
+Gigabitový Anténa + 30 Mbps pre
+REBIT NET WiFi router TV box bez sťahovanie dát Internet cez anténu Základná televízna áno
+26.70 € 77.00 € + televízia cez TV dynamická*2 ponuka XL ( n a v y b r a n ý c h T V
+AIR + TV XL obmedzenia 10 Mbps pre box + OTT (114 kanálov) kanáloch) 77.00 € 154.00 €
+odosielanie dát
+Gigabitový Anténa + 30 Mbps pre
+REBIT NET WiFi router TV box bez sťahovanie dát Internet cez anténu Plná televízna áno
+38.70 € 77.00 € + televízia cez TV dynamická*2 ponuka XXL ( n a v y b r a n ý c h T V
+AIR + TV XXL obmedzenia 10 Mbps pre box + OTT (183 kanálov) kanáloch)
+77.00 € 154.00 €
+odosielanie dát
+"ýnadaiŽ"
+REBIT.tv na 5 zariadeniach súčasne: Smartfón (iOS, Android),
+AndroidTV, AppleTV, Samsung SmartTV, Chromecast, Enigma, Kodi, PC
+Optický internet + bez
+IPTV (televízia cez nie
+obmedzenia TV box) + OTT
+unétna
+zec
+tenretni
+ývotôrdzeB
+Základná televízna
+77.00 € ponuka XL
+(114 kanálov)
+REBIT NET
+100 + TV XXL
+REBIT NET Základná televízna
+26.70 € 77.00 € ponuka XL
+750 + TV XL (114 kanálov)
+REBIT NET bez Optický internet +
+38.70 € 77.00 € IPTV (televízia cez
+750 + TV XXL obmedzenia TV box) + OTT
+"ten
+ýnavoliM"
+"ýnatyhcyV"
+Platný k dátumu: 04.09.2023
+Inštalácia koncového
+zariadenia
+*4 Gigabitový WiFi router
+REBIT bez
+10.70 € 77.00 € Optický internet nie nie nie nie
+NET 50 obmedzenia
+77.00 €
+REBIT NET 100 + TV 12.70 € 77.00 € bez REBIT.tv
+obmedzenia ŠTART TV archív
+Kancelársky
+REBIT NET bez balík
+20.70 €
+100 + TV XL obmedzenia Detskýzámok
+VlastnáIPv6
+áno Cloud bez
+32.70 € 77.00 € (na vybraných TV
+obmedzenia kanáloch) BBmail
+REBIT NET Gigabitový WiFi router 750 + TV nie
+ŠTART 77.00 €
+REBIT.tv na 5 zariadeniach súčasne: Smartfón (iOS, Android),
+Android TV, AppleTV, Samsung SmartTV, Chromecast, Enigma, Kodi, PC
+TV box BBX*3 + REBIT.tv na 5
+zariadeniach súčasne: Smartfón (iOS,
+Android), Android TV, AppleTV, Samsung
+SmartTV, Chromecast, Enigma, Kodi, PC
+
+--- Page 2 ---
+Jednorazové poplatky Ostatné položky
+Inštalácia internetovej prípojky 77.00 € Výmena poškodeného diaľkového ovládača 17.00 €
+Inštalácia TV boxu 77.00 € Výjazd k užívateľovi jeho zavinením v B. Bystrici a na Sliači 17.00 €
+Inštalácia gigabitového WiFi routera 77.00 € Výjazd k užívateľovi jeho zavinením - ostatné lokality 27.00 €
+Inštalácia antény 77.00 € Lištovanie kabeláže v byte pri prípojke (cena za meter) 4.70 €
+Voliteľný rozbočovač (gigabitový switch) 27.00 € Prekládka pripojenia počas viazanosti 37.00 €
+Optická prípojka výkopom zemou (cena za meter) 27.00 € Znovupripojenie užívateľa v dôsledku neplatenia mes. poplatku 17.00 €
+Vlastná pevná verejná IPv4 adresa (mesačne) 7.00 € Výmena poškodeného kábla (cena za meter) 4.70 €
+Poplatok za upomienku 7.00 € Iné prípady podľa dohody alebo v uvedenej hodinovej sadzbe 17.00 €
+Technické konzultácie (cena za každú začatú hodinu) 17.00 €
+* Proklamovaná rýchlosť prenosu dát: je rýchlosť, ktorú Poskytovateľ používa vo svojich komerčných komunikáciách, vrátane inzerovania a marketingu v súvislosti s propagovaním ponúk služieb
+prístupu k internetu, a vrátane uvádzania parametrov služieb v Cenníku (Tarife) a Zmluve. Ak nie je pri údaji o rýchlosti pripojenia jednoznačne uvedené, o akú rýchlosť sa jedná, ide o Proklamovanú
+rýchlosť. Ak nie je stanovené inak, Proklamovaná rýchlosť je totožná s Maximálnou rýchlosťou. Ďalšie informácie vo vzťahu k proklamovanej, minimálnej a bežne dostupnej rýchlosti sú v dokumente
+Všeobecné podmienky pre poskytovanie verejne dostupných elektronických služieb, ktoré sú k dispozícii na webovom sídle Poskytovateľa.
+*1 Aktuálny zoznam všetkých televíznych kanálov pre jednotlivé balíky služieb je dostupný na webovom sídle na adrese: www.bbxnet.sk/tv
+*2 Dynamická FUP: Pre produkty REBIT NET AIR poskytované prostredníctvom rádiovej siete WiFi 5 GHz/airMAX v obciach Ľubietová, Strelníky, Malachov, Dúbravica a vybrané lokality v Banskej
+Bystrici je uplatňovaná politika spravodlivého užívania (ďalej ako „FUP“). FUP je uplatňované dynamicky, kedy nie je stanovený konkrétny dátový limit a obmedzenie prenosovej rýchlosti. K
+obmedzeniu môže dochádzať iba v časoch vysokej dátovej prevádzky na prístupovom bode, cez ktorý je užívateľ pripojený, kedy automatizovaný systém pravidiel a tried sleduje prenosy pripojených
+užívateľov. Ak dynamické FUP zaradí užívateľa do triedy, s cieľom predísť preťaženiu prístupového bodu a obmedzeniu ďalších ním spravovaných užívateľov, bude prenosová rýchlosť v smere
+Download znížená. Ak jeho priemerná prenosová rýchlosť následne poklesne o 50 %, môže byť z tejto triedy vyradený do 2 minút.
+*3 Dostupnosť produktov REBIT NET AIR + TV XL, REBIT NET AIR + TV XXL s inštaláciou TV boxu je možná len pre vytypované lokality, kde má Poskytovateľ vybudovaný kapacitne dostatočne
+dimenzovaný prístupový bod s rádiovou technológiou. Možnosť zriadenia produktov bude potvrdená po individuálnej telefonickej konzultácii na telefónnom čísle 0850 250 250.
+*4 Produkt REBIT NET 50 je určený pre domácnosti a jeho zriadenie je možné len na fyzickú osobu - nepodnikateľa bez priradeného identifikačného čísla organizácie (IČO).
+Všetky ceny v Cenníku (Tarife) sú uvedené s aktuálne platnou sadzbou DPH.
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+ | Balíky služieb
+(bez viazanosti) | M e s a č n ý
+poplatok | Jednorazový
+inštalačný
+poplatok | Inštalácia koncového
+zariadenia | Objem dát | Maximálna
+proklamovaná*
+rýchlosť prenosu dát | Technológia | FUP | Televízia*1 | TV archív | Podpora TV platforiem | Prehľad doplnkových služieb
+(v cene)
+ | *4
+REBIT
+NET 50 | 10.70 € | 77.00 € | Gigabitový WiFi router
+77.00 € | bez
+obmedzenia | 50 Mbps pre
+sťahovanie dát
+50 Mbps pre
+odosielanie dát | Optický internet | nie | nie | nie | nie | 
+"ten
+ýnavoliM" | REBIT NET
+100 + TV
+ŠTART | 12.70 € | 77.00 € | Gigabitový WiFi router
+77.00 € | bez
+obmedzenia | 100 Mbps pre
+sťahovanie dát
+100 Mbps pre
+odosielanie dát | Optický internet +
+OTT televízna
+služba REBIT.tv | nie | Slovenské a české
+verejnoprávne
+kanály | áno
+(na vybraných TV
+kanáloch) | R E B I T . t v n a 5 zariadeniach
+súčasne: Smartfón (iOS, Android),
+AndroidTV, AppleTV, Samsung SmartTV,
+Chromecast, Enigma, Kodi, PC | REBIT.tv
+TV archív
+Kancelársky
+balík
+Detskýzámok
+VlastnáIPv6
+Cloud
+BBmail
+"ýnadaiŽ" | REBIT NET
+100 + TV XL | 20.70 € | 77.00 € | Gigabitový
+TV box
+WiFi router
+77.00 € 77.00 € | bez
+obmedzenia | 100 Mbps pre
+sťahovanie dát
+100 Mbps pre
+odosielanie dát | Optický internet +
+IPTV (televízia cez
+TV box) + OTT | nie | Základná televízna
+ponuka XL
+(114 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) | TV box BBX + REBIT.tv na 5
+zariadeniach súčasne: Smartfón (iOS,
+Android), Android TV, AppleTV, Samsung
+S m a r t T V , C h r o m e c a s t, Enigma, Kodi, PC | 
+ | REBIT NET | 32.70 € | 77.00 € | Gigabitový
+TV box
+WiFi router
+77.00 € 77.00 € | bez
+obmedzenia | 100 Mbps pre
+sťahovanie dát
+100 Mbps pre
+odosielanie dát | Optický internet +
+IPTV (televízia cez
+TV box) + OTT | nie | Plná televízna
+ponuka XXL
+(183 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) |  | 
+ | 100 + TV XXL |  |  |  |  |  |  |  |  |  |  | 
+ | REBIT NET
+750 + TV |  |  | Gigabitový WiFi router | bez | 750 Mbps pre
+sťahovanie dát | Optický internet +
+OTT televízna | nie | Slovenské a české
+verejnoprávne | áno
+(na vybraných TV | R E B I T . t v n a 5 zariadeniach
+súčasne: Smartfón (iOS, Android),
+Android TV, AppleTV, Samsung SmartTV,
+Chromecast, Enigma, Kodi, PC | 
+ | ŠTART | 18.70 € | 77.00 € | 77.00 € | obmedzenia | 750 Mbps pre
+odosielanie dát | služba REBIT.tv |  | kanály | kanáloch) |  | 
+ | REBIT NET | 26.70 € | 77.00 € | Gigabitový
+TV box
+WiFi router
+77.00 € 77.00 € | bez
+obmedzenia | 750 Mbps pre
+sťahovanie dát
+750 Mbps pre
+odosielanie dát | Optický internet +
+IPTV (televízia cez
+TV box) + OTT | nie | Základná televízna
+ponuka XL
+(114 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) | TV box BBX + REBIT.tv na 5
+zariadeniach súčasne: Smartfón (iOS,
+Android), Android TV, AppleTV, Samsung
+S m a r t T V , C h r o m e c a s t, Enigma, Kodi, PC | 
+ | 750 + TV XL |  |  |  |  |  |  |  |  |  |  | 
+"ýnatyhcyV" | REBIT NET
+750 + TV XXL | 38.70 € | 77.00 € | Gigabitový
+TV box
+WiFi router
+77.00 € 77.00 € | bez
+obmedzenia | 750 Mbps pre
+sťahovanie dát
+750 Mbps pre
+odosielanie dát | Optický internet +
+IPTV (televízia cez
+TV box) + OTT | nie | Plná televízna
+ponuka XXL
+(183 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) |  | Verejná IPv4 adresa
+unétna
+zec
+tenretni
+ývo | REBIT NET
+AIR + TV
+ŠTART | 13.70 € | 77.00 € | Gigabitový
+Anténa
+WiFi router
+77.00 € 77.00 € | bez
+obmedzenia | 30 Mbps pre
+sťahovanie dát
+10 Mbps pre
+odosielanie dát | Internet cez anténu
++ OTT televízna
+služba REBIT.tv | dynamická*2 | Slovenské a české
+verejnoprávne
+kanály | áno
+(na vybraných TV
+kanáloch) | R E B I T . t v n a 5 zariadeniach
+súčasne: Smartfón (iOS, Android),
+Android TV, AppleTV, Samsung SmartTV,
+Chromecast, Enigma, Kodi, PC | 
+ | REBIT NET
+AIR + TV XL | 26.70 € | 77.00 € | Gigabitový Anténa +
+WiFi router TV box
+77.00 € 154.00 € | bez
+obmedzenia | 30 Mbps pre
+sťahovanie dát
+10 Mbps pre
+odosielanie dát | Internet cez anténu
++ televízia cez TV
+box + OTT | dynamická*2 | Základná televízna
+ponuka XL
+(114 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) | TV box BBX*3 + REBIT.tv na 5
+zariadeniach súčasne: Smartfón (iOS,
+Android), Android TV, AppleTV, Samsung
+S m a r t T V , C h r o m e c a s t, Enigma, Kodi, PC | 
+tôrdzeB | REBIT NET
+AIR + TV XXL | 38.70 € | 77.00 € | Gigabitový Anténa +
+WiFi router TV box
+77.00 € 154.00 € | bez
+obmedzenia | 30 Mbps pre
+sťahovanie dát
+10 Mbps pre
+odosielanie dát | Internet cez anténu
++ televízia cez TV
+box + OTT | dynamická*2 | Plná televízna
+ponuka XXL
+(183 kanálov) | áno
+( n a v y b r a n ý c h T V
+kanáloch) |  | 
+
+Table p.1 #2:
+Kancelársky
+balík
+Detskýzámok
+VlastnáIPv6
+
+Table p.1 #3:
+Cloud
+BBmail
+
+Table p.2 #1:
+Jednorazové poplatky | 
+Inštalácia internetovej prípojky | 77.00 €
+Inštalácia TV boxu | 77.00 €
+Inštalácia gigabitového WiFi routera | 77.00 €
+Inštalácia antény | 77.00 €
+Voliteľný rozbočovač (gigabitový switch) | 27.00 €
+Optická prípojka výkopom zemou (cena za meter) | 27.00 €
+Vlastná pevná verejná IPv4 adresa (mesačne) | 7.00 €
+Poplatok za upomienku | 7.00 €
+
+Table p.2 #2:
+Ostatné položky | 
+Výmena poškodeného diaľkového ovládača | 17.00 €
+Výjazd k užívateľovi jeho zavinením v B. Bystrici a na Sliači | 17.00 €
+Výjazd k užívateľovi jeho zavinením - ostatné lokality | 27.00 €
+Lištovanie kabeláže v byte pri prípojke (cena za meter) | 4.70 €
+Prekládka pripojenia počas viazanosti | 37.00 €
+Znovupripojenie užívateľa v dôsledku neplatenia mes. poplatku | 17.00 €
+Výmena poškodeného kábla (cena za meter) | 4.70 €
+Iné prípady podľa dohody alebo v uvedenej hodinovej sadzbe | 17.00 €
+Technické konzultácie (cena za každú začatú hodinu) | 17.00 €
+
+Table p.2 #3:
+
+
+
+
+
+* Proklamovaná rýchlosť prenosu dát: je rýchlosť, ktorú Poskytovateľ používa vo svojich komerčných komunikáciách, vrátane inzerovania a marketingu v súvislosti s propagovaním ponúk služieb
+prístupu k internetu, a vrátane uvádzania parametrov služieb v Cenníku (Tarife) a Zmluve. Ak nie je pri údaji o rýchlosti pripojenia jednoznačne uvedené, o akú rýchlosť sa jedná, ide o Proklamovanú
+rýchlosť. Ak nie je stanovené inak, Proklamovaná rýchlosť je totožná s Maximálnou rýchlosťou. Ďalšie informácie vo vzťahu k proklamovanej, minimálnej a bežne dostupnej rýchlosti sú v dokumente
+Všeobecné podmienky pre poskytovanie verejne dostupných elektronických služieb, ktoré sú k dispozícii na webovom sídle Poskytovateľa.
+
+Table p.2 #4:
+
+
+
+
+Table p.2 #5:
+*1 Aktuálny zoznam všetkých televíznych kanálov pre jednotlivé balíky služieb je dostupný na webovom sídle na adrese: www.bbxnet.sk/tv
+*2 Dynamická FUP: Pre produkty REBIT NET AIR poskytované prostredníctvom rádiovej siete WiFi 5 GHz/airMAX v obciach Ľubietová, Strelníky, Malachov, Dúbravica a vybrané lokality v Banskej
+Bystrici je uplatňovaná politika spravodlivého užívania (ďalej ako „FUP“). FUP je uplatňované dynamicky, kedy nie je stanovený konkrétny dátový limit a obmedzenie prenosovej rýchlosti. K
+obmedzeniu môže dochádzať iba v časoch vysokej dátovej prevádzky na prístupovom bode, cez ktorý je užívateľ pripojený, kedy automatizovaný systém pravidiel a tried sleduje prenosy pripojených
+užívateľov. Ak dynamické FUP zaradí užívateľa do triedy, s cieľom predísť preťaženiu prístupového bodu a obmedzeniu ďalších ním spravovaných užívateľov, bude prenosová rýchlosť v smere
+Download znížená. Ak jeho priemerná prenosová rýchlosť následne poklesne o 50 %, môže byť z tejto triedy vyradený do 2 minút.
+*3 Dostupnosť produktov REBIT NET AIR + TV XL, REBIT NET AIR + TV XXL s inštaláciou TV boxu je možná len pre vytypované lokality, kde má Poskytovateľ vybudovaný kapacitne dostatočne
+dimenzovaný prístupový bod s rádiovou technológiou. Možnosť zriadenia produktov bude potvrdená po individuálnej telefonickej konzultácii na telefónnom čísle 0850 250 250.
+
+
+*4 Produkt REBIT NET 50 je určený pre domácnosti a jeho zriadenie je možné len na fyzickú osobu - nepodnikateľa bez priradeného identifikačného čísla organizácie (IČO).

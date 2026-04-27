@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 5,
+    "web_url": "https://www.satro.sk",
+    "region": "Bratislava (Devínska Nová Ves + IPTV celomestské), Nitra, Topoľčany, Galanta, Myjava, Brezová pod Bradlom, Šurany, Vráble",
+    "owner_group": "SATRO s.r.o., Hodonínska 25, 841 03 Bratislava, IČO 31335161, založená 23.10.1992, konateľ Ing. František Kadúch — nezávislý lokálny operátor bez medzinárodnej skupiny",
+    "has_fiber": "yes",
+    "has_tv": "yes",
+    "has_mobile": "no",
+    "has_convergence": "no",
+    "bundle_internet_tv_price": 10.90,
+    "bundle_all_price": null,
+    "convergence_discount_eur": null,
+    "score_price_aggression": 5,
+    "score_product_quality": 3,
+    "score_convergence_threat": 1,
+    "score_regional_strength": 4,
+    "score_price_stability": 5,
+    "recommended_telekom_response": "V zasiahnutých mestách (Nitra, Myjava, Šurany, DNV) tlačiť konvergenčnú výhodu Magio Mobil + pevná sieť, ktorú SATRO nevie replikovať — viazať zákazníkov na Magenta 1 balík s mobilom. Pre cenovo citlivý segment nasadiť Telekom Štart akciu (3 mesiace -50 %) a zdôrazniť FTTH rýchlosť + celonárodné pokrytie oproti kábelovej sieti SATRO. Neznižovať cenník plošne, ale cieliť retenčné ponuky len na ohrozené PSČ.",
+    "competitive_advantage": "Extrémne agresívna vstupná cena SATROnet Basic 8.90 € (-33 % vs Telekom Štart 13.21 €), bundle Balík S TV+Internet už od 10.90 €, dlhoročný regionálny brand (33 rokov), stabilný cenník identický naprieč lokalitami (5/5), 2-6 mesiacov zadarmo pri prechode od konkurencie, vlastná káblová infraštruktúra v mestských jadrách, fixná verejná IP v cene.",
+    "notes": "Basic 8.90 € extrémne agresívne pod Telekom Štart (13.21 €). SATRO NEMÁ mobilné služby ani MVNO → konvergenčná hrozba minimálna (1/5) = KĽÚČOVÁ SLABINA voči Telekomu. Portfólio čisto fixné: SATROnet (Basic/Standard/Junior/Professional) + SATROdigital káblová TV + touchTV OTT (MINI+/Klasik/Komfort). 129 543 SUs MSI pokrytie, oficiálne 31 374 prípojných bodov v KDS. Regionálna sila 4/5 v Nitre/Myjave/Šuranoch kde má dominantnú káblovú sieť, v Bratislave len DNV + IPTV overlay. Price stability 5/5 potvrdená — rovnaký cenník pre hlavnú sieť aj regionálne divízie. Kvalita produktu 3/5: káblový internet bez garantovanej FTTH symetrie, TV portfólio solídne s OTT nadstavbou touchTV. Aktuálny výpadok služieb v Nitre (apríl 2026) — príležitosť pre akvizičnú kampaň Telekomu.",
+    "research_status": "researched_2026-04-23"
+  }
+]

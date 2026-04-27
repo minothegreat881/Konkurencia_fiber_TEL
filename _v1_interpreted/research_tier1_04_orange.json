@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 4,
+    "web_url": "https://www.orange.sk",
+    "region": "Celoslovensky — mobil pokrytie ~99% populácie SR (č.1 MNO). FTTH vlastná optika cca 500 000+ domácností (Bratislava, Košice, Žilina, Nitra, Trnava, Prešov, Banská Bystrica, Trenčín + agresívne rozširovanie do miest a väčších obcí); doplnkovo PartnerNet (prenájom cudzích FTTH sietí) a DSLNet (VDSL na ST infraštruktúre).",
+    "owner_group": "Orange SA (FR) — v 2023 vstúpil menšinovo slovenský štát cez MH Manažment (cca 9%), majoritu si drží Orange SA",
+    "has_fiber": "yes",
+    "has_tv": "yes",
+    "has_mobile": "yes",
+    "has_convergence": "yes",
+    "bundle_internet_tv_price": 27.68,
+    "bundle_all_price": 49.21,
+    "convergence_discount_eur": 4.92,
+    "score_price_aggression": 3,
+    "score_product_quality": 5,
+    "score_convergence_threat": 5,
+    "score_regional_strength": 5,
+    "score_price_stability": 4,
+    "recommended_telekom_response": "Orange je jediný skutočne konvergentný konkurent Telekomu s porovnateľným portfóliom (mobil č.1 + FTTH + Orange TV). Odporúčanie: (1) držať cenovú paritu Magenta 1 proti Orange 10% zľave — Magenta 1 Ideál 16.50 EUR vs. Orange Ideál internet 16.40 EUR je takmer identický cenový bod; (2) tlačiť kvalitatívnu diferenciáciu Magio TV (vyšší počet kanálov, archív, Magio Go) vs. Orange TV; (3) v mestách, kde Orange má vlastnú FTTH, agresívne retenovať existujúcich Magio zákazníkov pred koncom viazanosti (Orange má 4 mesiace internet zadarmo ako akvizičný ťah); (4) v oblastiach kde Orange beží cez PartnerNet/DSLNet tlačiť vlastnícku FTTH infraštruktúru Telekomu ako kvalitatívnu výhodu.",
+    "competitive_advantage": "Orange má najsilnejšiu mobilnú značku na SR (č.1 trhový podiel, najsilnejšie pokrytie 4G/5G), robustnú rodinnú konvergenciu 'Orange Love' s Love benefitmi škálujúcimi podľa sumy mesačných platieb, a akvizičný ťah '4 mesiace optického internetu zadarmo'. Ceny internetu (11.28 / 16.40 / 21.53) sú mierne pod Telekomom (13.21 / 18.34 / 24.49), teda cca 8-12% cenový undercut na fixe. Konvergenčná zľava 10% pri kombinácii Super paušál + fixná služba (pri sume >40.01 EUR/mes).",
+    "notes": "MSI pokrytie 182 358 SUs z datasetu zodpovedá vlastnej FTTH stope Orange (bez PartnerNet/DSLNet). Cenník platný od 1.1.2025 (úprava len o zmenu DPH). Portfólio: FiberNet (vlastná optika), PartnerNet (cudzia optika - SWAN/Slovanet/O2 Fiber), DSLNet (VDSL po Telekom linkách), Orange TV (IPTV + OTT Orange TV cez internet), Prima (predplatené). Konvergenčný bundle 'Ten Najlepší / Orange Love' poskytuje 10% zľavu na všetky služby pri viazanosti a sume platieb ≥40.01 EUR. Príklad bundle all: Ideál internet 16.40 + Ideál TV 16.40 + Go M paušál 16.41 = 49.21 EUR (po 10% zľave ~44.29 EUR, zľava ~4.92 EUR). V H1 2025 Orange vykázal stabilnú pozíciu, výnosy aj počet zákazníkov. Od 22.4.2026 Orange spustil nové Super paušály (nahradili Go) — pre nových klientov, existujúci môžu zostať.",
+    "research_status": "researched_2026-04-23"
+  }
+]

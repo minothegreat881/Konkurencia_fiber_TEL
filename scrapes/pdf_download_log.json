@@ -1,0 +1,372 @@
+[
+  {
+    "nr": 2,
+    "operator": "DIGI SLOVAKIA, s.r.o.",
+    "url": "https://www.digislovakia.sk/wp-content/uploads/2024/02/INTERNE_Cennik_OTT_01-04-2024.pdf",
+    "file": "002_digi_slovakia_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 308022,
+    "ok": true
+  },
+  {
+    "nr": 3,
+    "operator": "SWAN Mobile, a.s. (4ka)",
+    "url": "https://www.4ka.sk/subory/6716/dokumenty-domacnosti/cenniky/2026_fix/4ka_Cennik_sluzieb_pevnej_siete_01012026.pdf",
+    "file": "003_swan_mobile_a_s_4ka.pdf",
+    "status_code": 200,
+    "bytes": 314753,
+    "ok": true
+  },
+  {
+    "nr": 4,
+    "operator": "Orange Slovensko, a.s.",
+    "url": "https://www.orange.sk/fileadmin/orange/user_uploads/pages/1271/pdf/cennik-sluzieb-opticky-fibernet-fibertv-a-fibertel-2023-12-01.pdf",
+    "file": "004_orange_slovensko_a_s.pdf",
+    "status_code": 200,
+    "bytes": 819094,
+    "ok": true
+  },
+  {
+    "nr": 8,
+    "operator": "ANTIK Telekom s.r.o.",
+    "url": "https://www.antik.sk/documents/view/8351900f-140e-11e9-891e-005056b44b2b/1060/Tarifa_INTERNET_od_15_05_2025.pdf",
+    "file": "008_antik_telekom_s_r_o.pdf",
+    "status_code": 404,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=404, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 10,
+    "operator": "ORANET, s.r.o.",
+    "url": "https://www.oranet.sk/download/CENNIK-INTERNET-ORANET.pdf",
+    "file": "010_oranet_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 66795,
+    "ok": true
+  },
+  {
+    "nr": 16,
+    "operator": "Obecné siete s.r.o",
+    "url": "https://obecnesiete.sk/wp-content/uploads/2025/06/Cennik_sluzieb_OS_od_01082005-1.pdf",
+    "file": "016_obecné_siete_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 167335,
+    "ok": true
+  },
+  {
+    "nr": 17,
+    "operator": "Tlapnet SK",
+    "url": "https://www.tlapnet.cz/storage/downloads/tlapnet_sk/pricelists/cennik-internet-t-sk-2025.pdf",
+    "file": "017_tlapnet_sk.pdf",
+    "status_code": 200,
+    "bytes": 734343,
+    "ok": true
+  },
+  {
+    "nr": 23,
+    "operator": "KONFER net",
+    "url": "https://konfer.sk/wp-content/uploads/2022/12/KONFER_cennik_2022_11.pdf",
+    "file": "023_konfer_net.pdf",
+    "status_code": 200,
+    "bytes": 102516,
+    "ok": true
+  },
+  {
+    "nr": 24,
+    "operator": "Minet Slovakia s.r.o.",
+    "url": "https://www.minet.sk/pdf/pdf/sledovanitv_cenova_ponuka.pdf",
+    "file": "024_minet_slovakia_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 4405,
+    "ok": false,
+    "error": "status=200, first_bytes=b'\\n<!DOCTY'"
+  },
+  {
+    "nr": 24,
+    "operator": "Minet Slovakia s.r.o.",
+    "url": "https://www.minet.sk/pdf/pdf/cennik_domacnost_internet.pdf",
+    "file": "024_minet_slovakia_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 4405,
+    "ok": false,
+    "error": "status=200, first_bytes=b'\\n<!DOCTY'"
+  },
+  {
+    "nr": 24,
+    "operator": "Minet Slovakia s.r.o.",
+    "url": "https://minet.sk/pdf/cennik_optik.pdf",
+    "file": "024_minet_slovakia_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 4364,
+    "ok": false,
+    "error": "status=200, first_bytes=b'\\n<!DOCTY'"
+  },
+  {
+    "nr": 26,
+    "operator": "CondorNet, s.r.o.",
+    "url": "https://www.condornet.sk/webroot/files/CondorNet-CENNIK-OPTIKA_NUO_TV-NET-01-09-2023_web.pdf",
+    "file": "026_condornet_s_r_o.pdf",
+    "ok": false,
+    "error": "HTTPSConnectionPool(host='www.condornet.sk', port=443): Max retries exceeded with url: /webroot/files/CondorNet-CENNIK-OPTIKA_NUO_TV-NET-01-09-2023_we"
+  },
+  {
+    "nr": 26,
+    "operator": "CondorNet, s.r.o.",
+    "url": "http://www.condornet.sk/webroot/files/CondorNet-CENNIK-RADIO-SOHO_NUO_TV-NET-01-10-2021_web.pdf",
+    "file": "026_condornet_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 580283,
+    "ok": true
+  },
+  {
+    "nr": 30,
+    "operator": "Wisper s.r.o.",
+    "url": "https://www.wisper.sk/sites/default/files/subory/wisper_cennik_internet_(od_1.1.2025).pdf",
+    "file": "030_wisper_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 113956,
+    "ok": true
+  },
+  {
+    "nr": 33,
+    "operator": "MAXNETWORK, s.r.o.",
+    "url": "https://www.maxnet.sk/files/cennik.pdf",
+    "file": "033_maxnetwork_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 685429,
+    "ok": true
+  },
+  {
+    "nr": 34,
+    "operator": "RUPKKI s.r.o.",
+    "url": "https://rupkki.sk/wp-content/uploads/2025/02/Cennik-sluzieb.pdf",
+    "file": "034_rupkki_s_r_o.pdf",
+    "status_code": 404,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=404, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 35,
+    "operator": "TES Media, s. r. o.",
+    "url": "https://tes-media.sk/wp-content/uploads/2025/01/Tarifa-OPTIKA-od-1.2.2025.pdf",
+    "file": "035_tes_media_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 421983,
+    "ok": true
+  },
+  {
+    "nr": 38,
+    "operator": "BBXNET, s. r. o.",
+    "url": "https://rebit.sk/dokumenty/na-stiahnutie/bbx_cennik_tarifa_20230904.pdf",
+    "file": "038_bbxnet_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 325622,
+    "ok": true
+  },
+  {
+    "nr": 42,
+    "operator": "Detronics, s.r.o.",
+    "url": "http://www.detronics.sk/download/cennik_internet.pdf",
+    "file": "042_detronics_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 1921876,
+    "ok": true
+  },
+  {
+    "nr": 42,
+    "operator": "Detronics, s.r.o.",
+    "url": "https://www.detronics.sk/download/Cennik_FiberLine_DualPlay_5GLine.pdf",
+    "file": "042_detronics_s_r_o_2.pdf",
+    "status_code": 200,
+    "bytes": 1161727,
+    "ok": true
+  },
+  {
+    "nr": 44,
+    "operator": "E-MAX INTERNET & IT, s.r.o.",
+    "url": "https://e-max.sk/media/files/documents/cenniky/Cennik_pre_poskytovanie_sluzieb_spolocnosti_E-MAX_INTERNET__IT_s.r.o._2025.pdf",
+    "file": "044_e-max_internet_it_s_r_o.pdf",
+    "status_code": 404,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=404, first_bytes=b'\"\"'"
+  },
+  {
+    "nr": 49,
+    "operator": "esmiti",
+    "url": "https://www.esmiti.sk/files/cennik_fyzicke_osoby_2025.pdf",
+    "file": "049_esmiti.pdf",
+    "status_code": 404,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=404, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 53,
+    "operator": "RadioLAN, spol. s r.o.",
+    "url": "https://www.radiolan.sk/dokumenty/tarifa_tvnet_5.pdf",
+    "file": "053_radiolan_spol_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 273678,
+    "ok": true
+  },
+  {
+    "nr": 58,
+    "operator": "HGdata s.r.o.",
+    "url": "https://teatro.eu/dokumenty/hgdata/cennik-kezmarok.pdf",
+    "file": "058_hgdata_s_r_o.pdf",
+    "status_code": 403,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=403, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 58,
+    "operator": "HGdata s.r.o.",
+    "url": "https://teatro.eu/dokumenty/hgdata/cennik.pdf",
+    "file": "058_hgdata_s_r_o.pdf",
+    "status_code": 403,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=403, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 59,
+    "operator": "RSNET s.r.o.",
+    "url": "https://teatro.eu/dokumenty/rsnet/cennik2025_rsnet.pdf",
+    "file": "059_rsnet_s_r_o.pdf",
+    "status_code": 403,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=403, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 61,
+    "operator": "DTNET (Teatro)",
+    "url": "https://teatro.eu/dokumenty/dtnet/cennik.pdf",
+    "file": "061_dtnet_teatro.pdf",
+    "status_code": 403,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=403, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 91,
+    "operator": "Fibris, s.r.o.",
+    "url": "http://fibris.sk/files/cennik_internet.pdf",
+    "file": "091_fibris_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 64721,
+    "ok": true
+  },
+  {
+    "nr": 92,
+    "operator": "LEVONET, s.r.o.",
+    "url": "https://www.levonet.sk/wp-content/uploads/2024/12/LEVONET_VLAN-CENNIK-TEATRO-01.01.2025.pdf",
+    "file": "092_levonet_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 483034,
+    "ok": true
+  },
+  {
+    "nr": 97,
+    "operator": "Gemernet s.r.o.",
+    "url": "https://www.gemernet.sk/pdf/G-net_cennik_2025_04.pdf",
+    "file": "097_gemernet_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 136386,
+    "ok": true
+  },
+  {
+    "nr": 99,
+    "operator": "Televízne káblové rozvody, s.r.o. Humenné",
+    "url": "https://www.tkrhumenne.sk/wp-content/uploads/2025/04/tarifa-1-2025.pdf",
+    "file": "099_televízne_káblové_rozvody_s_r_o_humenné.pdf",
+    "status_code": 200,
+    "bytes": 154105,
+    "ok": true
+  },
+  {
+    "nr": 116,
+    "operator": "M A R T I C O, spol. s r.o.",
+    "url": "https://www.martico.sk/files/tarifa_cennik_sluzieb_internet_ftth_01_05_2021.pdf",
+    "file": "116_m_a_r_t_i_c_o_spol_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 54293,
+    "ok": true
+  },
+  {
+    "nr": 116,
+    "operator": "M A R T I C O, spol. s r.o.",
+    "url": "https://www.marticonet.sk/files/tarifa_cennik_sluzieb_internet_01_07_2025.pdf",
+    "file": "116_m_a_r_t_i_c_o_spol_s_r_o_2.pdf",
+    "ok": false,
+    "error": "HTTPSConnectionPool(host='www.marticonet.sk', port=443): Max retries exceeded with url: /files/tarifa_cennik_sluzieb_internet_01_07_2025.pdf (Caused b"
+  },
+  {
+    "nr": 119,
+    "operator": "Ing. Petr Martinčík ČadcaNet",
+    "url": "https://www.cadcanet.sk/images/stories/DOKUMENTY/Cennik.pdf",
+    "file": "119_ing_petr_martinčík_čadcanet.pdf",
+    "status_code": 200,
+    "bytes": 106131,
+    "ok": true
+  },
+  {
+    "nr": 131,
+    "operator": "TV-SKV s.r.o.",
+    "url": "http://skv1.sk/admin/uploaded/tarifa%20%C4%8D.%2016_2025%20TV-net_2.pdf",
+    "file": "131_tv-skv_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 120226,
+    "ok": true
+  },
+  {
+    "nr": 138,
+    "operator": "Folkiš",
+    "url": "http://www.folkis.sk/files/cennik_internet.pdf",
+    "file": "138_folkiš.pdf",
+    "status_code": 200,
+    "bytes": 364126,
+    "ok": true
+  },
+  {
+    "nr": 142,
+    "operator": "Rebit",
+    "url": "https://rebit.sk/dokumenty/na-stiahnutie/bbx_cennik_tarifa_20230904.pdf",
+    "file": "142_rebit.pdf",
+    "status_code": 200,
+    "bytes": 325622,
+    "ok": true
+  },
+  {
+    "nr": 145,
+    "operator": "ZHNET (Teatro)",
+    "url": "https://teatro.eu/dokumenty/zhnet/cennik.pdf",
+    "file": "145_zhnet_teatro.pdf",
+    "status_code": 403,
+    "bytes": 0,
+    "ok": false,
+    "error": "status=403, first_bytes=b'<!DOCTYP'"
+  },
+  {
+    "nr": 154,
+    "operator": "Ma-NET Team s.r.o.",
+    "url": "https://ma-net.sk/wp-content/uploads/2019/02/cennik.pdf",
+    "file": "154_ma-net_team_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 327600,
+    "ok": true
+  },
+  {
+    "nr": 174,
+    "operator": "MM-Networks s.r.o.",
+    "url": "https://www.2mnet.sk/data/cennik-internet.pdf",
+    "file": "174_mm-networks_s_r_o.pdf",
+    "status_code": 200,
+    "bytes": 196931,
+    "ok": true
+  }
+]

@@ -1,0 +1,1041 @@
+=== PDF: https://www.levonet.sk/wp-content/uploads/2024/12/LEVONET_VLAN-CENNIK-TEATRO-01.01.2025.pdf ===
+Operator nr: 92
+Operator: LEVONET, s.r.o.
+Pages: 11
+
+--- Page 1 ---
+KATALÓG SLUŽIEB – CENNÍK
+Platnosť od 01.01.2025
+Účinnosť od 01.01.2025
+Všetky ceny uvedené v cenníku sú s DPH
+LEVONET s.r.o. V-LAN s.r.o.
+Nám. Majstra Pavla 38, 054 01 Levoča Pri podkove 5, 054 01 Levoča
+ICO: 36480983 ICO: 46794654
+DIC: 2020035908 DIC: 2023575070
+IC DPH: SK2020035908 IC DPH: SK2023575070
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 2 ---
+1. INTERNET PRE DOMÁCNOSTI
+Internetové služby
+Pevné pripojenie do internetu pre domácnosti prostredníctvom bezdrôtového pripojenia, alebo opticko-
+metalickej infraštruktúry. Pri službe predpokladáme priame pripojenie jedného počítača, herných konzol,
+alebo malých počítačových sietí nenáročných firemných užívateľov.
+Prenosová rýchlosť pripojenia nie je garantovaná a závisí od konfigurácie počítača užívateľa a aktuálne
+aplikovanej agregácie.
+1.1 TEATRO INTERNET AIR
+TEATRO INTERNET AIR je pripojenie realizované v pásme 5 GHz, pozostáva z rádiového zariadenia do
+vonkajšieho prostredia umiestneného na konzolke, do 10 m UTP kabeláže, konfiguráciou pristupujúceho
+zariadenia, základného zabezpečenia.
+AIR 6 AIR 15 AIR MAXI 351
+6 Mbps 15 Mbps 35 Mbps
+Maximálna dosahovaná
+rýchlosť / / /
+(download/upload)
+1 Mbps 2 Mbps 5 Mbps
+Mesačný objem dát neobmedzene neobmedzene neobmedzene
+Mesačný poplatok po
+uplatnení všetkých 11,17 € 15,27 € 16,30 €
+dostupných zliav
+Zriaďovací poplatok, viazanosť, benefity
+BEZ VIAZANOSTI
+Zriaďovací poplatok 101,48 € 101,48 € 101,48 €
+Mesačný poplatok 14,25 € 18,35 € 19,37 €
+VIAZANOSŤ 12 MESIACOV
+Zriaďovací poplatok 50,23 € 50,23 € 50,23 €
+Mesačný poplatok 12,20 € 16,30 € 17,32 €
+VIAZANOSŤ 24 MESIACOV
+Zriaďovací poplatok ZRIADENIE ZADARMO ZRIADENIE ZADARMO ZRIADENIE ZADARMO
+Mesačný poplatok 12,20 € 16,30 € 17,32 €
+DODATOČNE BENEFITY
+EKO ZĽAVA3 -1,03 €/mes -1,03 €/mes -1,03 €/mes
+Jednorazový poplatok: od 60,00 EUR
+(záruka 24 mesiacov, servis počas platnosti zmluvy)
+WIFI ROUTER
+Prenájom zariadenia: 2,00 – 3,00 EUR / mes
+(záruka počas platnosti zmluvy, servis počas platnosti zmluvy)
+1 Tarif Teatro Internet AIR MAXI po overení dostupnosti
+3 Zľava z mesačného poplatku pri „ekologickom“ využívaní služby – využívanie zákazníckej zóny / elektronické zasielanie
+faktúr
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 3 ---
+1.2 TEATRO INTERNET OPTIK / OPTICKÉ TARIFY
+TEATRO INTERNET OPTIK, pripojenie je realizované pomocou optických rozvodov, v rámci interiéru
+pozostáva z kabeláže UTP do 10 m. V cene zriadenia je aj konfigurácia pristupujúceho zariadenia, základné
+zabezpečenie.
+OPTICKÉ TARIFY - pevné pripojenie do internetu pre domácnosti prostredníctvom bezdrôtového
+pripojenia, alebo opticko-metalickej infraštruktúry. Pri službe predpokladáme priame pripojenie jedného
+počítača, herných konzol, alebo malých počítačových sietí nenáročných firemných užívateľov. Prenosová
+rýchlosť pripojenia nie je garantovaná a závisí od konfigurácie počítača užívateľa a aktuálne aplikovanej
+agregácie.
+BASIC STANDARD RAPID GIGA
+1
+20Mbps 60 Mbps 100 Mbps
+Maximálna 1 000 Mbps
+dosahovaná rýchlosť / / / /
+(download/upload) 1 000 Mbps
+1Mbps 10 Mbps 100 Mbps
+Mesačný objem dát neobmedzene neobmedzene neobmedzene neobmedzene
+Mesačný poplatok
+po uplatnení
+11,17 € 15,27 € 17,32 € 21,42 €
+všetkých
+dostupných zliav
+Zriaďovací poplatok, viazanosť, benefity
+BEZ VIAZANOSTI
+Zriaďovací poplatok 101,48 € 101,48 € 101,48 € 101,48 €
+Mesačný poplatok 14,25 € 18,35 € 20,40 € 24,50 €
+VIAZANOSŤ 12 MESIACOV
+Zriaďovací poplatok 50,23 € 50,23 € 50,23 € 50,23 €
+Mesačný poplatok 12,20 € 16,30 € 18,35 € 22,45 €
+VIAZANOSŤ 24 MESIACOV
+ZRIADENIE ZRIADENIE ZRIADENIE ZRIADENIE
+Zriaďovací poplatok
+ZADARMO ZADARMO ZADARMO ZADARMO
+Mesačný poplatok 12,20 € 16,30 € 18,35 € 22,45 €
+DODATOČNE BENEFITY
+EKO ZĽAVA3 -1,03 €/mes -1,03 €/mes -1,03 €/mes -1,03 €/mes
+Jednorazový poplatok: od 60,00 EUR
+(záruka 24 mesiacov, servis počas platnosti zmluvy)
+WIFI ROUTER
+Prenájom zariadenia: 2,00 – 3,00 EUR / mes
+(záruka počas platnosti zmluvy, servis počas platnosti zmluvy)
+1 V prípade samostatných optických prípojok FTTH je potrebné prenajať si Optický konvertor - ONU. Jednorázový
+poplatok za prenájom Optického konvertora ONU počas celej doby trvania zmluvy o pripojení je 50,23€.
+2 V prípade technickej potreby môže byť pri zriadení služby Wifi router nahradení za zariadenie ONU. ONU zariadenie je
+plnohodnotnou náhradou Wifi routra, je vo vlastníctve Poskytovateľa a je zapožičané užívateľovi počas celej doby
+využívania služby.
+3 Zľava z mesačného poplatku pri „ekologickom“ využívaní služby – využívanie zákazníckej zóny / elektronické zasielanie
+faktúr
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 4 ---
+2. DIGITÁLNA TELEVÍZIA - TEATRO TV
+Službu retransmisie zabezpečuje DSI Data a.s.
+2.1 AKTIVÁCIA TEATRO TV
+Cena Cena
+Cena bez
+Služba s viazanosťou s viazanosťou
+viazanosti
+12 mesiacov 24 mesiacov
+Aktivácia prvej TeatrO TV v domácnosti 2 101,48 € 50,23 € 0,00 €
+Aktivácia ďalšej TeatrO TV v domácnosti 1 101,48 € 50,23 € 19,48 €
+1Týmto sa rozumie vykonanie potrebných prác a dodávka potrebných zariadení na rovnakej adrese prípojky. Súčasťou
+služby „Aktivácia ďalšej TeatrO TV v domácnosti“ je dodávka potrebného STB Switcha, max.10m eth. kábla, doplnkový
+inštalačný materiál, práca technika.
+2Pokiaľ na mieste aktivácie prvej TeatrO TV nie je zriadená optická prípojka, bude táto zriadená v cenách ako u TeatrO
+InterneT.
+2.2 ZARIADENIA POTREBNÉ K PREVÁDZKE TEATRO TV
+Pre prevádzku služby TeatrO TV je potrebné každý TV prijímač vybaviť digitálnym STB (Set-top-box)
+zariadením – TeatrO BoX. Na jednu zmluvu je možné aktivovať najviac 4 zariadenia
+SET-TOP-BOX
+Predaj STB zariadenia jednorazovo 101,48 €
+Prenájom STB zariadenia mesačne 2,00 €
+Pri vrátení prenajatého STB zariadenia je potrebné zachovať pôvodný obal zariadenia a v prípade opotrebovania
+diaľkového ovládača, poškodenia zariadenia, je prevádzkovateľ oprávnený požadovať náhradu škody v takej výške, ktorá
+uvedie zariadenie do bezchybného stavu.
+2.3 PROGRAMOVÁ PONUKA
+Pre prevádzku služby TeatrO TV je potrebné každý TV prijímač vybaviť digitálnym STB (Set-top-box)
+zariadením – TeatrO BoX.
+SET-TOP-BOX
+1.SET-TOP-BOX mesačne Podľa vybraného balíčka
+Programová ponuka pre 2.-4.STB mesačne 1,03 € / ks
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 5 ---
+2.3 TEATRO TV – TV BALÍČKY*
+Maximálny
+Názov TV Nahrávanie
+Obsah TV balíčka počet TV Mesačný poplatok
+balíčka nPVR1
+programov
+ZÁKLADNÁ Základný programový
+80 12 hodín 8,10 €
+TEATRO TV balíček
+Pri viazanosti
+IDEÁLNA Základná TV 13,22 €
+120 24 hodín
+TEATRO TV + 3 voliteľné balíčky Bez viazanosti
+15,79€
+Pri viazanosti
+SKVELÁ Základná TV 18,35 €
+150 48 hodín
+TEATRO TV + 6 voliteľných balíčkov Bez viazanosti
+23,47 €
+1 nPVR – sieťový osobný videorekordér s kapacitou N hodín pre nahrávky,nahrávka môže byť najviac 30 dní stará.
+2 TV archív je dostupný pre najsledovanejšie TV stanice.
+2.3.1 ZÁKLADNÁ TEATRO TV
+ZÁKLADNÝ PROGRAMOVÝ BALÍČEK*
+Jednotka HD Life TV CNN TV7HD
+Dvojka HD A11 TRT World HD TV Zemplín
+:24 M1 HD TVP Info HD TV Romana HD
+Šport HD M2 HD TVP World HD Západoslovenská televízia
+ČT1 HD Deutsche Welle TVP Polonia HD TV Ružomberok
+ČT2 HD Duna HD TV Dolný Kubín HD TV Liptov
+ČT24 HD Duna World HD TV Severka TV Reduta
+TV Noe HD FREEDOM TV Raj HD TV Hronka
+TV Lux HD Espreso TV RTV PD TV Levoča HD
+CE TV Current Time HD TV Bratislava HD Régio TV HD
+TV8 HD France 24 HD (en) TV Rimava TV Florena
+France 24 HD (fr) TV Doktor
+DOPLNKOVÝ PROGRAMOVÝ BALÍČEK –
+zadarmo k balíčku Československý
+Šláger Muzika TURBO TV Rai Uno TVP Kultura
+Šláger Originál ORF 1 Rai Tre TVP Sport
+SENZI ORF 2 BBC News TVP Historia
+English Club HD ZDF HD EuroNews TVP1 HD
+Retro Music Television KiKA HD Tageschau24 TVP2 HD
+Folklorika Das Erste HD cnl TVP3 Kraków
+Premium HD
+*Cena služby „Základná TV“ neobsahuje licenčné poplatky za komerčné kanály.
+Retransmisiu zabezpečuje spoločnosť DSI DATA, a. s. Zmena programovej ponuky vyhradená.
+Ponuka platná od 01.01.2025
+**Zmena skladby programových balíkov je vyhradená
+*** Aktuálny kompletný zoznam TV staníc Vám radi poskytneme v zákazníckom centre spoločnosti.
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 6 ---
+2.3.2 TEATRO TV – VOLITEĽNĚ BALÍČKY*
+PROGRAMOVÉ BALÍČKY 2,56 €/ks/mes
+Z dôvodu licenčných práv je obmedzená možnosť aktivácie voliteľných Balíčkov bez súčasnej aktivácie Balíčka 1 – Československý
+ČESKOSLOVENSKÝ RODINNÝ 1 CHLAPSKÝ ŠPORTOVÝ
+Markíza HD Paprika TV Discovery Channel HD Nova Sport 1 HD
+Markíza Klasik FilmBox Stars TLC HD Nova Sport 2 HD
+Markíza KRIMI HD FilmBox ID Sport 1 HD
+Doma HD, Dajto HD Travel Channel HD Eurosport HD Sport 2 HD
+Wau HD, RIK HD Óčko HD Eurosport 2 HD Arena Sport 1 HD
+JOJ HD, JOJ Plus HD Óčko Expres HD Animal Planet HD Arena Sport 2
+JOJ Cinema HD Óčko Star HD Food Network HD
+JOJ Šport HD, JOJ 24 HD Óčko Black HD HG TV
+JOJ SVET, Jojko HD CS Film HD
+TA3 HD CS Horror HD
+Nova International HD CS History HD
+Prima SK HD, Prima COOL SK CS Mystery HD
+Prima LOVE SK
+TV Barrandov HD
+KINO BARRANDOV HD
+BARRANDOV KRIMI HD, CNN
+RODINNÝ 2 MIX DOKUMENTARNY ŠTEKLIVÝ
+Spektrum Home AXN Viasat Explore HD Brazzers TV HD
+Film+ HD AXN White Viasat History HD Private TV
+AMC HD AXN Black Viasat Nature HD EXTASY TV HD
+Epic Drama HD Extreme Sports Channel National Geographic HD LEO TV HD
+Film Europe HD Golf Channel National Geographic Wild HD Hustler TV HD
+Film Europe+ HD STORY4 CZ LOVE NATURE HD Dorcel TV HD
+BBC FIRST HD Arcadia HD, BBC Earth HD Playboy TV HD
+DETSKÝ HUDOBNÝ ŠTÝL MEDZINARODNÝ
+NICKELODEON MTV Europe Fishing and hunting TV5 Monde
+Minimax MTV Hits Fashion TV CZ&SK HD Kabel1
+Jim Jam MTV 90s Mňam TV WELT
+Disney Channel MTV 80s Spektrum HD SUPER RTL
+Baby TV club MTV History HD RTL, RTL 2
+Nickelodeon Junior MTV 00s E!Entertainment HD Sixx
+Cartoon Network REBEL Hobby TV HD ProSieben
+LALA TV HD RELAX Body in Balance HD SAT.1
+Nicktoons, Tviq HD Deluxe Music Auto motor a Sport CZ HD n-tv, RTL NITRO, vox
+Disney Junior, Cartoonito iConcerts HD Nautical Channel HD Al Jazeera HD
+MAĎARSKÝ 1 MAĎARSKÝ 2 UKRAJINSKÝ
+RTL HD hu Muzsika TV 1+1 International
+RTL Gold Sorozat+ Kvartal TV
+Cool TV RTL HÁROM 1+1 United news maratón
+Galaxy4 RTL KETTO FilmUA DRAMA
+Film+ hu TV4 Dacha, Kus-Kus
+M5 HD STORY4 36,6
+Star Cinema, Star Family
+M4 Sport HD
+SXport, Rybalka TV
+Super TV 2
+* Zmena skladby programových balíkov je vyhradená
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 7 ---
+2.3.3 PRÉMIOVÉ PROGRAMOVÉ BALÍČKY*
+Mesačne
+Balíček CINEMAX
+3,08 €
+Cinemax HD, Cinemax 2 HD
+Balíček HBO
+6,15 €
+HBO HD, HBO 2 HD, HBO 3 HD
+Balíček HBO a VIDEO
+9,23 €
+HBO HD, HBO 2 HD, HBO 3 HD, HBO MAX
+Balíček HBO Max Pack a VIDEO
+11,28 €
+HBO HD, HBO 2 HD, HBO 3 HD, HBO MAX, Cinemax HD, Cinemax 2 HD
+Balíček Kinobox
+2,56 €
+Filmbox Family, Filmbox Extra HD, Filmbox Premium HD
+Balíček Superbox
+Filmbox Family, Filmbox Premium HD, Filmbox Extra HD, Fightbox HD, Fashionbox HD, 3,06 €
+Docubox HD, Erox HD, Eroxxx HD, 360 Tunebox HD
+Balíček Kompletka Pri viazanosti 34,75 €
+Základná TV + všetky programové balíčky
+Bez viazanosti 46,54 €
+Balíček TV VIP Pri viazanosti 47,05 €
+Základná TV + všetky programové balíčky + všetky prémiové balíčky Bez viazanosti 63,44 €
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 8 ---
+3. TEATRO COMBO - BALÍČKY SLUŽIEB
+Akciová ponuka nie je kombinovateľná s ďalšími akciovými ponukami.
+Mesačné poplatky
+INTERNET
+Combo balíček
+BASIC 20/1 STANDARD 60/10 RAPID 100/100 GIGA 1000/1000
+TV BALÍČEK
+ZÁKLADNÁ TV
+Mesačný poplatok 18,35 € 21,42 € 22,45 € 25,52 €
+pri uplatnení všetkých + 1 mes TV VIP + 2 mes TV VIP + 3 mes TV VIP + 3 mes TV VIP
+dostupných zliav
+bez viazanosti 22,35 € 26,45 € 28,50 € 32,60 €
+IDEÁLNA TV
+Mesačný poplatok 23,47 € 26,55 € 27,57 € 30,65 €
+pri uplatnení všetkých + 1 mes TV VIP + 2 mes TV VIP + 6 mes TV VIP + 6 mes TV VIP
+dostupných zliav
+bez viazanosti 27,47 € 31,57 € 33,62 € 37,72 €
+SKVELÁ TV
+Mesačný poplatok 28,60 € 31,67 € 32,70 € 35,77 €
+pri uplatnení všetkých + 1 mes TV VIP + 2 mes TV VIP + 9 mes TV VIP + 9 mes TV VIP
+dostupných zliav
+bez viazanosti 32,60 € 36,70 € 38,75 € 42,85 €
+Zriaďovací poplatok - Bez viazanosti 101,48 €
+Zriaďovací poplatok - viazanosť 12 mes. 50,23 €
+Zriaďovací poplatok - viazanosť 24 mes. ZADARMO
+Jednorazový poplatok: od 60,00 EUR
+(záruka 24 mesiacov, servis počas platnosti zmluvy)
+WIFI ROUTER
+Prenájom zariadenia: 2,00 – 3,00 EUR / mes
+(záruka počas platnosti zmluvy, servis počas platnosti zmluvy)
+• Mobilná aplikácia až na 5 zariadení
+DOPLNKOVÉ FUNKCIE • TV Archív až na 14 dní
+• Zastav, pretoč, pusti znovu
+ZADARMO • Nahrávanie na sieťový disk Nvr
+• Videopožičovňa
+Kompletná televízna ponuka – benefit uplatnený len pri
+TV VIP
+viazanosti na 24 mesiacov
+EKO ZĽAVA -1,03 EUR/mesiac/zmluva
+1 V prípade samostatných optických prípojok FTTH je potrebné prenajať si Optický konvertor - ONU. Jednorazový
+poplatok za prenájom Optického konvertora ONU počas celej doby trvania zmluvy o pripojení je 50,23€. V prípade
+záujmu o mesačnú platbu za prenájom je poplatok za prenájom Optického konvertora ONU 2,00€ mesačne. Pri
+programoch TeatrO Internet Standard, Rapid a GIGA s viazanosťou na 24 mes. je možné dostať optický konvertor ONU do
+prenájmu za 1,03€ v prípade nevyužitia akcie Akciové mesiace zadarmo.
+2 V prípade technickej potreby môže byť pri zriadení služby Wifi router nahradení za zariadenie ONU. ONU zariadenie je
+plnohodnotnou náhradou Wifi routra, je vo vlastníctve Poskytovateľa a je zapožičané užívateľovi počas celej doby
+využívania služby.
+3 EKO ZĽAVA z mesačného poplatku pri „ekologickom“ využívaní služby – využívanie zákazníckej zóny / elektronické
+zasielanie faktúr
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 9 ---
+4. ZARIADENIA
+Cena
+WIFI router Od 61,50 €
+WIFI router – prenájom zariadenia 2,00 €/mes
+WIFI router – gigové porty Od 82,00 €
+WIFI router – gigové porty – prenájom zariadenia 3,00 €/mes
+STB switch* - zariadenie na pripojenie viacerých STB od 10,25 €
+ONU1* – Optický konvertor jednoportový na pripojenie do zariadení do optickej siete Od 50,23 €
+ONU4* – Optický konvertor štvorportový na pripojenie do zariadení do optickej siete Od 101,48 €
+Diaľkové ovládanie k TeatrO boxu 15,00 €
+* prenájom zariadení môžete zaplatiť buď jednorazovým poplatkom, alebo sa môžete rozhodnúť platiť za
+prenájom mesačne, podľa tabuľky vyššie.
+5. DOPLNKOVÉ SLUŽBY A MATERIÁL
+SLUŽBA POPIS SLUŽBY Cena
+Pod neoprávnenou reklamáciou sa chápe oprava služby
+z dôvodu poruchy, nefunkčnosti služby zapríčinenej
+Neoprávnená reklamácia 2 20,00 €
+neodborným alebo nedbalým zásahom do zariadení zo strany
+zákazníka
+Servis služby Premiestnenie antény, wifi routra, dodatočná kabeláž, apod…
+20,00€
+vyžiadaný zo strany zákazníka poplatok nezahŕňa cenu dodatočného materiálu
+Zmena nastavení na diaľku
+Napr. Zmena hesla, wifi siete 15,00 €
+vyžiadaná zo strany zákazníka
+Inštalácia 1 Zriadenie prípojky Optika, Metalika, Anténa 101,48 €
+Prekládka, + viazanosť 1 Prekládka miesta pripojenia, pôvodná viazanosť +24 mesiacov 25,00 €
+Prekládka bez zmeny
+Prekládka miesta pripojenia bez zmeny viazanosti 50,00 €
+viazanosti 1
+Prechod na GIGA Prechod na internet GIGA vo viazanosti 20,00 €
+Výmena antény z dôvodu Prechod z tarifu WIFI na tarif OPTIK s výmenou antény z SXT
+50,00 €
+zmeny tarifu na 60 Ghz anténu.
+Znovupripojenie Znovupripojenie po odpojení z dôvodu neplatenia faktúr 15,00 €
+Zmena zmluvy Administratívna zmena v zmluve, zmena subjektu 5,00 €
+Verejná IP Statická verejná IP adresa 5€/mes
+Upomienka Upomienka z dôvodu neplatenia faktúr 5,00 €
+Administratívne úkony vyžiadané
+Opakované zaslanie dokumentov (faktúr, zmlúv apod.) 3,00 €
+zo strany zákazníka
+Zmluvná pokuta Výška závisí od využívaného tarifu, dĺžky viazanosti a uplatnených zliav
+(Z*v1)+(99/V*v2)+M
+Z – poskytnutá zľava počas viazanosti za mesiac (uvádza sa vo faktúre)
+Vzorec pre výpočet zmluvnej
+V – dlžka viazanosti
+pokuty V1 – počet mesiacov využitej viazanosti
+V2 – počet mesiacov do konca viazanosti
+M – zariadenie poskytnuté zdarma pri viazanosti (uvádza sa v prvej faktúre na
+začiatku viazanosti)
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 10 ---
+SERVIS MJ Cena
+Konfigurácia Routra zakúpeného samostatne 20,50 €
+Práca technika servis 30 min 10,25 €
+Práca technika na PC 30 min 20,50 €
+Lišta s prácou a drobným inštalačným materiálom 1 m 5,13 €
+Prechod cez stenu - vŕtanie 1 ks 5,13 €
+Manipulácia kábla do podlahových rohových líšt 1 m 3,08 €
+Práca technika na Servri 30 min 10,25 €
+Práca technika na Sieti - konfigurácia 30 min 20,50 €
+Práca technika - Budovanie infraštruktúry 30 min 61,50 €
+Práca technika - Diagnostika závady na PC 30 min 51,25 €
+Práca technika - Diagnostika na Servri 30 min 102,50 €
+Práca technika - Diagnostika na Sieti 30 min 205,00 €
+METALICKÁ INFRAŠTRUKTÚRA - PRÁCE MJ Cena
+Sieťová karta - materiál + práca technika 1ks 9,23 €
+Spínaný zdroj napájania 5-12V 1ks 9,23 €
+Patchcord metalický 0,5m 1ks 1,03 €
+Patchcord metalický 1m 1ks 2,05 €
+Patchcord metalický 2m 1ks 3,08 €
+Patchcord metalický 3m 1ks 5,13 €
+Patchcord metalický 5m 1ks 7,18 €
+Ethernetový kábel s ukončením 1m 1,03 €
+Spojka Ethernet RJ45, Krono 1ks 5,13 €
+Koncovka RJ45 + nalisovanie 1ks 1,03 €
+Dátová zásuvka na stenu jednoportová, práca + materiál 1ks 9,23 €
+Dátová zásuvka na stenu dvojportová, práca + materiál 1ks 15,38 €
+OPTICKÁ INFRAŠTRUKTÚRA - PRÁCE MJ Cena
+Zváranie optických vlákien 1 ks 15,38 €
+Manipulácia s káblom pri zváraní do 12 vl. 1 ks 30,75 €
+Manipulácia s káblom pri zváraní od 13 vl. 1 ks 51,25 €
+Meranie optickej siete 1 ks 15,38 €
+Meranie optickej siete s protokolom 1 ks 30,75 €
+Ochrana zvaru 1ks 1,03 €
+Optický adaptér simplex 1 ks 3,08 €
+Optický adaptér duplex 1 ks 5,13 €
+Optický pigtail SC, ST 9/125 G652D, PC 1 ks 10,25 €
+Patchcord optický simplex 9/125, PC 1ks 15,38 €
+Patchcord optický duplex 9/125, PC 1ks 20,50 €
+Krabička na zvar jednoduchá 1 ks 15,38 €
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+--- Page 11 ---
+Optický prevodník, SFP, 100Mbps 1ks 51,25 €
+Optický prevodník, SFP, 1000Mbps 1ks 61,50 €
+Optická spojka - vaňa 1ks 51,25 €
+Optický kábel 2 žilový 1m 1,03 €
+Optický kábel 4 žilový 1m 2,05 €
+Optický kábel 12 žilový 1m 3,08 €
+Optický kábel 24 žilový 1m 4,10 €
+INÉ MJ Cena
+Dopravné náklady servis 1km 1,10 €
+ZMENA PARAMETROV SLUŽBY TEATRO
+- Program prístupu do internetu je možné meniť smerom hore bezplatne, ale vždy len k 1. dňu v
+mesiaci.
+- Žiadosť o zmenu programu je potrebné podať najneskôr do konca pracovnej doby posledného dňa v
+mesiaci, po ktorom začína mesiac, v ktorom má byť program užívaný.
+- Žiadosť sa podáva písomne, mailom alebo osobne na zákazníckom centre podpisom dodatku k
+zmluve o zmene programu. Iná možnosť podania žiadosti o zmenu programu nie je prípustná.
+- Záväzná je vždy ostatná podaná žiadosť o zmenu programu v danom mesiaci.
+ZÁKAZNÍCKE CENTRUM: LEVONET s.r.o, Nám. Majstra Pavla 38, 054 01 Levoča
+TEL: 053/321 11 32 WEB: www.levonet.sk E-mail: levonet@levonet.sk FB: Teatro od Levonetu
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+LEVONET s.r.o.
+Nám. Majstra Pavla 38, 054 01 Levoča
+ICO: 36480983
+DIC: 2020035908
+IC DPH: SK2020035908 | V-LAN s.r.o.
+Pri podkove 5, 054 01 Levoča
+ICO: 46794654
+DIC: 2023575070
+IC DPH: SK2023575070
+
+Table p.2 #1:
+ |  | AIR 6 |  |  | AIR 15 | AIR MAXI 351 |  | 
+Maximálna dosahovaná
+rýchlosť
+(download/upload) |  | 6 Mbps
+/
+1 Mbps |  |  | 15 Mbps
+/
+2 Mbps | 35 Mbps
+/
+5 Mbps |  | 
+Mesačný objem dát |  | neobmedzene |  |  | neobmedzene | neobmedzene |  | 
+Mesačný poplatok po
+uplatnení všetkých
+dostupných zliav |  | 11,17 € |  |  | 15,27 € | 16,30 € |  | 
+Zriaďovací poplatok, viazanosť, benefity |  |  |  |  |  |  |  | 
+ | BEZ VIAZANOSTI |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | 101,48 € |  |  | 101,48 € | 101,48 € |  | 
+Mesačný poplatok |  | 14,25 € |  |  | 18,35 € | 19,37 € |  | 
+ | VIAZANOSŤ 12 MESIACOV |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | 50,23 € |  |  | 50,23 € | 50,23 € |  | 
+Mesačný poplatok |  | 12,20 € |  |  | 16,30 € | 17,32 € |  | 
+ | VIAZANOSŤ 24 MESIACOV |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | ZRIADENIE ZADARMO |  |  | ZRIADENIE ZADARMO | ZRIADENIE ZADARMO |  | 
+Mesačný poplatok |  | 12,20 € |  |  | 16,30 € | 17,32 € |  | 
+ | DODATOČNE BENEFITY |  |  |  |  |  |  | 
+EKO ZĽAVA3 |  | -1,03 €/mes |  |  | -1,03 €/mes | -1,03 €/mes |  | 
+WIFI ROUTER |  |  |  | Jednorazový poplatok: od 60,00 EUR |  |  |  | 
+ |  |  |  | (záruka 24 mesiacov, servis počas platnosti zmluvy) |  |  |  | 
+ |  |  |  | Prenájom zariadenia: 2,00 – 3,00 EUR / mes |  |  |  | 
+ |  |  |  | (záruka počas platnosti zmluvy, servis počas platnosti zmluvy) |  |  |  | 
+
+Table p.3 #1:
+ |  | BASIC | STANDARD |  | RAPID | GIGA
+1 |  | 
+Maximálna
+dosahovaná rýchlosť
+(download/upload) |  | 20Mbps
+/
+1Mbps | 60 Mbps
+/
+10 Mbps |  | 100 Mbps
+/
+100 Mbps | 1 000 Mbps
+/
+1 000 Mbps |  | 
+Mesačný objem dát |  | neobmedzene | neobmedzene |  | neobmedzene | neobmedzene |  | 
+Mesačný poplatok
+po uplatnení
+všetkých
+dostupných zliav |  | 11,17 € | 15,27 € |  | 17,32 € | 21,42 € |  | 
+Zriaďovací poplatok, viazanosť, benefity |  |  |  |  |  |  |  | 
+ | BEZ VIAZANOSTI |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | 101,48 € | 101,48 € |  | 101,48 € | 101,48 € |  | 
+Mesačný poplatok |  | 14,25 € | 18,35 € |  | 20,40 € | 24,50 € |  | 
+ | VIAZANOSŤ 12 MESIACOV |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | 50,23 € | 50,23 € |  | 50,23 € | 50,23 € |  | 
+Mesačný poplatok |  | 12,20 € | 16,30 € |  | 18,35 € | 22,45 € |  | 
+ | VIAZANOSŤ 24 MESIACOV |  |  |  |  |  |  | 
+Zriaďovací poplatok |  | ZRIADENIE
+ZADARMO | ZRIADENIE
+ZADARMO |  | ZRIADENIE
+ZADARMO | ZRIADENIE
+ZADARMO |  | 
+Mesačný poplatok |  | 12,20 € | 16,30 € |  | 18,35 € | 22,45 € |  | 
+ | DODATOČNE BENEFITY |  |  |  |  |  |  | 
+EKO ZĽAVA3 |  | -1,03 €/mes | -1,03 €/mes |  | -1,03 €/mes | -1,03 €/mes |  | 
+WIFI ROUTER |  |  |  | Jednorazový poplatok: od 60,00 EUR |  |  |  | 
+ |  |  |  | (záruka 24 mesiacov, servis počas platnosti zmluvy) |  |  |  | 
+ |  |  |  | Prenájom zariadenia: 2,00 – 3,00 EUR / mes |  |  |  | 
+ |  |  |  | (záruka počas platnosti zmluvy, servis počas platnosti zmluvy) |  |  |  | 
+
+Table p.4 #1:
+Služba | Cena bez
+viazanosti | Cena
+s viazanosťou
+12 mesiacov | Cena
+s viazanosťou
+24 mesiacov
+Aktivácia prvej TeatrO TV v domácnosti 2 | 101,48 € | 50,23 € | 0,00 €
+Aktivácia ďalšej TeatrO TV v domácnosti 1 | 101,48 € | 50,23 € | 19,48 €
+
+Table p.4 #2:
+Cena
+s viazanosťou
+12 mesiacov
+
+Table p.4 #3:
+Cena
+s viazanosťou
+24 mesiacov
+
+Table p.4 #4:
+Cena bez
+viazanosti
+
+Table p.4 #5:
+SET-TOP-BOX |  | 
+Predaj STB zariadenia | jednorazovo | 101,48 €
+Prenájom STB zariadenia | mesačne | 2,00 €
+
+Table p.4 #6:
+SET-TOP-BOX |  | 
+1.SET-TOP-BOX | mesačne | Podľa vybraného balíčka
+Programová ponuka pre 2.-4.STB | mesačne | 1,03 € / ks
+
+Table p.5 #1:
+Názov TV
+balíčka | Obsah TV balíčka | Maximálny
+počet TV
+programov | Nahrávanie
+nPVR1 | Mesačný poplatok |  | 
+ZÁKLADNÁ
+TEATRO TV | Základný programový
+balíček | 80 | 12 hodín | 8,10 € |  | 
+IDEÁLNA
+TEATRO TV | Základná TV
++ 3 voliteľné balíčky | 120 | 24 hodín |  | Pri viazanosti | 
+ |  |  |  |  | 13,22 € | 
+ |  |  |  |  | Bez viazanosti | 
+ |  |  |  |  | 15,79€ | 
+SKVELÁ
+TEATRO TV | Základná TV
++ 6 voliteľných balíčkov | 150 | 48 hodín |  | Pri viazanosti | 
+ |  |  |  |  | 18,35 € | 
+ |  |  |  |  | Bez viazanosti | 
+ |  |  |  |  | 23,47 € | 
+
+Table p.5 #2:
+ZÁKLADNÁ
+TEATRO TV
+
+Table p.5 #3:
+Základný programový
+balíček
+
+Table p.5 #4:
+IDEÁLNA
+TEATRO TV
+
+Table p.5 #5:
+Základná TV
++ 3 voliteľné balíčky
+
+Table p.5 #6:
+SKVELÁ
+TEATRO TV
+
+Table p.5 #7:
+Základná TV
++ 6 voliteľných balíčkov
+
+Table p.5 #8:
+ZÁKLADNÝ PROGRAMOVÝ BALÍČEK* |  |  | 
+Jednotka HD
+Dvojka HD
+:24
+Šport HD
+ČT1 HD
+ČT2 HD
+ČT24 HD
+TV Noe HD
+TV Lux HD
+CE TV
+TV8 HD | Life TV
+A11
+M1 HD
+M2 HD
+Deutsche Welle
+Duna HD
+Duna World HD
+FREEDOM
+Espreso TV
+Current Time HD
+France 24 HD (en)
+France 24 HD (fr) | CNN
+TRT World HD
+TVP Info HD
+TVP World HD
+TVP Polonia HD
+TV Dolný Kubín HD
+TV Severka
+TV Raj HD
+RTV PD
+TV Bratislava HD
+TV Rimava
+TV Doktor | TV7HD
+TV Zemplín
+TV Romana HD
+Západoslovenská televízia
+TV Ružomberok
+TV Liptov
+TV Reduta
+TV Hronka
+TV Levoča HD
+Régio TV HD
+TV Florena
+DOPLNKOVÝ PROGRAMOVÝ BALÍČEK –
+zadarmo k balíčku Československý |  |  | 
+Šláger Muzika
+Šláger Originál
+SENZI
+English Club HD
+Retro Music Television
+Folklorika | TURBO TV
+ORF 1
+ORF 2
+ZDF HD
+KiKA HD
+Das Erste HD
+Premium HD | Rai Uno
+Rai Tre
+BBC News
+EuroNews
+Tageschau24
+cnl | TVP Kultura
+TVP Sport
+TVP Historia
+TVP1 HD
+TVP2 HD
+TVP3 Kraków
+
+Table p.6 #1:
+PROGRAMOVÉ BALÍČKY |  |  |  |  |  |  |  |  | 2,56 €/ks/mes |  | 
+ | Z dôvodu licenčných práv je obmedzená možnosť aktivácie voliteľných Balíčkov bez súčasnej aktivácie Balíčka 1 – Československý |  |  |  |  |  |  |  |  |  | 
+ | ČESKOSLOVENSKÝ |  |  | RODINNÝ 1 |  |  | CHLAPSKÝ |  |  | ŠPORTOVÝ | 
+Markíza HD
+Markíza Klasik
+Markíza KRIMI HD
+Doma HD, Dajto HD
+Wau HD, RIK HD
+JOJ HD, JOJ Plus HD
+JOJ Cinema HD
+JOJ Šport HD, JOJ 24 HD
+JOJ SVET, Jojko HD
+TA3 HD
+Nova International HD
+Prima SK HD, Prima COOL SK
+Prima LOVE SK
+TV Barrandov HD
+KINO BARRANDOV HD
+BARRANDOV KRIMI HD, CNN |  |  | Paprika TV
+FilmBox Stars
+FilmBox
+Travel Channel HD
+Óčko HD
+Óčko Expres HD
+Óčko Star HD
+Óčko Black HD
+CS Film HD
+CS Horror HD
+CS History HD
+CS Mystery HD |  |  | Discovery Channel HD
+TLC HD
+ID
+Eurosport HD
+Eurosport 2 HD
+Animal Planet HD
+Food Network HD
+HG TV |  |  | Nova Sport 1 HD
+Nova Sport 2 HD
+Sport 1 HD
+Sport 2 HD
+Arena Sport 1 HD
+Arena Sport 2 |  | 
+ | RODINNÝ 2 |  |  | MIX |  |  | DOKUMENTARNY |  |  | ŠTEKLIVÝ | 
+Spektrum Home
+Film+ HD
+AMC HD
+Epic Drama HD
+Film Europe HD
+Film Europe+ HD
+BBC FIRST HD |  |  | AXN
+AXN White
+AXN Black
+Extreme Sports Channel
+Golf Channel
+STORY4 CZ |  |  | Viasat Explore HD
+Viasat History HD
+Viasat Nature HD
+National Geographic HD
+National Geographic Wild HD
+LOVE NATURE HD
+Arcadia HD, BBC Earth HD |  |  | Brazzers TV HD
+Private TV
+EXTASY TV HD
+LEO TV HD
+Hustler TV HD
+Dorcel TV HD
+Playboy TV HD |  | 
+ | DETSKÝ |  |  | HUDOBNÝ |  |  | ŠTÝL |  |  | MEDZINARODNÝ | 
+NICKELODEON
+Minimax
+Jim Jam
+Disney Channel
+Baby TV
+Nickelodeon Junior
+Cartoon Network
+LALA TV HD
+Nicktoons, Tviq HD
+Disney Junior, Cartoonito |  |  | MTV Europe
+MTV Hits
+MTV 90s
+MTV 80s
+club MTV
+MTV 00s
+REBEL
+RELAX
+Deluxe Music
+iConcerts HD |  |  | Fishing and hunting
+Fashion TV CZ&SK HD
+Mňam TV
+Spektrum HD
+History HD
+E!Entertainment HD
+Hobby TV HD
+Body in Balance HD
+Auto motor a Sport CZ HD
+Nautical Channel HD |  |  | TV5 Monde
+Kabel1
+WELT
+SUPER RTL
+RTL, RTL 2
+Sixx
+ProSieben
+SAT.1
+n-tv, RTL NITRO, vox
+Al Jazeera HD |  | 
+ | MAĎARSKÝ 1 |  |  | MAĎARSKÝ 2 |  |  | UKRAJINSKÝ |  |  |  | 
+RTL HD hu
+RTL Gold
+Cool TV
+Galaxy4
+Film+ hu
+M5 HD
+M4 Sport HD
+Super TV 2 |  |  | Muzsika TV
+Sorozat+
+RTL HÁROM
+RTL KETTO
+TV4
+STORY4 |  |  | 1+1 International
+Kvartal TV
+1+1 United news maratón
+FilmUA DRAMA
+Dacha, Kus-Kus
+36,6
+Star Cinema, Star Family
+SXport, Rybalka TV |  |  |  |  | 
+
+Table p.7 #1:
+ |  |  |  |  |  |  | Mesačne | 
+ | Balíček CINEMAX |  |  |  |  | 3,08 € |  | 
+ | Cinemax HD, Cinemax 2 HD |  |  |  |  |  |  | 
+Balíček HBO
+HBO HD, HBO 2 HD, HBO 3 HD |  |  |  |  |  | 6,15 € |  | 
+Balíček HBO a VIDEO
+HBO HD, HBO 2 HD, HBO 3 HD, HBO MAX |  |  |  |  |  | 9,23 € |  | 
+Balíček HBO Max Pack a VIDEO
+HBO HD, HBO 2 HD, HBO 3 HD, HBO MAX, Cinemax HD, Cinemax 2 HD |  |  |  |  |  | 11,28 € |  | 
+Balíček Kinobox
+Filmbox Family, Filmbox Extra HD, Filmbox Premium HD |  |  |  |  |  | 2,56 € |  | 
+Balíček Superbox
+Filmbox Family, Filmbox Premium HD, Filmbox Extra HD, Fightbox HD, Fashionbox HD,
+Docubox HD, Erox HD, Eroxxx HD, 360 Tunebox HD |  |  |  |  |  | 3,06 € |  | 
+Balíček Kompletka
+Základná TV + všetky programové balíčky |  |  |  | Pri viazanosti |  |  | 34,75 € | 
+ |  |  | Bez viazanosti |  |  | 46,54 € |  | 
+ | Balíček TV VIP |  |  | Pri viazanosti |  |  | 47,05 € | 
+ | Základná TV + všetky programové balíčky + všetky prémiové balíčky |  | Bez viazanosti |  |  | 63,44 € |  | 
+
+Table p.8 #1:
+Mesačné poplatky
+Combo balíček |  |  |  |  |  |  |  | INTERNET |  |  |  |  |  |  |  |  |  | 
+TV BALÍČEK |  |  |  |  |  |  |  |  | BASIC 20/1 |  |  | STANDARD 60/10 |  | RAPID 100/100 |  |  | GIGA 1000/1000 | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | ZÁKLADNÁ TV |  |  |  |  |  | 18,35 €
++ 1 mes TV VIP |  |  | 21,42 €
++ 2 mes TV VIP |  | 22,45 €
++ 3 mes TV VIP |  |  | 25,52 €
++ 3 mes TV VIP |  | 
+ |  | Mesačný poplatok |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | pri uplatnení všetkých |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | dostupných zliav |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+bez viazanosti |  |  |  |  |  |  |  | 22,35 € |  |  | 26,45 € |  | 28,50 € |  |  | 32,60 € |  | 
+ |  |  | IDEÁLNA TV |  |  |  |  | 23,47 €
++ 1 mes TV VIP |  |  | 26,55 €
++ 2 mes TV VIP |  | 27,57 €
++ 6 mes TV VIP |  |  | 30,65 €
++ 6 mes TV VIP |  | 
+ |  | Mesačný poplatok |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | pri uplatnení všetkých |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | dostupných zliav |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+bez viazanosti |  |  |  |  |  |  |  | 27,47 € |  |  | 31,57 € |  | 33,62 € |  |  | 37,72 € |  | 
+ |  |  | SKVELÁ TV |  |  |  |  | 28,60 €
++ 1 mes TV VIP |  |  | 31,67 €
++ 2 mes TV VIP |  | 32,70 €
++ 9 mes TV VIP |  |  | 35,77 €
++ 9 mes TV VIP |  | 
+ |  | Mesačný poplatok |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | pri uplatnení všetkých |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | dostupných zliav |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+bez viazanosti |  |  |  |  |  |  |  | 32,60 € |  |  | 36,70 € |  | 38,75 € |  |  | 42,85 € |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Zriaďovací poplatok - Bez viazanosti |  |  |  |  |  |  |  |  |  |  | 101,48 € |  |  |  |  |  | 
+ | Zriaďovací poplatok - viazanosť 12 mes. |  |  |  |  |  |  |  |  |  |  | 50,23 € |  |  |  |  |  | 
+ | Zriaďovací poplatok - viazanosť 24 mes. |  |  |  |  |  |  |  |  |  |  | ZADARMO |  |  |  |  |  | 
+WIFI ROUTER |  |  |  |  |  |  |  |  |  |  |  | Jednorazový poplatok: od 60,00 EUR |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | (záruka 24 mesiacov, servis počas platnosti zmluvy) |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | Prenájom zariadenia: 2,00 – 3,00 EUR / mes |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | (záruka počas platnosti zmluvy, servis počas platnosti zmluvy) |  |  |  |  |  | 
+DOPLNKOVÉ FUNKCIE
+ZADARMO |  |  |  |  |  |  |  |  |  |  |  | • Mobilná aplikácia až na 5 zariadení |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | • TV Archív až na 14 dní |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | • Zastav, pretoč, pusti znovu |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | • Nahrávanie na sieťový disk Nvr |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | • Videopožičovňa |  |  |  |  |  | 
+TV VIP |  |  |  |  |  |  |  |  |  |  |  | Kompletná televízna ponuka – benefit uplatnený len pri |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | viazanosti na 24 mesiacov |  |  |  |  |  | 
+ | EKO ZĽAVA |  |  |  |  |  |  |  |  |  |  | -1,03 EUR/mesiac/zmluva |  |  |  |  |  | 
+
+Table p.8 #2:
+ | TV BALÍČEK | 
+
+Table p.8 #3:
+18,35 €
++ 1 mes TV VIP
+
+Table p.8 #4:
+22,45 €
++ 3 mes TV VIP
+
+Table p.8 #5:
+25,52 €
++ 3 mes TV VIP
+
+Table p.8 #6:
+23,47 €
++ 1 mes TV VIP
+
+Table p.8 #7:
+27,57 €
++ 6 mes TV VIP
+
+Table p.8 #8:
+30,65 €
++ 6 mes TV VIP
+
+Table p.8 #9:
+28,60 €
++ 1 mes TV VIP
+
+Table p.8 #10:
+32,70 €
++ 9 mes TV VIP
+
+Table p.8 #11:
+35,77 €
++ 9 mes TV VIP
+
+Table p.8 #12:
+DOPLNKOVÉ FUNKCIE
+
+ZADARMO
+
+Table p.9 #1:
+ | Cena
+WIFI router | Od 61,50 €
+WIFI router – prenájom zariadenia | 2,00 €/mes
+WIFI router – gigové porty | Od 82,00 €
+WIFI router – gigové porty – prenájom zariadenia | 3,00 €/mes
+STB switch* - zariadenie na pripojenie viacerých STB | od 10,25 €
+ONU1* – Optický konvertor jednoportový na pripojenie do zariadení do optickej siete | Od 50,23 €
+ONU4* – Optický konvertor štvorportový na pripojenie do zariadení do optickej siete | Od 101,48 €
+Diaľkové ovládanie k TeatrO boxu | 15,00 €
+
+Table p.9 #2:
+ | SLUŽBA |  |  | POPIS SLUŽBY |  |  | Cena | 
+Neoprávnená reklamácia 2 |  |  |  | Pod neoprávnenou reklamáciou sa chápe oprava služby |  | 20,00 € |  | 
+ |  |  |  | z dôvodu poruchy, nefunkčnosti služby zapríčinenej |  |  |  | 
+ |  |  |  | neodborným alebo nedbalým zásahom do zariadení zo strany |  |  |  | 
+ |  |  |  | zákazníka |  |  |  | 
+ | Servis služby |  |  | Premiestnenie antény, wifi routra, dodatočná kabeláž, apod… |  | 20,00€ |  | 
+ | vyžiadaný zo strany zákazníka |  |  | poplatok nezahŕňa cenu dodatočného materiálu |  |  |  | 
+ | Zmena nastavení na diaľku |  | Napr. Zmena hesla, wifi siete |  |  | 15,00 € |  | 
+ | vyžiadaná zo strany zákazníka |  |  |  |  |  |  | 
+ | Inštalácia 1 |  |  | Zriadenie prípojky Optika, Metalika, Anténa |  |  | 101,48 € | 
+ | Prekládka, + viazanosť 1 |  |  | Prekládka miesta pripojenia, pôvodná viazanosť +24 mesiacov |  |  | 25,00 € | 
+ | Prekládka bez zmeny |  | Prekládka miesta pripojenia bez zmeny viazanosti |  |  | 50,00 € |  | 
+ | viazanosti 1 |  |  |  |  |  |  | 
+ | Prechod na GIGA |  |  | Prechod na internet GIGA vo viazanosti |  |  | 20,00 € | 
+ | Výmena antény z dôvodu |  | n | Prechod z tarifu WIFI na tarif OPTIK s výmenou antény z SXT |  | 50,00 € |  | 
+ | zmeny tarifu |  |  | a 60 Ghz anténu. |  |  |  | 
+ | Znovupripojenie |  |  | Znovupripojenie po odpojení z dôvodu neplatenia faktúr |  |  | 15,00 € | 
+ | Zmena zmluvy |  |  | Administratívna zmena v zmluve, zmena subjektu |  |  | 5,00 € | 
+ | Verejná IP |  |  | Statická verejná IP adresa |  |  | 5€/mes | 
+ | Upomienka |  |  | Upomienka z dôvodu neplatenia faktúr |  |  | 5,00 € | 
+ | Administratívne úkony vyžiadané |  | Opakované zaslanie dokumentov (faktúr, zmlúv apod.) |  |  | 3,00 € |  | 
+ | zo strany zákazníka |  |  |  |  |  |  | 
+ | Zmluvná pokuta |  |  | Výška závisí od využívaného tarifu, dĺžky viazanosti a uplatnených zliav |  |  |  | 
+Vzorec pre výpočet zmluvnej
+pokuty |  |  |  | (Z*v1)+(99/V*v2)+M |  |  |  | 
+ |  |  |  |  |  |  |  | 
+ |  |  |  | Z – poskytnutá zľava počas viazanosti za mesiac (uvádza sa vo faktúre) |  |  |  | 
+ |  |  |  | V – dlžka viazanosti |  |  |  | 
+ |  |  |  | V1 – počet mesiacov využitej viazanosti |  |  |  | 
+ |  |  |  | V2 – počet mesiacov do konca viazanosti |  |  |  | 
+ |  |  |  | M – zariadenie poskytnuté zdarma pri viazanosti (uvádza sa v prvej faktúre na |  |  |  | 
+ |  |  |  | začiatku viazanosti) |  |  |  | 
+
+Table p.9 #3:
+Vzorec pre výpočet zmluvnej
+pokuty
+
+Table p.10 #1:
+SERVIS |  | MJ |  | Cena | 
+Konfigurácia Routra zakúpeného samostatne |  |  |  | 20,50 € | 
+Práca technika servis |  | 30 min |  | 10,25 € | 
+Práca technika na PC |  | 30 min |  | 20,50 € | 
+Lišta s prácou a drobným inštalačným materiálom |  | 1 m |  | 5,13 € | 
+Prechod cez stenu - vŕtanie |  | 1 ks |  | 5,13 € | 
+Manipulácia kábla do podlahových rohových líšt |  | 1 m |  | 3,08 € | 
+Práca technika na Servri |  | 30 min |  | 10,25 € | 
+Práca technika na Sieti - konfigurácia |  | 30 min |  | 20,50 € | 
+Práca technika - Budovanie infraštruktúry |  | 30 min |  | 61,50 € | 
+Práca technika - Diagnostika závady na PC |  | 30 min |  | 51,25 € | 
+Práca technika - Diagnostika na Servri |  | 30 min |  | 102,50 € | 
+Práca technika - Diagnostika na Sieti |  | 30 min |  | 205,00 € | 
+
+Table p.10 #2:
+METALICKÁ INFRAŠTRUKTÚRA - PRÁCE |  | MJ |  | Cena | 
+Sieťová karta - materiál + práca technika |  | 1ks |  | 9,23 € | 
+Spínaný zdroj napájania 5-12V |  | 1ks |  | 9,23 € | 
+Patchcord metalický 0,5m |  | 1ks |  | 1,03 € | 
+Patchcord metalický 1m |  | 1ks |  | 2,05 € | 
+Patchcord metalický 2m |  | 1ks |  | 3,08 € | 
+Patchcord metalický 3m |  | 1ks |  | 5,13 € | 
+Patchcord metalický 5m |  | 1ks |  | 7,18 € | 
+Ethernetový kábel s ukončením |  | 1m |  | 1,03 € | 
+Spojka Ethernet RJ45, Krono |  | 1ks |  | 5,13 € | 
+Koncovka RJ45 + nalisovanie |  | 1ks |  | 1,03 € | 
+Dátová zásuvka na stenu jednoportová, práca + materiál |  | 1ks |  | 9,23 € | 
+Dátová zásuvka na stenu dvojportová, práca + materiál |  | 1ks |  | 15,38 € | 
+
+Table p.10 #3:
+OPTICKÁ INFRAŠTRUKTÚRA - PRÁCE | MJ | Cena
+Zváranie optických vlákien | 1 ks | 15,38 €
+Manipulácia s káblom pri zváraní do 12 vl. | 1 ks | 30,75 €
+Manipulácia s káblom pri zváraní od 13 vl. | 1 ks | 51,25 €
+Meranie optickej siete | 1 ks | 15,38 €
+Meranie optickej siete s protokolom | 1 ks | 30,75 €
+Ochrana zvaru | 1ks | 1,03 €
+Optický adaptér simplex | 1 ks | 3,08 €
+Optický adaptér duplex | 1 ks | 5,13 €
+Optický pigtail SC, ST 9/125 G652D, PC | 1 ks | 10,25 €
+Patchcord optický simplex 9/125, PC | 1ks | 15,38 €
+Patchcord optický duplex 9/125, PC | 1ks | 20,50 €
+Krabička na zvar jednoduchá | 1 ks | 15,38 €
+
+Table p.11 #1:
+Optický prevodník, SFP, 1000Mbps | 1ks | 61,50 €
+Optická spojka - vaňa | 1ks | 51,25 €
+Optický kábel 2 žilový | 1m | 1,03 €
+Optický kábel 4 žilový | 1m | 2,05 €
+Optický kábel 12 žilový | 1m | 3,08 €
+Optický kábel 24 žilový | 1m | 4,10 €
+
+Table p.11 #2:
+INÉ |  |  | MJ |  |  | Cena |  | 
+ | Dopravné náklady servis |  |  | 1km |  |  | 1,10 € | 

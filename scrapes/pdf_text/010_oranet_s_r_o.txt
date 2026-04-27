@@ -1,0 +1,146 @@
+=== PDF: https://www.oranet.sk/download/CENNIK-INTERNET-ORANET.pdf ===
+Operator nr: 10
+Operator: ORANET, s.r.o.
+Pages: 2
+
+--- Page 1 ---
+CENNÍK INTERNET
+OPTIC FTTH
+Cena za mesiac Cena za mesiac Cena za mesiac
+Názov služby Dowload/upload
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť)
+S 20/10Mbit neobmedzený 13,99 € 11,99 € 9,99 €
+M 100/50Mbit neobmedzený 14,99 € 12,99 € 10,99 €
+L 300/100Mbit neobmedzený 16,99 € 14,99 € 12,99 €
+XL 600/200Mbit neobmedzený 18,99 € 16,99 € 14,99 €
+XXL 800/300Mbit neobmedzený 21,99 € 19,99 € 17,99 €
+60G
+Cena za mesiac Cena za mesiac Cena za mesiac
+Názov služby Dowload/upload
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť)
+S 20/10Mbit neobmedzený 13,99 € 11,99 € 9,99 €
+M 100/50Mbit neobmedzený 14,99 € 12,99 € 10,99 €
+L 300/100Mbit neobmedzený 16,99 € 14,99 € 12,99 €
+XL 600/200Mbit neobmedzený 18,99 € 16,99 € 14,99 €
+XXL 800/300Mbit neobmedzený 21,99 € 19,99 € 17,99 €
+LTE+
+Cena za mesiac Cena za mesiac Cena za mesiac
+Názov služby Dowload/upload
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť)
+S 20/2Mbit neobmedzený 13,99 € 11,99 € 9,99 €
+M 50/4Mbit neobmedzený 15,99 € 13,99 € 11,99 €
+L 70/5Mbit neobmedzený 17,99 € 15,99 € 13,99 €
+XL 100/7Mbit neobmedzený 20,99 € 18,99 € 16,99 €
+XXL 200/10Mbit neobmedzený 39,99 € 34,99 € 29,99 €
+LTE
+Cena za mesiac Cena za mesiac Cena za mesiac
+Názov služby Dowload/upload
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť)
+S 20/2Mbit neobmedzený 13,99 € 11,99 € 9,99 €
+M 30/3Mbit neobmedzený 15,99 € 13,99 € 11,99 €
+L 40/4Mbit neobmedzený 17,99 € 15,99 € 13,99 €
+XL 50/5Mbit neobmedzený 20,99 € 18,99 € 16,99 €
+XXL 150/10Mbit neobmedzený 39,99 € 34,99 € 29,99 €
+5G2
+Cena za mesiac Cena za mesiac Cena za mesiac
+Názov služby Dowload/upload
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť)
+XS 2048/512kbps neobmedzený 10,99 € 8,99 € 6,99 €
+S 6144/1024kbps neobmedzený 12,99 € 10,99 € 8,99 €
+M 10240/2048kbps neobmedzený 13,99 € 11,99 € 9,99 €
+L 15360/2048kbps neobmedzený 16,99 € 14,99 € 12,99 €
+XL 20480/4096kbps neobmedzený 23,99 € 21,99 € 19,99 €
+
+--- Page 2 ---
+Inštalačné poplatky
+Cena za mesiac Cena za mesiac Cena za mesiac Cena za mesiac
+Typ pripojenia
+(bez viazanosti) (1-ročná viazanosť) (2-ročná viazanosť) (3-ročná viazanosť)
+OPTIC FTTH 199,00 € 99,00 € 59,00 € 1,00 €
+60G 199,00 € 99,00 € 59,00 € 1,00 €
+LTE+ 199,00 € 99,00 € 59,00 € 19,00 €
+LTE 199,00 € 99,00 € 59,00 € 19,00 €
+5G2 59,00 € 39,00 € 1,00 € -
+Príplatok za verejnú IP adresu……............................................................3,29€ / mesiac
+Email pre firmy….....................................................................................1,1€ / mesiac
+WWW stránka pre firmy s vlastnou doménou….....................................1,66€ / mesiac
+Pre držiteľou ZŤP je možné využiť zľavu 10% z programov nad sumu 10,99€
+Upomienka je spoplatnená sumou 1,6 €
+Servisný výjazd spôsobený chybou zákazníka je spoplatnený sumou 8€
+Všetky ceny sú uvádzané s DPH
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+OPTIC FTTH |  |  |  | 
+Názov služby | Dowload/upload | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť)
+S | 20/10Mbit neobmedzený | 13,99 € | 11,99 € | 9,99 €
+M | 100/50Mbit neobmedzený | 14,99 € | 12,99 € | 10,99 €
+L | 300/100Mbit neobmedzený | 16,99 € | 14,99 € | 12,99 €
+XL | 600/200Mbit neobmedzený | 18,99 € | 16,99 € | 14,99 €
+XXL | 800/300Mbit neobmedzený | 21,99 € | 19,99 € | 17,99 €
+
+Table p.1 #2:
+60G |  |  |  | 
+Názov služby | Dowload/upload | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť)
+S | 20/10Mbit neobmedzený | 13,99 € | 11,99 € | 9,99 €
+M | 100/50Mbit neobmedzený | 14,99 € | 12,99 € | 10,99 €
+L | 300/100Mbit neobmedzený | 16,99 € | 14,99 € | 12,99 €
+XL | 600/200Mbit neobmedzený | 18,99 € | 16,99 € | 14,99 €
+XXL | 800/300Mbit neobmedzený | 21,99 € | 19,99 € | 17,99 €
+
+Table p.1 #3:
+LTE+ |  |  |  | 
+Názov služby | Dowload/upload | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť)
+S | 20/2Mbit neobmedzený | 13,99 € | 11,99 € | 9,99 €
+M | 50/4Mbit neobmedzený | 15,99 € | 13,99 € | 11,99 €
+L | 70/5Mbit neobmedzený | 17,99 € | 15,99 € | 13,99 €
+XL | 100/7Mbit neobmedzený | 20,99 € | 18,99 € | 16,99 €
+XXL | 200/10Mbit neobmedzený | 39,99 € | 34,99 € | 29,99 €
+
+Table p.1 #4:
+LTE |  |  |  | 
+Názov služby | Dowload/upload | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť)
+S | 20/2Mbit neobmedzený | 13,99 € | 11,99 € | 9,99 €
+M | 30/3Mbit neobmedzený | 15,99 € | 13,99 € | 11,99 €
+L | 40/4Mbit neobmedzený | 17,99 € | 15,99 € | 13,99 €
+XL | 50/5Mbit neobmedzený | 20,99 € | 18,99 € | 16,99 €
+XXL | 150/10Mbit neobmedzený | 39,99 € | 34,99 € | 29,99 €
+
+Table p.1 #5:
+5G2 |  |  |  | 
+Názov služby | Dowload/upload | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť)
+XS | 2048/512kbps neobmedzený | 10,99 € | 8,99 € | 6,99 €
+S | 6144/1024kbps neobmedzený | 12,99 € | 10,99 € | 8,99 €
+M | 10240/2048kbps neobmedzený | 13,99 € | 11,99 € | 9,99 €
+L | 15360/2048kbps neobmedzený | 16,99 € | 14,99 € | 12,99 €
+XL | 20480/4096kbps neobmedzený | 23,99 € | 21,99 € | 19,99 €
+
+Table p.2 #1:
+Inštalačné poplatky |  |  |  | 
+Typ pripojenia | Cena za mesiac
+(bez viazanosti) | Cena za mesiac
+(1-ročná viazanosť) | Cena za mesiac
+(2-ročná viazanosť) | Cena za mesiac
+(3-ročná viazanosť)
+OPTIC FTTH | 199,00 € | 99,00 € | 59,00 € | 1,00 €
+60G | 199,00 € | 99,00 € | 59,00 € | 1,00 €
+LTE+ | 199,00 € | 99,00 € | 59,00 € | 19,00 €
+LTE | 199,00 € | 99,00 € | 59,00 € | 19,00 €
+5G2 | 59,00 € | 39,00 € | 1,00 € | -

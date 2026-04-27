@@ -1,0 +1,56 @@
+=== PDF: http://www.folkis.sk/files/cennik_internet.pdf ===
+Operator nr: 138
+Operator: Folkiš
+Pages: 1
+
+--- Page 1 ---
+Cenník služieb Wi-Fi Cenník služieb OPTIK
+Platba pravidelne vopred (Tarifa) Platba pravidelne vopred (Tarifa)
+Služby internetového pripojenia Služby internetového pripojenia
+typ služby cena za mesiac typ služby cena za mesiac
+Minimum 9,96 € Minimum 10,38 €
+10/3 Mbit Folkiš s.r.o. 35/7 Mbit
+Hroncova 5, 040 01 Košice
+IČO: 48239283
+Normal 12,00 € Normal 13,80 €
+www.folkis.sk • kancelaria@folkis.sk
+tel.: 0918 633 166 • 0948 044 033
+16/4 Mbit 50/7 Mbit
+Multimedia 16,60 € Multimedia 17,80 €
+Rýchlosti internetového pripojenia
+25/5 Mbit sú v pomeroch download/upload 100/10 Mbit
+v mpbs. Služba je dátovo a časovo
+neobmedzená.
+Jednorázové poplatky
+typ služby cena
+• Zriaďovací poplatok (Rádiová/Wi fi B/G/N 2,4GHz/5GHz prípojka) 50,00 €
+• Zriaďovací poplatok Optická prípojka 50,00 €
+• Zriaďovací poplatok Ethernet prípojka 20,00 €
+• Prechod od iného alternatívneho poskytovateľa v mieste dostupnosti 1,00 €
+(zákazník musí vlastniť potrebné zariadenie a preukázať predchádzajúci zmluvný vzťah s iným ISP)
+• Dodatočné pripojenie a aktivácia ďalšieho koncového zariadenia 16,60 €
+• Zmena programu služby na službu s vyšším paušálnym poplatkom od začiatku 0 €
+ďalšieho fakturačného obdobia
+• Zmena programu služby na službu s nižším paušálnym poplatkom od začiatku 6,64 €
+ďalšieho fakturačného obdobia
+• Vystavenie a zaslanie faktúry alebo dobropisu na žiadosť účastníka, pri zmene 2,00 €
+služby alebo zmene údajov
+• Vystavenie a zaslanie faktúry, zmluvy alebo iného dokladu 2,00 €
+• Zaslanie upomienky nezaplatenej faktúry, alebo iné upozornenie porušenia 5,00 €
+Všeobecných podmienok poštou
+• Znovu spustenie vypnutej internetovej služby u neplatiča (po zaslaní spoplatnenej 15,00 €
+upomienky), alebo po porušení Všeobecných podmienok
+• Poplatok za prevod zmluvy na iného žiadateľa 0 €
+• Zriadenie pevnej verejnej internetovej IP adresy pre sieťové zariadenie účastníka 20,00 €
+Doplnkové služby
+typ služby cena za mesiac
+• Mesačný poplatok za zriadenú pevnú verejnú IP adresu 5,00 €
+• Dočasné odpojenie na žiadosť zákazníka 1,66 €
+Poskytovateľ si vyhradzuje právo na zmenu pripájacieho poplatku z dôvodu akcie alebo dohody so zákazníkom.
+Uvedené ceny sú koncové, za jeden kalendárny mesiac pri platbe na určené obdobie vopred. V cene zriadenia je aktívne zariadenie v technológii
+5,6GHz, prípojka bude odovzdaná ethernetovým káblom.
+Uvádzané rýchlosti prenosu dát sú maximálne teoreticky dosiahnuteľné rýchlosti. Nemožnosť dosiahnutia maximálnej teoreticky dosiahnuteľnej
+rýchlosti môže byť spôsobená aj špecifikáciou koncového zariadenia, ktoré účastník používa pri využívaní služby a v takom prípade ide o technickú
+nemožnosť dosahovania danej maximálnej teoreticky dosiahnuteľnej rýchlosti.
+Všetky ceny sú koncové (Folkiš s.r.o. nie je platcom DPH). Platnosť tejto ponuky je od 17.7.2020 do ukončenia /zmeny.
+

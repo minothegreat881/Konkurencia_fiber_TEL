@@ -1,0 +1,63 @@
+=== PDF: https://obecnesiete.sk/wp-content/uploads/2025/06/Cennik_sluzieb_OS_od_01082005-1.pdf ===
+Operator nr: 16
+Operator: Obecné siete s.r.o
+Pages: 1
+
+--- Page 1 ---
+1
+Úspech založený na detailoch Vaše internetové pripojenie a digitálna TV
+Cenník služieb platný od 1. augusta 2025 Cena s DPH
+Internet
+Internet na Doma 18,00 € mesačne
+Internet Firma 22,00 € mesačne
+Internet GARANT dohodou ponuka - ponuky@ostv.sk
+Televízia OSTV
+základ 10,00 € mesačne
+Adam 18,00 € mesačne
+Eva 17,00 € mesačne
+Rodina 23,00 € mesačne
+Senior / 1 TV na zmluvu 8,00 € mesačne
+Inštalačné práce
+Zriadenie internet prípojky s viazanosťou 24m. 1,00 €
+Zriadenie internet prípojky bez viazanosti 159,00 €
+Výjazd technika / Servis IT 55,00 € /hod
+Zariadenia k TV OSTV
+SMART TV-BOX_OS TV 60,00 €
+Materiál
+Chránička 7/4 2,00 € m
+Chránička 12/8 2,00 € m
+Chránička 14/10 2,00 € m
+Spojka optická 5,00 € ks
+Kábel FTP, OPTI, UTP, KOAX 2,00 € m
+Inštalácie do domácnosti Optika/zemné práce
+Ľahká obťažnosť 50,00 € /hod
+Stredná 100,00 € /hod
+Ťažká dohodou /hod
+Doprava
+Dopravné náklady 1,40 € km
+Obecné siete, s.r.o. office: Levická 3 IČO: 36831522
+Sládkovičova 11 , 949 01 Nitra 949 01 Nitra DIČ: SK2022457525
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+ | Internet | 
+
+Table p.1 #2:
+ | Televízia OSTV | 
+
+Table p.1 #3:
+ | Inštalačné práce | 
+
+Table p.1 #4:
+ | Zariadenia k TV OSTV | 
+
+Table p.1 #5:
+ | Materiál | 
+
+Table p.1 #6:
+ | Inštalácie do domácnosti Optika/zemné práce | 
+
+Table p.1 #7:
+ | Doprava | 

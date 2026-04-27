@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 8,
+    "web_url": "https://www.antik.sk",
+    "region": "východné Slovensko (Košice, Prešov, Bardejov, Spišská Nová Ves, Trebišov, Stropkov, Čierna nad Tisou, Kapušany) + vybrané lokality v Bratislave; 280 000+ optických domácností, expanzia v 2026",
+    "owner_group": "ANTIK Group (SK) — majiteľ Igor Kolla 70%, spoluzakladateľ Miroslav Antal; 100% slovenský kapitál; skupina má pobočky v Číne, HK, Singapure, USA, Austrálii",
+    "has_fiber": "yes",
+    "has_tv": "yes",
+    "has_mobile": "no",
+    "has_convergence": "yes",
+    "bundle_internet_tv_price": 26.60,
+    "bundle_all_price": 26.60,
+    "convergence_discount_eur": null,
+    "score_price_aggression": 5,
+    "score_product_quality": 5,
+    "score_convergence_threat": 0,
+    "score_regional_strength": 5,
+    "score_price_stability": 0,
+    "recommended_telekom_response": "Na východe SR (KE, PO, BJ, SNV) NEKONKUROVAŤ cenou vs 10 Gbit za 18.40 €. Telekom Max 29.62 € za 1 Gbit je neobhájiteľný. Stratégia: (1) agresívne push Magio GO + Magio TV 4K s exkluzívnym obsahom (šport, HBO), kde ANTIK zaostáva; (2) konvergenčný ťah — viazať existujúcich mobilných zákazníkov FL zľavami na fix službu (ANTIK nemá vlastný mobil!); (3) Extra rýchla FTTH upgrade pilot v KE/PO na XGS-PON 2.5/5 Gbps pre obhájenie prémiovej ceny; (4) B2B segment — ANTIK je silný B2C, Telekom má výhodu v enterprise SLA a celonárodnom pokrytí pre firmy; (5) loyalty retenčné balíky pre dlhodobých zákazníkov v ANTIK teritóriu — matchovať 10-20% vernostnú zľavu ANTIKu.",
+    "competitive_advantage": "10 Gbit/s XGS-PON za 17.92-18.40 € mesačne (najnižšia cena za 10G v SR, unikátne v EÚ); #1 v nPerf 2023-2025; TV Antik SmartTV platforma s 160+ kanálmi, HD archív 20 dní, 4K; komplexný ekosystém (SmartHome, PV, wallbox, TČ) — lock-in cez nemobilné služby; ANTIK Linka v mobile (VoIP app) ako náhrada mobilu; silný brand lojalita na východe SR (20+ rokov, zal. 1999)",
+    "notes": "KRITICKÁ ASYMETRIA: ANTIK NEMÁ vlastný mobilný operátor ani klasické MVNO SIM (iba ANTIK Linka ako VoIP aplikácia v mobile cez internet). To je hlavná slabina a kľúčový útočný vektor pre Telekom — konvergencia mobil+fix. Cena 10 Gbit 18.40 € je šokovo nízka (-25% vs Telekom Extra za 250-500 Mbps). Bundle internet+TV+telefón od 26.60 €/mes bez viazanosti (ceny rastúce od 08/2025). Setup fee 10G zariadenia 249 € je bariéra. Vernostný program: 2 roky -> 10% zľava, 6 rokov -> 20% zľava, 10 rokov -> Volám 100 zadarmo. Technológia XG-PON (pôvodne), prechod na XGS-PON. V BA pokrytie selektívne (len existujúce ANTIK lokality), nie plošne. Expanzia 2026: stovky nových obcí. score_price_stability 0: ceny rástli 08/2025, ale stále dumping-level na 10G.",
+    "research_status": "researched_2026-04-23"
+  }
+]

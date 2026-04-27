@@ -1,0 +1,381 @@
+=== PDF: http://www.detronics.sk/download/cennik_internet.pdf ===
+Operator nr: 42
+Operator: Detronics, s.r.o.
+Pages: 4
+
+--- Page 1 ---
+Cenník pre domácnosti a fyzické osoby od 15.11.20209)
+OPTICKÉ PRIPOJENIE lokalita A1)
+Prenosová rýchlosť Cena / mesiac
+Typ pripojenia Bonus
+(down/up) bit/s (s DPH)
+Programy bez viazanosti zmluvy a s viazanosťou zmluvy na 12 a 24 mesiacov
+FiberLine Start (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 10M / 3M 5,99€ cokolvek@zvnet.net
+FiberLine Lite (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 50M / 15M 9,98€ cokolvek@zvnet.net
+FiberLine Pro (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 100M / 25M 12,98€ cokolvek@zvnet.net
+FiberLine Expert 3) 4) (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 300M / 50M 16,98€ cokolvek@zvnet.net
+Verejná IP adresa 1,99€ -
+OPTICKÉ PRIPOJENIE lokalita B2)
+Prenosová rýchlosť Cena / mesiac
+Typ pripojenia Bonus
+(down/up) bit/s (s DPH)
+Programy bez viazanosti zmluvy a s viazanosťou zmluvy na 12 a 24 mesiacov
+FiberLine Start (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 8M / 2M 5,99€ cokolvek@zvnet.net
+FiberLine Lite (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 30M / 10M 9,98€ cokolvek@zvnet.net
+FiberLine (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 50M / 15M 11,98€ cokolvek@zvnet.net
+FiberLine Pro 3) (prvé 3 mesiace zdarma pri 24 mes. viazanosti) 70M / 20M 13,98€ cokolvek@zvnet.net
+Verejná IP adresa 1,99€ -
+BEZDRÔTOVÉ PRIPOJENIE lokalita A
+Prenosová rýchlosť Cena / mesiac
+Typ pripojenia Bonus
+(down/up) bit/s (s DPH)
+Bezdrôtové pripojenie 5GHz bez viazanosti zmluvy s viazanosťou zmluvy na 12 a 24 mesiacov
+5G Line Start 5) 4M / 0,5M 5,99€ cokolvek@zvnet.net
+5G Line Lite 5) 8M / 1M 9,98€ cokolvek@zvnet.net
+5G Line Pro 5) 15M / 2M 12,98€ cokolvek@zvnet.net
+5G Line Expert 3) 5) 18M / 3M 15,98€ cokolvek@zvnet.net
+Verejná IP adresa 1,99€ -
+BEZDRÔTOVÉ PRIPOJENIE lokalita B
+Prenosová rýchlosť Cena / mesiac
+Typ pripojenia Bonus
+(down/up) bit/s (s DPH)
+Bezdrôtové pripojenie 5GHz bez viazanosti zmluvy s viazanosťou zmluvy na 12 a 24 mesiacov
+5G Line Start 5) 2M / 0,5M 5,99€ cokolvek@zvnet.net
+5G Line Lite 5) 6M / 1M 9,98€ cokolvek@zvnet.net
+5G Line Pro 5) 7M / 2M 12,98€ cokolvek@zvnet.net
+5G Line Expert 3) 5) 10M / 3M 15,98€ cokolvek@zvnet.net
+Verejná IP adresa 1,99€ -
+
+--- Page 2 ---
+Služba Televízia tv2go
+Programová ponuka (Balíček) Cena / mesiac (s DPH)
+HD Štart (na 5-tich zariadeniach spolu (STB, smatrphone, tablet, PC, atď..)) 5,99€
++ 5 zariadení (rozšírenie HD Štart o 5 zariadení) 2,40€
+Sport 3,90€
+Rodina 3,90€
+Voľný čas 3,90€
+Základná (balíčky Šport, Rodina, Voľný čas spolu) 9,80€
+Mojich 5 programov 3,90€
+Mojich 10 programov 7,50€
+Mojich 15 programov 9,80€
+HBO 7,50€
+HBO GO (len k balíčku HBO) 2,00€
+CINEMAX 2,00€
+Komplet (Všetky TV kanály z Šport, Rodina, Voľný čas, Mojich 5/10/15, HBO a Cinemax) 9,80€
+Maďarský FREE 0,00€
+Maďarský balík 3,30€
+Poľslý FREE 0,00€
+Ponuka (Balíček) nelineárnych služieb Cena / mesiac (s DPH)
+Interaktívne funkcie
+(Pauza na 3hod., záznam 30hod./30 dní, 7 dňový TV archív na všetkých TV kanáloch)
+0,00€
+DualPlay lokalita A (Zvýhodnená ponuka Optický Internet + Televízia tv2go)
+Cena / mesiac Bonus pri 24 mesačnej
+Zvýhodnená ponuka
+(s DPH) viazanosti zmluvy
+Tarify bez viazanosti zmluvy, s viazanosťou zmluvy na 12 a 24 mesiacov
+DualPlay Start
+(FiberLine Start + HD Štart + Interaktívne funkcie)
+10,95€
+Prvé 3 mesiace 5,99€
+DualPlay Lite
+(FiberLine Lite + HD Štart + Interaktívne funkcie)
+14,45€
+Prvé 3 mesiace 5,99€
+DualPlay Pro 3) (Fiber Line Pro+ HD Štart + Interaktívne funkcie) 16,45€ Prvé 3 mesiace 5,99€
+DualPlay Expert 3) 4) (Fiber Line Expert + HD Štart + Interaktívne funkcie) 19,95€ Prvé 3 mesiace 5,99€
+DualPlay lokalita B (Zvýhodnená ponuka Optický Internet + Televízia tv2go)
+Cena / mesiac Bonus pri 24 mesačnej
+Zvýhodnená ponuka
+(s DPH) viazanosti zmluvy
+Tarify bez viazanosti zmluvy, s viazanosťou zmluvy na 12 a 24 mesiacov
+DualPlay Start
+(FiberLine Start + HD Štart + Interaktívne funkcie)
+10,95€
+Prvé 3 mesiace 5,99€
+DualPlay Lite
+(FiberLine Lite + HD Štart + Interaktívne funkcie)
+14,45€
+Prvé 3 mesiace 5,99€
+DualPlay
+(Fiber Line + HD Štart + Interaktívne funkcie)
+15,95€
+Prvé 3 mesiace 5,99€
+DualPlay Pro 3) (Fiber Line Pro+ HD Štart + Interaktívne funkcie) 17,45€ Prvé 3 mesiace 5,99€
+
+--- Page 3 ---
+Zriadenia a upgrade služby
+Balíčky zariadení pre optické pripojenie Jednorázový poplatok
+Zriadenie prípojky pri programoch s viazanosťou zmluvy na 12 alebo 24 mesiacov
+Pre všetky FiberLine, DualPlay a tv2go programy (FTTB, FTTH) 10,00€
+Zriadenie prípojky pri programoch bez viazanosti zmluvy
+Pre všetky FiberLine, DualPlay a tv2go programy (FTTB, FTTH) 50,00€
+Balíčky zariadení pre bezdrôtové pripojenie (vrátane montáže) Jednorázový poplatok
+Zriadenie prípojky pri programoch bez viazanosti zmluvy
+5 GHz prípojka (5GHz modem, malá konzola, 10m ethernet kábla) 69,00€
+Zriadenie prípojky pri programoch s viazanosťou zmluvy na 12 mesiacov
+5 GHz prípojka (5GHz modem, malá konzola, 10m ethernet kábla) 49,00€
+Zriadenie prípojky a upgrade pri programoch s viazanosťou zmluvy na 24 mesiacov
+5 GHz prípojka – (zriadenie služby) 20,00€
+Upgrade z 2,4GHz prípojky na 5GHz prípojku – (zriadenie služby) 10,00€
+Koncové zariadenia (Aktivácie prenájmu a predaj)
+HAG (VLAN SWITCH) k FTTB
+Zariadenie Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 a 24 mesiacov 10,00€
+Aktivácia nájomnej zmluvy pri službe bez viazanosti 30,00€
+ONU k FTTH (PON) pripojeniu
+Zariadenie Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 a 24 mesiacov 10,00€
+Aktivácia nájomnej zmluvy pri službe bez viazanosti 50,00€
+Zariadenie k službe Bezdrôtové pripojenie
+Zariadenie Jednorázový poplatok (s DPH
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 24 mesiacov 10,00€
+WiFi router Archer C20 (Fast Ethernet)
+Zariadenie Jednorázový poplatok (s DPH)
+Predaj pri viazanosti zmluvy k službe na 12 a 24 mesiacov viazanosti 10,00€
+Predaj pri službe bez viazanosti zmluvy 30,00€
+WiFi router Archer C6 (Gigabit Ethernet)
+Zariadenie Jednorázový poplatok (s DPH)
+Predaj pri viazanosti zmluvy k službe na 12 a 24 mesiacov 20,00€
+Predaj pri službe bez viazanosti zmluvy 40,00€
+Set Top Box k službe DualPlay
+Zariadenie Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 24 mesiacov 19,00€
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 mesiacov 45,00€
+Set Top Box k službe tv2go
+Zariadenie Jednorázový poplatok (s DPH)
+Set Top Box ARRIS (predaj) 75,00€
+Prenájom koncových zariadení
+Nájom Koncových zariadení k Službe DualPlay, Optické a Bezdrôtové pripojenie
+Zariadenie Cena / mesiac (s DPH)
+HAG, ONU, 5GHz prípojka 0,00€
+
+--- Page 4 ---
+Nájom Koncových zariadení k Službe DualPlay
+Zariadenie Cena / mesiac (s DPH)
+1. Set Top Box (v domácnosti) 0,00€
+2. Set Top Box (v domácnosti) 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ 2,50€ / 1,20€
+3. Set Top Box (v domácnosti) 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ 2,50€ / 1,20€
+4. Set Top Box (v domácnosti) 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ 2,50€ / 1,20€
+OSTATNÉ
+Služba Jednorázový poplatok
+Nastavenie WiFi routera v prevádzke Detronics, s.r.o. (nezakúpeného v Detronics,s.r.o.) 10,00€
+Servisný výjazd 6) (začatá hodina) 20,00€
+Neoprávnená reklamácia služby 7) 20,00€
+Opis elektronickej faktúry 1,00€
+Upomienka – zaslaná v piaty deň po skončení doby splatnosti 8) 1,66€
+Odpojenie – v desiaty deň po zaslaní upomienky 8) 0,-€
+Znovu pripojenie – po uhradení dlžnej čiastky 19,72€
+Pokuta pri nevrátení prenajatého Koncového zariadenia 132,78€
+Pokuta pri nedodržaní doby viazanosti 132,78€
+Programy Služby Internet sú určené pre štandardný prístup do intenetu ako alternatíva FLAT DSL programov. Programy Wifi on – line a 5G Line sú
+určené pre rodiné domy, kde na jednu anténu sa pripája jedna domácnosť. Programy HomeNet sú určené pre zákazníkov v panelákových ethernet
+rozvodoch. Programy FiberLine sú určené pre zákazníkov pripojených do Optickej siete Detronics. Pri všetkých programoch môže dôjsť k dynamickej
+agregácii.
+Zúčtovacie obdobie všetkých programov je od prvého do posledného dňa v mesiaci. Tarifu (cenu) je možné platiť bankovým prevodom a v hotovosti na
+prevádzke firmy. O dostupnosti jednotlivých programov vo vašej oblasti sa vopred informujte.
+1) Programy dosupné v lokalitách Krupina, Zvolen, Sliač, Kováčová, Očová, Zvolenská Slatina, Klokoč, Pliešovce, Čekovce, Hontianske Nemce,
+Senohrad a Sebechleby. Konkrétne pokrytie ulíc si overte na stránke http://www.detronics.sk/?pokrytie_overenie-dostupnosti.html, prípadne
+telefonicky/osobne na prevádzke firmy Detronics, s.r.o..
+2) Programy dostupné v lokalitách Lučenec, Lieskovec, Baková Jama, Dobrá Niva, Ostrá Lúka a Zolná. Konkrétne pokrytie ulíc si overte na stránke
+http://www.detronics.sk/?pokrytie_overenie-dostupnosti.html, prípadne telefonicky/osobne na prevádzke firmy Detronics, s.r.o..
+3) Dostupnosť tohto programu si overte na stránke http://www.detronics.sk, prípadne telefonicky/osobne na prevádzke firmy Detronics, s.r.o..
+4) Súčasťou programu je statická verejná IP adresa.
+5) Pri obnovení viazanosti na 24 mesiacov dostáva užívateľ prvé 3 mesiace bez poplatku.
+6) Výjazd vyžiadaný zákazníkom netýkajúci sa reklamácie služieb a reklamácie zaradení dodaných našou spoločnosťou
+7) Pokiaľ bolo zistené, že nefunkčnosť služby je zavinená zo strany zákazníka (napr. poškodený, zavírený alebo prestavený počítač, mechanické
+poškodenie zariadení u zákazníka, resetnuté zariadenie zákazníkom...)
+8) V prípade, že nebude uhradená faktúra, prípadne faktúry za príslušné fakturačné obdobie
+9) Cenník platný pre zmluvy a dodatky k zmluvám uzavreté do 9.5.2022.
+Tento cenník je súčasťou každej zmluvy. Informácie ohľadne cien, zmien, zliav v cenníku je možné získať na
+prevádzke firmy Detronics, s.r.o. v pracovných dňoch od 8:00 do 16:00, telefonicky na čísle 045/ 5401080 alebo
+na internetovej stránke www.detronics.sk .
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+ |  |  |  | 
+ |  | Prenosová rýchlosť | Cena / mesiac | 
+Typ pripojenia |  |  |  | Bonus
+ |  | (down/up) bit/s | (s DPH) | 
+ |  |  |  | 
+ |  |  |  | 
+Programy bez viazanosti zmluvy a s viazanosťou zmluvy na 12 a 24 mesiacov |  |  |  | 
+FiberLine Start | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 10M / 3M | 5,99€ | cokolvek@zvnet.net
+FiberLine Lite | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 50M / 15M | 9,98€ | cokolvek@zvnet.net
+FiberLine Pro | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 100M / 25M | 12,98€ | cokolvek@zvnet.net
+FiberLine Expert 3) 4) | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 300M / 50M | 16,98€ | cokolvek@zvnet.net
+Verejná IP adresa |  |  | 1,99€ | -
+
+Table p.1 #2:
+ |  |  |  | 
+ |  | Prenosová rýchlosť | Cena / mesiac | 
+Typ pripojenia |  |  |  | Bonus
+ |  | (down/up) bit/s | (s DPH) | 
+ |  |  |  | 
+ |  |  |  | 
+Programy bez viazanosti zmluvy a s viazanosťou zmluvy na 12 a 24 mesiacov |  |  |  | 
+FiberLine Start | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 8M / 2M | 5,99€ | cokolvek@zvnet.net
+FiberLine Lite | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 30M / 10M | 9,98€ | cokolvek@zvnet.net
+FiberLine | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 50M / 15M | 11,98€ | cokolvek@zvnet.net
+FiberLine Pro 3) | (prvé 3 mesiace zdarma pri 24 mes. viazanosti) | 70M / 20M | 13,98€ | cokolvek@zvnet.net
+Verejná IP adresa |  |  | 1,99€ | -
+
+Table p.1 #3:
+ |  |  |  | 
+ |  | Prenosová rýchlosť | Cena / mesiac | 
+Typ pripojenia |  |  |  | Bonus
+ |  | (down/up) bit/s | (s DPH) | 
+ |  |  |  | 
+ |  |  |  | 
+Bezdrôtové pripojenie 5GHz bez viazanosti zmluvy s viazanosťou zmluvy na 12 a 24 mesiacov |  |  |  | 
+5G Line Start 5) |  | 4M / 0,5M | 5,99€ | cokolvek@zvnet.net
+5G Line Lite 5) |  | 8M / 1M | 9,98€ | cokolvek@zvnet.net
+5G Line Pro 5) |  | 15M / 2M | 12,98€ | cokolvek@zvnet.net
+5G Line Expert 3) 5) |  | 18M / 3M | 15,98€ | cokolvek@zvnet.net
+Verejná IP adresa |  |  | 1,99€ | -
+
+Table p.1 #4:
+ |  |  |  | 
+ |  | Prenosová rýchlosť | Cena / mesiac | 
+Typ pripojenia |  |  |  | Bonus
+ |  | (down/up) bit/s | (s DPH) | 
+ |  |  |  | 
+ |  |  |  | 
+Bezdrôtové pripojenie 5GHz bez viazanosti zmluvy s viazanosťou zmluvy na 12 a 24 mesiacov |  |  |  | 
+5G Line Start 5) |  | 2M / 0,5M | 5,99€ | cokolvek@zvnet.net
+5G Line Lite 5) |  | 6M / 1M | 9,98€ | cokolvek@zvnet.net
+5G Line Pro 5) |  | 7M / 2M | 12,98€ | cokolvek@zvnet.net
+5G Line Expert 3) 5) |  | 10M / 3M | 15,98€ | cokolvek@zvnet.net
+Verejná IP adresa |  |  | 1,99€ | -
+
+Table p.2 #1:
+ |  | 
+Programová ponuka (Balíček) |  | Cena / mesiac (s DPH)
+ |  | 
+HD Štart | (na 5-tich zariadeniach spolu (STB, smatrphone, tablet, PC, atď..)) | 5,99€
++ 5 zariadení | (rozšírenie HD Štart o 5 zariadení) | 2,40€
+Sport |  | 3,90€
+Rodina |  | 3,90€
+Voľný čas |  | 3,90€
+Základná | (balíčky Šport, Rodina, Voľný čas spolu) | 9,80€
+Mojich 5 programov |  | 3,90€
+Mojich 10 programov |  | 7,50€
+Mojich 15 programov |  | 9,80€
+HBO |  | 7,50€
+HBO GO | (len k balíčku HBO) | 2,00€
+CINEMAX |  | 2,00€
+Komplet | (Všetky TV kanály z Šport, Rodina, Voľný čas, Mojich 5/10/15, HBO a Cinemax) | 9,80€
+Maďarský FREE |  | 0,00€
+Maďarský balík |  | 3,30€
+Poľslý FREE |  | 0,00€
+ |  | 
+Ponuka (Balíček) nelineárnych služieb |  | Cena / mesiac (s DPH)
+ |  | 
+Interaktívne funkcie |  | 0,00€
+ | (Pauza na 3hod., záznam 30hod./30 dní, 7 dňový TV archív na všetkých TV kanáloch) | 
+
+Table p.2 #2:
+ |  |  | 
+ |  | Cena / mesiac | Bonus pri 24 mesačnej
+Zvýhodnená ponuka |  |  | 
+ |  | (s DPH) | viazanosti zmluvy
+ |  |  | 
+ |  |  | 
+Tarify bez viazanosti zmluvy, s viazanosťou zmluvy na 12 a 24 mesiacov |  |  | 
+DualPlay Start |  | 10,95€ | 
+ | (FiberLine Start + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay Lite |  | 14,45€ | 
+ | (FiberLine Lite + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay Pro 3) |  | 16,45€ | 
+ | (Fiber Line Pro+ HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay Expert 3) 4) |  | 19,95€ | 
+ | (Fiber Line Expert + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+
+Table p.2 #3:
+ |  |  | 
+ |  | Cena / mesiac | Bonus pri 24 mesačnej
+Zvýhodnená ponuka |  |  | 
+ |  | (s DPH) | viazanosti zmluvy
+ |  |  | 
+ |  |  | 
+Tarify bez viazanosti zmluvy, s viazanosťou zmluvy na 12 a 24 mesiacov |  |  | 
+DualPlay Start |  | 10,95€ | 
+ | (FiberLine Start + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay Lite |  | 14,45€ | 
+ | (FiberLine Lite + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay |  | 15,95€ | 
+ | (Fiber Line + HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+DualPlay Pro 3) |  | 17,45€ | 
+ | (Fiber Line Pro+ HD Štart + Interaktívne funkcie) |  | Prvé 3 mesiace 5,99€
+
+Table p.3 #1:
+Balíčky zariadení pre optické pripojenie | Jednorázový poplatok
+Zriadenie prípojky pri programoch s viazanosťou zmluvy na 12 alebo 24 mesiacov | 
+Pre všetky FiberLine, DualPlay a tv2go programy (FTTB, FTTH) | 10,00€
+Zriadenie prípojky pri programoch bez viazanosti zmluvy | 
+Pre všetky FiberLine, DualPlay a tv2go programy (FTTB, FTTH) | 50,00€
+
+Table p.3 #2:
+Balíčky zariadení pre bezdrôtové pripojenie (vrátane montáže) | Jednorázový poplatok
+Zriadenie prípojky pri programoch bez viazanosti zmluvy | 
+5 GHz prípojka (5GHz modem, malá konzola, 10m ethernet kábla) | 69,00€
+Zriadenie prípojky pri programoch s viazanosťou zmluvy na 12 mesiacov | 
+5 GHz prípojka (5GHz modem, malá konzola, 10m ethernet kábla) | 49,00€
+Zriadenie prípojky a upgrade pri programoch s viazanosťou zmluvy na 24 mesiacov | 
+5 GHz prípojka – (zriadenie služby) | 20,00€
+Upgrade z 2,4GHz prípojky na 5GHz prípojku – (zriadenie služby) | 10,00€
+
+Table p.3 #3:
+HAG (VLAN SWITCH) k FTTB | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 a 24 mesiacov | 10,00€
+Aktivácia nájomnej zmluvy pri službe bez viazanosti | 30,00€
+ONU k FTTH (PON) pripojeniu | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 a 24 mesiacov | 10,00€
+Aktivácia nájomnej zmluvy pri službe bez viazanosti | 50,00€
+Zariadenie k službe Bezdrôtové pripojenie | 
+Zariadenie | Jednorázový poplatok (s DPH
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 24 mesiacov | 10,00€
+WiFi router Archer C20 (Fast Ethernet) | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Predaj pri viazanosti zmluvy k službe na 12 a 24 mesiacov viazanosti | 10,00€
+Predaj pri službe bez viazanosti zmluvy | 30,00€
+WiFi router Archer C6 (Gigabit Ethernet) | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Predaj pri viazanosti zmluvy k službe na 12 a 24 mesiacov | 20,00€
+Predaj pri službe bez viazanosti zmluvy | 40,00€
+Set Top Box k službe DualPlay | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 24 mesiacov | 19,00€
+Aktivácia nájomnej zmluvy pri službe s viazanosťou na 12 mesiacov | 45,00€
+Set Top Box k službe tv2go | 
+Zariadenie | Jednorázový poplatok (s DPH)
+Set Top Box ARRIS (predaj) | 75,00€
+
+Table p.3 #4:
+Nájom Koncových zariadení k Službe DualPlay, Optické a Bezdrôtové pripojenie | 
+Zariadenie | Cena / mesiac (s DPH)
+HAG, ONU, 5GHz prípojka | 0,00€
+
+Table p.4 #1:
+Nájom Koncových zariadení k Službe DualPlay |  | 
+Zariadenie |  | Cena / mesiac (s DPH)
+1. Set Top Box (v domácnosti) |  | 0,00€
+2. Set Top Box (v domácnosti) | 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ | 2,50€ / 1,20€
+3. Set Top Box (v domácnosti) | 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ | 2,50€ / 1,20€
+4. Set Top Box (v domácnosti) | 1. až 24. mesiac 2,50€ / od 25. mesiaca 1,20€ | 2,50€ / 1,20€
+
+Table p.4 #2:
+Služba | Jednorázový poplatok
+Nastavenie WiFi routera v prevádzke Detronics, s.r.o. (nezakúpeného v Detronics,s.r.o.) | 10,00€
+Servisný výjazd 6) (začatá hodina) | 20,00€
+Neoprávnená reklamácia služby 7) | 20,00€
+Opis elektronickej faktúry | 1,00€
+Upomienka – zaslaná v piaty deň po skončení doby splatnosti 8) | 1,66€
+Odpojenie – v desiaty deň po zaslaní upomienky 8) | 0,-€
+Znovu pripojenie – po uhradení dlžnej čiastky | 19,72€
+Pokuta pri nevrátení prenajatého Koncového zariadenia | 132,78€
+Pokuta pri nedodržaní doby viazanosti | 132,78€

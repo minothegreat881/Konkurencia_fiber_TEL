@@ -1,0 +1,119 @@
+=== PDF: http://skv1.sk/admin/uploaded/tarifa%20%C4%8D.%2016_2025%20TV-net_2.pdf ===
+Operator nr: 131
+Operator: TV-SKV s.r.o.
+Pages: 1
+
+--- Page 1 ---
+TV – SKV s.r.o., Strojárska 1832/93, 069 01 Snina
+Zákaznícke centrum: 057/762 22 50
+Servisná služba: 0905 499 969
+email: skv1@skv1.sk, zodpovednaosoba@skv1.sk
+TARIFA č. 16/2025
+vydaná podľa zákona č. 452/2021 Z.z. o elektronických komunikáciách účinná od 01.05.2025 a platná pre KDS
+Snina k Zmluve o pripojení na poskytovanie internetu (fyzické osoby) spoločnosťou TV – SKV s.r.o., Strojárska
+1832/93, 069 01 Snina.
+Zriaďovací poplatok: 3,50 €
+Internetové programy
+Rýchlosť kb/s Cena / mesiac
+download/upload
+Pôvodná rýchlosť Nová rýchlosť Cena
+204800/10240
+409600/20480 24,00 €
+profi 2
+153600/8196
+307200/15360 18,00 €
+profi 1
+102400/6144
+204800/10240 12,00 €
+premium
+61440/4096
+81920/6144 10,00 €
+klasik
+30720/2048
+30720/2048 8,00 €
+štart
+Individuálne poplatky
+Servisné služby na vlastnú žiadosť užívateľa alebo spôsobené neodborným zásahom
+25,00 €
+do nastavení pripojenia
+Písomná upomienka 2,00 €
+SMS správa 0,30 €
+Prevod zmluvy na nového účastníka (administratívna zmena účastníka v zmluve v prípade,
+5,00 €
+že sa zmluva prevedie na iného účastníka na rovnakej adrese prípojky bez zmeny v zapojení)
+Zmena z vyššej rýchlosti na nižšiu 10,00 €
+Zmena z nižšej rýchlosti na vyššiu bezplatne
+Znovupripojenie užívateľa odpojeného na vlastnú žiadosť 15,00 €
+Znovupripojenie užívateľa odpojeného za porušenie Všeobecných podmienok 15,00 €
+Servisný výjazd na žiadosť užívateľa 15,00 €
+Konfigurácia vlastného routra bez výjazdu 5,00 €
+Konfigurácia vlastného routra s výjazdom 15,00 €
+Konfigurácia routra poskytovaného spoločnosťou TV – SKV s.r.o. bezplatne
+Pevná adresa IPV4 3,00 €
+Ceny sú stanovené vrátane DPH
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+TV – SKV s.r.o., Strojárska 1832/93, 069 01 Snina
+Zákaznícke centrum: 057/762 22 50
+Servisná služba: 0905 499 969
+email: skv1@skv1.sk, zodpovednaosoba@skv1.sk
+TARIFA č. 16/2025
+vydaná podľa zákona č. 452/2021 Z.z. o elektronických komunikáciách účinná od 01.05.2025 a platná pre KDS
+Snina k Zmluve o pripojení na poskytovanie internetu (fyzické osoby) spoločnosťou TV – SKV s.r.o., Strojárska
+1832/93, 069 01 Snina.
+Zriaďovací poplatok: 3,50 €
+Internetové programy
+Rýchlosť kb/s Cena / mesiac
+download/upload
+Pôvodná rýchlosť Nová rýchlosť Cena
+204800/10240
+409600/20480 24,00 €
+profi 2
+153600/8196
+307200/15360 18,00 €
+profi 1
+102400/6144
+204800/10240 12,00 €
+premium
+61440/4096
+81920/6144 10,00 €
+klasik
+30720/2048
+30720/2048 8,00 €
+štart
+Individuálne poplatky | 
+Servisné služby na vlastnú žiadosť užívateľa alebo spôsobené neodborným zásahom
+do nastavení pripojenia | 25,00 €
+Písomná upomienka | 2,00 €
+SMS správa | 0,30 €
+Prevod zmluvy na nového účastníka (administratívna zmena účastníka v zmluve v prípade,
+že sa zmluva prevedie na iného účastníka na rovnakej adrese prípojky bez zmeny v zapojení) | 5,00 €
+Zmena z vyššej rýchlosti na nižšiu | 10,00 €
+Zmena z nižšej rýchlosti na vyššiu | bezplatne
+Znovupripojenie užívateľa odpojeného na vlastnú žiadosť | 15,00 €
+Znovupripojenie užívateľa odpojeného za porušenie Všeobecných podmienok | 15,00 €
+Servisný výjazd na žiadosť užívateľa | 15,00 €
+Konfigurácia vlastného routra bez výjazdu | 5,00 €
+Konfigurácia vlastného routra s výjazdom | 15,00 €
+Konfigurácia routra poskytovaného spoločnosťou TV – SKV s.r.o. | bezplatne
+Pevná adresa IPV4 | 3,00 €
+Ceny sú stanovené vrátane DPH | 
+
+Table p.1 #2:
+Internetové programy
+Rýchlosť kb/s
+download/upload |  |  |  | Cena / mesiac
+Pôvodná rýchlosť |  | Nová rýchlosť |  | Cena
+204800/10240
+profi 2 | 409600/20480 |  |  | 24,00 €
+153600/8196
+profi 1 | 307200/15360 |  |  | 18,00 €
+102400/6144
+premium | 204800/10240 |  |  | 12,00 €
+61440/4096
+klasik | 81920/6144 |  |  | 10,00 €
+30720/2048
+štart | 30720/2048 |  |  | 8,00 €

@@ -1,0 +1,175 @@
+=== PDF: http://fibris.sk/files/cennik_internet.pdf ===
+Operator nr: 91
+Operator: Fibris, s.r.o.
+Pages: 2
+
+--- Page 1 ---
+Cenník internetových služieb
+platný od 1.2.2025
+pokiaľ nie je uvedené inak, cena zahŕňa DPH 23%
+Optické pripojenie pre domácnosti
+Rýchlosť [down/up] cena s DPH bonus
+Fiber FTTB dostupné len vo vybraných bytových domoch v LM a LH 100/100 Mbps 11,- € 50 SMS
+Fiber Start 300/100 Mbps 13,- € 50 SMS
+Fiber Fast 600/100 Mbps 15,- € 100 SMS
+Fiber Exclusive 1000/100 Mbps 19,- € 100 SMS
+Počet súčasne povolených otvorených spojení je obmedzený na 600. FTTB je pripojenie po metalickej sieti v bytových domoch, kde opticko-metalický prevodník
+je spoločný pre celý bytový dom.
+Koncové zariadenia
+Počet LAN obvykle dosahovaná cena s DPH cena s DPH
+gigabitových portov rýchlosť wifi 2.4GHz/5GHz jednorázovo pri kúpe v prípade nájmu
+Optický prevodník bez Wifi 1 - - 0,- €
+Optický prevodník s Wifi AX 1800 4 cca 50/500 Mbps 136,- € 3,- €
+Wifi router v norme AX 1200 2 cca 50/300 Mbps 39,- € 1,- €
+Wifi router v norme AX 1800 4 cca 50/500 Mbps 51,- € 1,50 €
+IPTV settopbox - - 99,- € 2,- €
+IPTV settopbox repas (záruka 12m.) - - 39,- € -
+Zapožičané zariadenia v prípade poruchy riešime okamžitou výmenou počas celej doby poskytovnia služieb (nevzťahuje sa na diaľkové ovládače k STB).
+Odkúpené zariadenia majú záručnú dobu 24 alebo 36 mesiacov (podľa typu).
+Bezdrôtové programy len pre domácnosti
+rýchlosť [down/up] rýchlosť [down/up]
+cena s DPH bonus
+na štandardnej sieti na gigabitovej sieti
+Standard dostupné len v LM a LH 12/5 Mbps - 11,- € 50 SMS
+Village 15/5 Mbps - 13,- € 50 SMS
+Premium 30/5 Mbps - 17,- € 100 SMS
+Grand - 150/100 Mbps 19,- € 100 SMS
+Počet súčasne povolených otvorených spojení je obmedzený na 600. Koncové rádiové zariadenie je zahrnuté v cene zriadenia pripojenia.
+základné riešenia pre firmy
+rýchlosť [down/up] cena cena
+bonus
+optická sieť rádiová sieť rádiová gigabitová sieť bez DPH s DPH
+mini 250/250 Mbps 20/10 Mbps 100/100 Mbps 15,- € 18,45 € 100 SMS, *zriadenie zdarma
+midi 500/250 Mbps 40/10 Mbps 300/100 Mbps 20,- € 24,60 € 100 SMS, *zriadenie zdarma
+maxi 1000/500 Mbps 500/200 Mbps 40,- € 49,20 € 100 SMS, *zriadenie zdarma
+Všetky programy sú bez FUP, uplatňuje sa len prirodzená agregácia. * Zriadenie zdarma platí pri 24 mesačnej viazanosti pre mini/midi v štandardnej
+rádiovej sieti a pre maxi v gigabitovej rádiovej alebo v optickej sieti
+profesionálne riešenia pre firmy - symetrické rýchlosti
+Na neagregované linky, kde sú rýchlosti garantované na 100%, Vám radi spravíme cenovú ponuku. Firemnú linku vám môžeme zapojiť tiež domov (podľa bydliska).
+Maximálna rýchlosť je zároveň Proklamovaná rýchlosť a je uvádzaná v cenníku vedľa názvu programu. Bežne dosahovaná rýchlosť je 90% z uvádzanej. Minimálna
+rýchlosť je 40% Maximálnej rýchlosti. Rýchlosť udávame pri pripojení PC cez kábel, pri pripojení cez WiFi môže byť dosahovaná rýchlosť podstatne nižšia. Všetky
+programy sú bez FUP, uplatňuje sa len prirodzená agregácia.
+Fibris, s.r.o. KONTAKT: SERVIS:
+SNP 315
+033 01 Liptovský Hrádok 0911 FIBRIS 0907 484 136
+IČO: 36 420 212 fibris@fibris.sk servis@fibris.sk
+IČ DPH: SK 202 184 1063 www.fibris.sk
+
+--- Page 2 ---
+Cenník internetových služieb
+platný od 1.2.2025
+pokiaľ nie je uvedené inak, cena zahŕňa DPH 23%
+zriadenie pripojenia k sieti
+zriadenie viazanosť cena bez DPH cena s DPH poznámka
+miesta s bez 73,17 € 90,- € bytové domy a budovy, s existujúcim prístupovým uzlom do siete,
+1-7 dní
+uzlom 24m 24,39 € 30,- € konkrétne lokality a zriadenie nových na požiadanie
+bez 105,69 € 130,- €
+optické rod. budovy v dosahu optickej siete, cena zahŕňa materiál a práce okrem
+1-14 dní 24m 65,04 € 80,- €
+domy výkopových prác od najbližšieho odbočenia k miestu pripojenia
+36m 15,45 € 19,- €
+bez 89,43 € 110,- €
+bezdrôtové 1-7 dní lokality s pokrytím (viď mapa)
+24m 31,71 € 39,- €
+bez 451,22 € 555,- €
+bezdrôtové
+1-14 dní 24m 180,49 € 222,- € ako bezdrôtové ale pre rýchlosti nad 50 Mbps
+gigabit
+36m 90,24 € 111,- €
+administratívne a ostatné poplatky
+cena bez DPH cena s DPH
+mesačný poplatok za verejnú IP adresu 4,- € 4,92 €
+mesačný poplatok za VPN za 1 miesto (zapojenie firemnej linky na iné miesto) 4,- € 4,92 €
+jednorázový poplatok za presmerovanie alebo zmenu presmerovania portu
+10,- € 12,30 €
+maximálne 5 portov, jedného typu (TCP alebo UDP), čísla portov musia ísť za sebou a nie je ich možné určiť
+poplatok za znovupripojenie po odpojení z dôvodu neplatenia 15,- € 18,45 €
+poplatok za vystavenie upomienky 5,- € -
+servis u zákazníka súvisiaci s poskytovaním Internetu za každú započatú ½ h 10,53 € 12,95 €
+servis u zákazníka súvisiaci s poskytovaním Internetu mimo pracovnú dobu za ½ h 16,22 € 19,95 €
+vytyčovanie inžinierskych sietí prvá polhodina 60,- € 73,80 €
+vytyčovanie inžinierskych sietí za každú ďaľšiu započatú ½ h 40,- € 49,20 €
+ostatné práce - dohodou - za každú započatú ½ h od 21,- € od 25,83 €
+vyjadrenie sa k projektovej dokumentácii (cena za každých 5 strán v predloženom projekte) 21,- € 25,83 €
+doprava - cena za 1 km 0,49 € 0,60 €
+prepojovací FTP kábel (1-5m) 4,55 € 5,60 €
+prepojovací FTP kábel namieru nad 5m 0,81 € 1,- €
+FTP spojka LEXI 6,91 € 8,50 €
+zásuvka na omietku (metalická RJ45 alebo optická SC) 6,91 € 8,50 €
+optický prepojovací kábel od zásuvky k zariadeniu 1-5m 10,57 € 13,- €
+výmena diaľkového ovládača k SetTopBoxu 21,13 € 25,99 €
+© 2008 Fibris
+Fibris, s.r.o. KONTAKT: SERVIS:
+SNP 315
+033 01 Liptovský Hrádok 0911 FIBRIS 0907 484 136
+IČO: 36 420 212 fibris@fibris.sk servis@fibris.sk
+IČ DPH: SK 202 184 1063 www.fibris.sk
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+Fiber FTTB dostupné len vo vybraných bytových domoch v LM a LH | 100/100 Mbps | 11,- € | 50 SMS
+
+Table p.1 #2:
+Fiber Fast | 600/100 Mbps | 15,- € | 100 SMS
+
+Table p.1 #3:
+Optický prevodník bez Wifi | 1 | - | - | 0,- €
+
+Table p.1 #4:
+Wifi router v norme AX 1200 | 2 | cca 50/300 Mbps | 39,- € | 1,- €
+
+Table p.1 #5:
+IPTV settopbox | - | - | 99,- € | 2,- €
+
+Table p.1 #6:
+Standard dostupné len v LM a LH | 12/5 Mbps | - | 11,- € | 50 SMS
+
+Table p.1 #7:
+Premium | 30/5 Mbps | - | 17,- € | 100 SMS
+
+Table p.1 #8:
+mini | 250/250 Mbps | 20/10 Mbps | 100/100 Mbps | 15,- € | 18,45 € | 100 SMS, *zriadenie zdarma
+
+Table p.1 #9:
+maxi | 1000/500 Mbps |  | 500/200 Mbps | 40,- € | 49,20 € | 100 SMS, *zriadenie zdarma
+
+Table p.2 #1:
+miesta s
+uzlom | 1-7 dní | bez | 73,17 € | 90,- € | bytové domy a budovy, s existujúcim prístupovým uzlom do siete,
+konkrétne lokality a zriadenie nových na požiadanie
+ |  | 24m | 24,39 € | 30,- € | 
+
+Table p.2 #2:
+bezdrôtové | 1-7 dní | bez | 89,43 € | 110,- € | lokality s pokrytím (viď mapa)
+ |  | 24m | 31,71 € | 39,- € | 
+
+Table p.2 #3:
+mesačný poplatok za verejnú IP adresu | 4,- € | 4,92 €
+
+Table p.2 #4:
+jednorázový poplatok za presmerovanie alebo zmenu presmerovania portu
+maximálne 5 portov, jedného typu (TCP alebo UDP), čísla portov musia ísť za sebou a nie je ich možné určiť | 10,- € | 12,30 €
+
+Table p.2 #5:
+poplatok za vystavenie upomienky | 5,- € | -
+
+Table p.2 #6:
+servis u zákazníka súvisiaci s poskytovaním Internetu mimo pracovnú dobu za ½ h | 16,22 € | 19,95 €
+
+Table p.2 #7:
+vytyčovanie inžinierskych sietí za každú ďaľšiu započatú ½ h | 40,- € | 49,20 €
+
+Table p.2 #8:
+vyjadrenie sa k projektovej dokumentácii (cena za každých 5 strán v predloženom projekte) | 21,- € | 25,83 €
+
+Table p.2 #9:
+prepojovací FTP kábel (1-5m) | 4,55 € | 5,60 €
+
+Table p.2 #10:
+FTP spojka LEXI | 6,91 € | 8,50 €
+
+Table p.2 #11:
+optický prepojovací kábel od zásuvky k zariadeniu 1-5m | 10,57 € | 13,- €

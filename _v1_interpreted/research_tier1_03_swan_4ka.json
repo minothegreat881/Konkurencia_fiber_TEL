@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 3,
+    "web_url": "https://www.4ka.sk",
+    "region": "celoslovensky; výrazne silnejší vo vlastnej optickej/mobilnej sieti (4G pokrytie 97% populácie), slabšie cez Partner (wholesale) sieť",
+    "owner_group": "SWAN, a.s. (historicky SWAN Mobile, a.s.), 100% vlastník DanubiaTel, a.s.; zlúčenie SWAN + SWAN Mobile 2022, Sandberg Capital predal 50% podiel DanubiaTel-u; integrácia DIGI Slovakia predtým",
+    "has_fiber": "yes",
+    "has_tv": "yes",
+    "has_mobile": "yes",
+    "has_convergence": "yes",
+    "bundle_internet_tv_price": 16.63,
+    "bundle_all_price": 31.63,
+    "convergence_discount_eur": 8.0,
+    "score_price_aggression": 5,
+    "score_product_quality": 4,
+    "score_convergence_threat": 5,
+    "score_regional_strength": 4,
+    "score_price_stability": 3,
+    "recommended_telekom_response": "Pre zákazníkov v lokalitách 4ka vlastnej optiky nasadiť retenčné ponuky Magenta 1 s dôrazom na TV obsah (HBO/Max, športy), kvalitu siete a 5G pokrytie; zvýrazniť stabilitu cien vs. 4ka promo-zľavy, ktoré po 12-20 mesiacoch odpadajú. V Partner oblastiach 4ka (wholesale) nie je cenovo konkurencieschopná — využiť na akvizíciu.",
+    "competitive_advantage": "Jediný plne konvergentný 4. operátor (fiber + vlastná mobilná sieť + TV + pevná); agresívny model 'všetko za jednu cenu' s paušálom SLOBODA NEKONEČNO 18 €; Internet S vo vlastnej sieti 7.28 € dramaticky podkopáva Telekom Štart (13.21 €); zľavy 5 €/mes. na internet (20 mes.) a 5 €/mes. na TV (12 mes.) pri DUO; zdieľaná SLOBODA NEKONEČNO 3 € zľava pre zákazníkov s domácimi službami",
+    "notes": "Vo vlastnej sieti výrazne agresívnejšie ceny ako v Partner sieti (rozdiel cca 4 €/mes. naprieč všetkými Internet tiermi). Bundle Internet M (vlastná 12.40 €) + TV M (~9.35 €) − zľava 5 € = cca 16.75 €/mes., odhad bundle_internet_tv ~16.63 €. Trio s mobilom SLOBODA NEKONEČNO 15 € (s 3 € zľavou) = cca 31.63 €. Cenník platný od 1.1.2025 + aktualizácie 15.4.2025 a 1.5.2025. 4G pokrytie 97% populácie, fixné služby pre 2M+ domácností. Hlavná konvergenčná hrozba Telekomu — priamy súboj o kvadruple play zákazníkov.",
+    "research_status": "researched_2026-04-23"
+  }
+]

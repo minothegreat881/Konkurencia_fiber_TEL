@@ -1,0 +1,398 @@
+=== PDF: https://konfer.sk/wp-content/uploads/2022/12/KONFER_cennik_2022_11.pdf ===
+Operator nr: 23
+Operator: KONFER net
+Pages: 5
+
+--- Page 1 ---
+Cenník služieb
+Technológie a služby
+Bezdrôtový internet Parametre Wifi router Inštalácia Mesačne Kód
+Internet 12G Start Burst: 6 Mbps, Down: 4 Mbps, Up: 0.5 Mbps, Min: 35 % 30,00 € 25,00 € 9,90 € T1
+Internet 12G Mini Burst: 15 Mbps, Down: 7 Mbps, Up: 0.5 Mbps, Min: 35 % 10,00 € 13,90 € T2
+Internet 12G Standard Burst: 18 Mbps, Down: 12 Mbps, Up: 1.0 Mbps, Min: 35 % 18,90 € T3
+Internet 12G Premium Burst: 25 Mbps, Down: 18 Mbps, Up: 1.5 Mbps, Min: 35 % 24,90 € T4
+Internet 12G Turbo Start Burst: 10 Mbps, Down: 6 Mbps, Up: 0.5 Mbps, Min: 35 % 30,00 € 25,00 € 9,99 € T5
+Internet 12G Turbo Mini Burst: 25 Mbps, Down: 15 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 14,99 € T6
+Internet 12G Turbo Standard Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % 19,99 € T7
+Internet 12G Turbo Premium Burst: 70 Mbps, Down: 35 Mbps, Up: 2.0 Mbps, Min: 35 % 24,99 € T8
+Internet 12G MAX Start Burst: 20 Mbps, Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % 30,00 € 25,00 € 10,99 € T46
+Internet 12G MAX Mini Burst: 40 Mbps, Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % 10,00 € 15,99 € T47
+Internet 12G MAX Standard Burst: 60 Mbps, Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % 20,99 € T48
+Internet 12G MAX Premium Burst: 70 Mbps, Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % 28,99 € T49
+Optický & Káblový internet Parametre Wifi router Inštalácia Mesačne Kód
+Internet Fiber Start Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % 35,00 € 25,00 € 9,99 € T9
+Internet Fiber Mini Burst: 75 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % 10,00 € 14,99 € T10
+Internet Fiber Standard Burst: 150 Mbps, Down: 75 Mbps, Up: 2.0 Mbps, Min: 35 % 19,99 € T11
+Internet Fiber Premium Burst: 250 Mbps, Down: 100 Mbps, Up: 2.5 Mbps, Min: 35 % 24,99 € T12
+Internet Fiber Plus Start Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % 15,00 € 25,00 € 9,99 € T27
+Internet Fiber Plus Mini Burst: 200 Mbps, Down: 100 Mbps, Up: 5 Mbps, Min: 35 % 10,00 € 14,99 € T28
+Internet Fiber Plus Standard Burst: 300 Mbps, Down: 150 Mbps, Up: 7.5 Mbps, Min: 35 % 1,00 € 19,99 € T29
+Internet Fiber Plus Premium Burst: 600 Mbps, Down: 250 Mbps, Up: 10 Mbps, Min: 35 % 1,00 € 24,99 € T30
+Internet Fiber Turbo Start Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % 20,00 € 25,00 € 10,99 € T31
+Internet Fiber Turbo Mini Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % 10,00 € 10,00 € 15,99 € T32
+Internet Fiber Turbo Standard Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % 1,00 € 20,99 € T33
+Internet Fiber Turbo Premium Burst: 1000 Mbps, Down: 800 Mbps, Up: 60 Mbps, Min: 35 % 1,00 € 28,99 € T34
+Televízia Parametre Inštalácia Mesačne Kód
+Analógová televízia Min. počet kanálov: 15 25,00 € 10,99 € T13
+Digitálna televízia Min. počet kanálov: 60 25,00 € 10,99 € T14
+Konfer IPTV (Káblová TV) Min. počet kanálov: 60 2 € / 20 € 12,99 € T45
+Digitálne rozšírenie MAX Min. počet kanálov: 15 3,99 € T15
+*Cenník je platný od 21. 11. 2022
+035 / 3 700 400 | info@konfer.net | www.konfer.sk strana 1/5
+
+--- Page 2 ---
+Technológie a služby
+Bezdrôtový internet + TV Parametre Wifi router Inštalácia Mesačne Kód
+Balík TV+12G Turbo Mini Burst: 15 Mbps, Down: 8 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 20,00 € 18,99 € T16
+Balík TV+12G Turbo Standard Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % 10,00 € 10,00 € 22,99 € T17
+Balík TV+12G Turbo Premium Burst: 60 Mbps, Down: 30 Mbps, Up: 2.0 Mbps, Min: 35 % 10,00 € 1,00 € 28,99 € T18
+Balík TV+12G MAX Start Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 30,00 € 19,99 € T50
+Balík TV+12G MAX Mini Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % 10,00 € 20,00 € 23,99 € T51
+Balík TV+12G MAX Standard Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % 10,00 € 10,00 € 28,99 € T52
+Balík TV+12G MAX Premium Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % 10,00 € 1,00 € 34,99 € T53
+Optický & Káblový internet + TV Parametre Wifi router Inštalácia Mesačne Kód
+Balík TV+Net Fiber Mini Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 20,00 € 18,99 € T19
+Balík TV+Net Fiber Standard Burst: 70 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % 5,00 € 10,00 € 22,99 € T20
+Balík TV+Net Fiber Premium Burst: 250 Mbps, Down: 100 Mbps, Up: 2.0 Mbps, Min: 35 % 1,00 € 28,99 € T21
+Balík TV+Net Fiber Plus Mini Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % 10,00 € 20,00 € 18,99 € T35
+Balík TV+Net Fiber Plus Standard Burst: 250 Mbps, Down: 100 Mbps, Up: 5.0 Mbps, Min: 35 % 5,00 € 10,00 € 22,99 € T36
+Balík TV+Net Fiber Plus Premium Burst: 500 Mbps, Down: 200 Mbps, Up: 7.0 Mbps, Min: 35 % 1,00 € 28,99 € T37
+Balík TV+Net Fiber Turbo Start Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % 10,00 € 30,00 € 19,99 € T38
+Balík TV+Net Fiber Turbo Mini Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % 10,00 € 20,00 € 23,99 € T39
+Balík TV+Net Fiber Turbo Standard Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % 1,00 € 28,99 € T40
+Balík TV+Net Fiber Turbo Premium Burst: 1000 Mbps,Down: 800 Mbps, Up: 60 Mbps, Min: 35 % 1,00 € 34,99 € T41
+Bezdrôtový internet + IPTV Parametre Wifi router Inštalácia Mesačne Kód
+Balík IPTV+12G Turbo Mini Burst: 15 Mbps, Down: 8 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 20,00 € 21,99 € T54
+Balík IPTV+12G Turbo Standard Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % 10,00 € 10,00 € 25,99 € T55
+Balík IPTV+12G Turbo Premium Burst: 60 Mbps, Down: 30 Mbps, Up: 2.0 Mbps, Min: 35 % 10,00 € 1,00 € 31,99 € T56
+Balík IPTV30+12G MAX Start Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 %, počet kanálov: 30 10,00 € 30,00 € 16,99 € T57
+Balík IPTV30+12G MAX Mini Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 %, počet kanálov: 30 10,00 € 20,00 € 20,99 € T58
+Balík IPTV30+12G MAX Standard Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 %, počet kanálov: 30 10,00 € 10,00 € 24,99 € T59
+Balík IPTV30+12G MAX Premium Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 %, počet kanálov: 30 10,00 € 1,00 € 31,99 € T60
+Balík IPTV+12G MAX Start Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 30,00 € 22,99 € T61
+Balík IPTV+12G MAX Mini Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % 10,00 € 20,00 € 26,99 € T62
+Balík IPTV+12G MAX Standard Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % 10,00 € 10,00 € 31,99 € T63
+Balík IPTV+12G MAX Premium Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % 10,00 € 1,00 € 37,99 € T64
+*Cenník je platný od 21. 11. 2022
+035 / 3 700 400 | info@konfer.net | www.konfer.sk strana 2/5
+
+--- Page 3 ---
+Technológie a služby
+Optický & Káblový internet + IPTV Parametre Wifi router Inštalácia Mesačne Kód
+Balík IPTV+Net Fiber Mini Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % 10,00 € 20,00 € 21,99 € T65
+Balík IPTV+Net Fiber Standard Burst: 70 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % 5,00 € 10,00 € 25,99 € T66
+Balík IPTV+Net Fiber Premium Burst: 250 Mbps, Down: 100 Mbps, Up: 2.0 Mbps, Min: 35 % 1,00 € 31,99 € T67
+Balík IPTV+Net Fiber Plus Mini Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % 10,00 € 20,00 € 21,99 € T68
+Balík IPTV+Net Fiber Plus Standard Burst: 250 Mbps, Down: 100 Mbps, Up: 5.0 Mbps, Min: 35 % 5,00 € 10,00 € 25,99 € T69
+Balík IPTV+Net Fiber Plus Premium Burst: 500 Mbps, Down: 200 Mbps, Up: 7.0 Mbps, Min: 35 % 1,00 € 31,99 € T70
+Balík IPTV+Net Fiber Turbo Start Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % 10,00 € 30,00 € 22,99 € T71
+Balík IPTV+Net Fiber Turbo Mini Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % 10,00 € 20,00 € 26,99 € T72
+Balík IPTV+Net Fiber Turbo Standard Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % 1,00 € 31,99 € T73
+Balík IPTV+Net Fiber Turbo Premium Burst: 1000 Mbps,Down: 800 Mbps, Up: 60 Mbps, Min: 35 % 1,00 € 37,99 € T74
+Doplnkové služby Mesačne Kód
+Verejná statická IP adresa 4,99 € T22
+Dvojnásobný Upload k internetovému tarifu 3,99 € T23
+Lepší servis - uprednostnenie pri odstraňovaní problémov 3,99 € T24
+Prenájom ďalšieho Set Top Boxu/CAM modulu 2,50 € T25
+Konfer IPTV (Káblová TV) - Nahrávanie 5000 min. 2,99 € T42
+Konfer IPTV (Káblová TV) - Poplatok za ďalší prístup TV/MOB/PC 1,50 € T43
+Konfer IPTV (Káblová TV) - Poplatok za ďalší set top box 3,00 € T44
+Konfer IPTV (Káblová TV) - k DVB-C 3,00 € T75
+Aktivácia režimu spiacej linky (dočasné pozast. služby max. 3 mes. / rok) 1,90 € T26
+*Cenník je platný od 21. 11. 2022
+035 / 3 700 400 | info@konfer.net | www.konfer.sk strana 3/5
+
+--- Page 4 ---
+Cenník zariadení
+Služba Mesačne Kód
+Ubiquiti Nanostation Loco M5 100,00 € Z1
+Ubiquiti Nanostation M5 120,00 € Z2
+Ubiquiti AirGrid 23 dBi 110,00 € Z3
+Ubiquiti AirGrid 27 dBi 120,00 € Z4
+Ubiquiti NanoBeam M5 120,00 € Z5
+Ubiquiti NanoBeam 5AC Gen2 130,00 € Z6
+Ubiquiti LiteBeam 5AC Gen2 120,00 € Z7
+Ubiquiti LiteBeam 5AC Long Range 140,00 € Z8
+Ubiquiti PowerBeam M5 300 110,00 € Z9
+Ubiquiti PowerBeam M5 400 120,00 € Z10
+Ubiquiti PowerBeam M5 300 ISO 120,00 € Z11
+Ubiquiti PowerBeam M5 400 ISO 130,00 € Z12
+Ubiquiti PowerBeam 5AC Gen2 ISO 160,00 € Z13
+DVB-C STB KBOX MINI HD 115,00 € Z14
+DVB-C CA MODUL CI/CI+ 95,00 € Z15
+TP Link WiFi 2,4 GHz 39,90 € Z16
+TP Link WiFi 2,4 + 5 GHz 60,00 € Z17
+Tenda WiFi 2,4 GHz 39,90 € Z18
+Tenda WiFi 2,4 + 5 GHz 60,00 € Z19
+LB Link WiFi 2,4 GHz 39,90 € Z20
+LB Link WiFi 2,4 + 5 GHz 60,00 € Z21
+Mercusys WiFi 2,4 GHz 39,90 € Z22
+Mercusys WiFi 2,4 + 5 GHz 60,00 € Z23
+Phicomm WiFi 2,4 GHz 39,90 € Z24
+Phicomm WiFi 2,4 + 5 GHz 60,00 € Z25
+Ubiquiti UniFi 2,4 GHz 39,90 € Z26
+Ubiquiti UniFi 2,4 + 5 GHz 60,00 € Z27
+Netis WiFi 2,4 GHz 39,90 € Z28
+Netis WiFi 2,4 + 5 GHz 60,00 € Z29
+Mikrotik WiFi 2,4 GHz 39,90 € Z30
+Mikrotik WiFi 2,4 + 5 GHz 60,00 € Z31
+AirLive WiFi 2,4 GHz 39,90 € Z32
+AirLive WiFi 2,4 + 5 GHz 60,00 € Z33
+Huawei WiFi AX3 60,00 € Z34
+Mercusys AC1900 60,00 € Z35
+WiFi router 2.4 GHz 39,90 € Z36
+Lepšia WiFi - 6x ant Dual Band 60,00 € Z37
+Káblový modem 60,00 € Z38
+Káblový modem s WiFi 95,00 € Z39
+ONT Huawei HG8010H 60,00 € Z40
+ONT Huawei HG8012 90,00 € Z41
+ONT Huawei EG8141A5 90,00 € Z42
+ONT Huawei HG827H 90,00 € Z43
+ONT Huawei HG8247H 150,00 € Z44
+ONT Huawei HG8012H 150,00 € Z45
+Switch 5 Port 100 Mb/s 20,00 € Z46
+Switch 8 Port 100 Mb/s 30,00 € Z47
+Switch 5 Port 1000 Mb/s 25,00 € Z48
+Switch 8 Port 1000 Mb/s 35,00 € Z49
+*Cenník je platný od 21. 11. 2022
+035 / 3 700 400 | info@konfer.net | www.konfer.sk strana 4/5
+
+--- Page 5 ---
+Cenník servisných prác
+a spotrebného materiálu
+Služba Mesačne Kód
+Práca technika (každá začatá hodina) 30,00 € K1
+Znovupripojenie po omeškaní platby 25,00 € K2
+Prechod z vyššieho balíka na nižší počas viazanosti (maximálne 1 stupeň) 20,00 € K3
+Preloženie prípojky 19,90 € K4
+IEC koncovka - samček 2,00 € K5
+Spojka RJ45 5,00 € K6
+Kábel FTP Cat. 5E 0,55 €/m K7
+Upomienka za oneskorenú platbu 4,00 € K8
+Konektor RJ - 45 2,00 € K9
+Rozbočovač 2-tý s F kon. 10,00 € K10
+Rozbočovač 3-tý s F kon. 15,00 € K11
+Rozbočovač 4-tý s F kon. 25,00 € K12
+Domový zosilovač DVB-C + 20 dB zos. 40,00 € K13
+Koaxiálny kábel 75 Ohm indoor RG6 0,70 €/m K14
+Koaxiálny kábel 75 Ohm outdoor RG6 0,90 €/m K15
+Kompresný vodotesný F konektor s inšt. 0,50 € K16
+Napájací injektor pre LNB 12-18 V 15,00 € K17
+Konzola malá 15,00 € K18
+Konzola špeciálna od 35,00 € K19
+TV ovládač 20,00 € K20
+POE napájací adaptér 24 V 20,00 € K21
+Inštalácia digitálnej TV prípojky (viazanosť 24 mesiacov) 25,00 € K22
+Inštalácia analógovej TV prípojky (viazanosť 24 mesiacov) 10,00 € K23
+Expresná inštalácia služby (do 24 h) / príplatok k inštal. poplatku 9,90 € K24
+Zriadenie prípojky bez viazanosti 125,00 € K25
+Lustrácia zmlúv a dokladov v archíve 20,00 € K26
+Demontáž zariadení po ukončení zmluvného vzťahu 35,00 € K27
+Doprava 0,35 €/km K28
+Vyjadrenie k projektovej dokumentácii od 25,00 € K29
+Vytýčenie sietí 50,00 €/hod K30
+Zriadenie prípojky (bez zľavy) 120,00 € K31
+*Cenník je platný od 21. 11. 2022
+Všetky ceny sú uvedené v EUR s DPH.
+KONFER net, s.r.o. si vyhradzuje právo na zmenu cien z dôvodov priamo alebo nepriamo vyvolaných zmenou všeobecne záväzného právneho pred-
+pisu alebo rozhodnutím príslušného orgánu verejnej správy alebo orgánu Európskej únie; takouto zmenou všeobecne záväzného predpisu môže byť
+napríklad zmena zákona č. 351/2011 Z.z. o elektronických komunikáciách v znení neskorších predpisov, zmena predpisov týkajúcich sa ochrany spo-
+trebiteľa, zmena predpisov týkajúcich sa spracúvania osobných údajov, zmena zákona č. 222/2004 Z.z. o dani z pridanej hodnoty v znení neskorších
+predpisov alebo iného daňového právneho predpisu, ako aj zmena alebo nahradenie iného všeobecne záväzného právneho predpisu.
+035 / 3 700 400 | info@konfer.net | www.konfer.sk strana 5/5
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+Bezdrôtový internet | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Internet 12G Start | Burst: 6 Mbps, Down: 4 Mbps, Up: 0.5 Mbps, Min: 35 % | 30,00 € | 25,00 € | 9,90 € | T1
+Internet 12G Mini | Burst: 15 Mbps, Down: 7 Mbps, Up: 0.5 Mbps, Min: 35 % |  | 10,00 € | 13,90 € | T2
+Internet 12G Standard | Burst: 18 Mbps, Down: 12 Mbps, Up: 1.0 Mbps, Min: 35 % |  |  | 18,90 € | T3
+Internet 12G Premium | Burst: 25 Mbps, Down: 18 Mbps, Up: 1.5 Mbps, Min: 35 % |  |  | 24,90 € | T4
+Internet 12G Turbo Start | Burst: 10 Mbps, Down: 6 Mbps, Up: 0.5 Mbps, Min: 35 % | 30,00 € | 25,00 € | 9,99 € | T5
+Internet 12G Turbo Mini | Burst: 25 Mbps, Down: 15 Mbps, Up: 1.0 Mbps, Min: 35 % |  | 10,00 € | 14,99 € | T6
+Internet 12G Turbo Standard | Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % |  |  | 19,99 € | T7
+Internet 12G Turbo Premium | Burst: 70 Mbps, Down: 35 Mbps, Up: 2.0 Mbps, Min: 35 % |  |  | 24,99 € | T8
+Internet 12G MAX Start | Burst: 20 Mbps, Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % | 30,00 € | 25,00 € | 10,99 € | T46
+Internet 12G MAX Mini | Burst: 40 Mbps, Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % |  | 10,00 € | 15,99 € | T47
+Internet 12G MAX Standard | Burst: 60 Mbps, Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % |  |  | 20,99 € | T48
+Internet 12G MAX Premium | Burst: 70 Mbps, Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % |  |  | 28,99 € | T49
+
+Table p.1 #2:
+Optický & Káblový internet | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Internet Fiber Start | Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % | 35,00 € | 25,00 € | 9,99 € | T9
+Internet Fiber Mini | Burst: 75 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % |  | 10,00 € | 14,99 € | T10
+Internet Fiber Standard | Burst: 150 Mbps, Down: 75 Mbps, Up: 2.0 Mbps, Min: 35 % |  |  | 19,99 € | T11
+Internet Fiber Premium | Burst: 250 Mbps, Down: 100 Mbps, Up: 2.5 Mbps, Min: 35 % |  |  | 24,99 € | T12
+Internet Fiber Plus Start | Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % | 15,00 € | 25,00 € | 9,99 € | T27
+Internet Fiber Plus Mini | Burst: 200 Mbps, Down: 100 Mbps, Up: 5 Mbps, Min: 35 % |  | 10,00 € | 14,99 € | T28
+Internet Fiber Plus Standard | Burst: 300 Mbps, Down: 150 Mbps, Up: 7.5 Mbps, Min: 35 % |  | 1,00 € | 19,99 € | T29
+Internet Fiber Plus Premium | Burst: 600 Mbps, Down: 250 Mbps, Up: 10 Mbps, Min: 35 % |  | 1,00 € | 24,99 € | T30
+Internet Fiber Turbo Start | Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % | 20,00 € | 25,00 € | 10,99 € | T31
+Internet Fiber Turbo Mini | Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % | 10,00 € | 10,00 € | 15,99 € | T32
+Internet Fiber Turbo Standard | Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % |  | 1,00 € | 20,99 € | T33
+Internet Fiber Turbo Premium | Burst: 1000 Mbps, Down: 800 Mbps, Up: 60 Mbps, Min: 35 % |  | 1,00 € | 28,99 € | T34
+
+Table p.1 #3:
+Televízia | Parametre |  | Inštalácia | Mesačne | Kód
+ | Min. počet kanálov: 15 |  | 25,00 € | 10,99 € | T13
+ | Min. počet kanálov: 60 |  | 25,00 € | 10,99 € | T14
+ | Min. počet kanálov: 60 |  | 2 € / 20 € | 12,99 € | T45
+ | Min. počet kanálov: 15 |  |  | 3,99 € | T15
+
+Table p.2 #1:
+Bezdrôtový internet + TV | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Balík TV+12G Turbo Mini | Burst: 15 Mbps, Down: 8 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 18,99 € | T16
+Balík TV+12G Turbo Standard | Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % | 10,00 € | 10,00 € | 22,99 € | T17
+Balík TV+12G Turbo Premium | Burst: 60 Mbps, Down: 30 Mbps, Up: 2.0 Mbps, Min: 35 % | 10,00 € | 1,00 € | 28,99 € | T18
+Balík TV+12G MAX Start | Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 30,00 € | 19,99 € | T50
+Balík TV+12G MAX Mini | Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 23,99 € | T51
+Balík TV+12G MAX Standard | Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % | 10,00 € | 10,00 € | 28,99 € | T52
+Balík TV+12G MAX Premium | Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % | 10,00 € | 1,00 € | 34,99 € | T53
+
+Table p.2 #2:
+Optický & Káblový internet + TV | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Balík TV+Net Fiber Mini | Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 18,99 € | T19
+Balík TV+Net Fiber Standard | Burst: 70 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % | 5,00 € | 10,00 € | 22,99 € | T20
+Balík TV+Net Fiber Premium | Burst: 250 Mbps, Down: 100 Mbps, Up: 2.0 Mbps, Min: 35 % |  | 1,00 € | 28,99 € | T21
+Balík TV+Net Fiber Plus Mini | Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % | 10,00 € | 20,00 € | 18,99 € | T35
+Balík TV+Net Fiber Plus Standard | Burst: 250 Mbps, Down: 100 Mbps, Up: 5.0 Mbps, Min: 35 % | 5,00 € | 10,00 € | 22,99 € | T36
+Balík TV+Net Fiber Plus Premium | Burst: 500 Mbps, Down: 200 Mbps, Up: 7.0 Mbps, Min: 35 % |  | 1,00 € | 28,99 € | T37
+Balík TV+Net Fiber Turbo Start | Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % | 10,00 € | 30,00 € | 19,99 € | T38
+Balík TV+Net Fiber Turbo Mini | Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % | 10,00 € | 20,00 € | 23,99 € | T39
+Balík TV+Net Fiber Turbo Standard | Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % |  | 1,00 € | 28,99 € | T40
+Balík TV+Net Fiber Turbo Premium | Burst: 1000 Mbps,Down: 800 Mbps, Up: 60 Mbps, Min: 35 % |  | 1,00 € | 34,99 € | T41
+
+Table p.2 #3:
+Bezdrôtový internet + IPTV | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Balík IPTV+12G Turbo Mini | Burst: 15 Mbps, Down: 8 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 21,99 € | T54
+Balík IPTV+12G Turbo Standard | Burst: 40 Mbps, Down: 20 Mbps, Up: 1.5 Mbps, Min: 35 % | 10,00 € | 10,00 € | 25,99 € | T55
+Balík IPTV+12G Turbo Premium | Burst: 60 Mbps, Down: 30 Mbps, Up: 2.0 Mbps, Min: 35 % | 10,00 € | 1,00 € | 31,99 € | T56
+Balík IPTV30+12G MAX Start | Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 %, počet kanálov: 30 | 10,00 € | 30,00 € | 16,99 € | T57
+Balík IPTV30+12G MAX Mini | Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 %, počet kanálov: 30 | 10,00 € | 20,00 € | 20,99 € | T58
+Balík IPTV30+12G MAX Standard | Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 %, počet kanálov: 30 | 10,00 € | 10,00 € | 24,99 € | T59
+Balík IPTV30+12G MAX Premium | Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 %, počet kanálov: 30 | 10,00 € | 1,00 € | 31,99 € | T60
+Balík IPTV+12G MAX Start | Burst: 20 Down: 10 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 30,00 € | 22,99 € | T61
+Balík IPTV+12G MAX Mini | Burst: 40 Down: 20 Mbps, Up: 2.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 26,99 € | T62
+Balík IPTV+12G MAX Standard | Burst: 60 Down: 40 Mbps, Up: 4.0 Mbps, Min: 35 % | 10,00 € | 10,00 € | 31,99 € | T63
+Balík IPTV+12G MAX Premium | Burst: 70 Down: 60 Mbps, Up: 8.0 Mbps, Min: 35 % | 10,00 € | 1,00 € | 37,99 € | T64
+
+Table p.3 #1:
+Optický & Káblový internet + IPTV | Parametre | Wifi router | Inštalácia | Mesačne | Kód
+Balík IPTV+Net Fiber Mini | Burst: 35 Mbps, Down: 25 Mbps, Up: 1.0 Mbps, Min: 35 % | 10,00 € | 20,00 € | 21,99 € | T65
+Balík IPTV+Net Fiber Standard | Burst: 70 Mbps, Down: 35 Mbps, Up: 1.5 Mbps, Min: 35 % | 5,00 € | 10,00 € | 25,99 € | T66
+Balík IPTV+Net Fiber Premium | Burst: 250 Mbps, Down: 100 Mbps, Up: 2.0 Mbps, Min: 35 % |  | 1,00 € | 31,99 € | T67
+Balík IPTV+Net Fiber Plus Mini | Burst: 70 Mbps, Down: 35 Mbps, Up: 2.5 Mbps, Min: 35 % | 10,00 € | 20,00 € | 21,99 € | T68
+Balík IPTV+Net Fiber Plus Standard | Burst: 250 Mbps, Down: 100 Mbps, Up: 5.0 Mbps, Min: 35 % | 5,00 € | 10,00 € | 25,99 € | T69
+Balík IPTV+Net Fiber Plus Premium | Burst: 500 Mbps, Down: 200 Mbps, Up: 7.0 Mbps, Min: 35 % |  | 1,00 € | 31,99 € | T70
+Balík IPTV+Net Fiber Turbo Start | Burst: 100 Mbps, Down: 50 Mbps, Up: 5 Mbps, Min: 35 % | 10,00 € | 30,00 € | 22,99 € | T71
+Balík IPTV+Net Fiber Turbo Mini | Burst: 400 Mbps, Down: 250 Mbps, Up: 25 Mbps, Min: 35 % | 10,00 € | 20,00 € | 26,99 € | T72
+Balík IPTV+Net Fiber Turbo Standard | Burst: 800 Mbps, Down: 500 Mbps, Up: 50 Mbps, Min: 35 % |  | 1,00 € | 31,99 € | T73
+Balík IPTV+Net Fiber Turbo Premium | Burst: 1000 Mbps,Down: 800 Mbps, Up: 60 Mbps, Min: 35 % |  | 1,00 € | 37,99 € | T74
+
+Table p.3 #2:
+Doplnkové služby | Mesačne | Kód
+Verejná statická IP adresa | 4,99 € | T22
+Dvojnásobný Upload k internetovému tarifu | 3,99 € | T23
+Lepší servis - uprednostnenie pri odstraňovaní problémov | 3,99 € | T24
+Prenájom ďalšieho Set Top Boxu/CAM modulu | 2,50 € | T25
+Konfer IPTV (Káblová TV) - Nahrávanie 5000 min. | 2,99 € | T42
+Konfer IPTV (Káblová TV) - Poplatok za ďalší prístup TV/MOB/PC | 1,50 € | T43
+Konfer IPTV (Káblová TV) - Poplatok za ďalší set top box | 3,00 € | T44
+Konfer IPTV (Káblová TV) - k DVB-C | 3,00 € | T75
+Aktivácia režimu spiacej linky (dočasné pozast. služby max. 3 mes. / rok) | 1,90 € | T26
+
+Table p.4 #1:
+Služba | Mesačne | Kód
+ | 100,00 € | Z1
+ | 120,00 € | Z2
+ | 110,00 € | Z3
+ | 120,00 € | Z4
+ | 120,00 € | Z5
+ | 130,00 € | Z6
+ | 120,00 € | Z7
+ | 140,00 € | Z8
+ | 110,00 € | Z9
+ | 120,00 € | Z10
+ | 120,00 € | Z11
+ | 130,00 € | Z12
+ | 160,00 € | Z13
+ | 115,00 € | Z14
+ | 95,00 € | Z15
+ | 39,90 € | Z16
+ | 60,00 € | Z17
+ | 39,90 € | Z18
+ | 60,00 € | Z19
+ | 39,90 € | Z20
+ | 60,00 € | Z21
+ | 39,90 € | Z22
+ | 60,00 € | Z23
+ | 39,90 € | Z24
+ | 60,00 € | Z25
+ | 39,90 € | Z26
+ | 60,00 € | Z27
+ | 39,90 € | Z28
+ | 60,00 € | Z29
+ | 39,90 € | Z30
+ | 60,00 € | Z31
+ | 39,90 € | Z32
+ | 60,00 € | Z33
+ | 60,00 € | Z34
+ | 60,00 € | Z35
+ | 39,90 € | Z36
+ | 60,00 € | Z37
+ | 60,00 € | Z38
+ | 95,00 € | Z39
+ | 60,00 € | Z40
+ | 90,00 € | Z41
+ | 90,00 € | Z42
+ | 90,00 € | Z43
+ | 150,00 € | Z44
+ | 150,00 € | Z45
+ | 20,00 € | Z46
+ | 30,00 € | Z47
+ | 25,00 € | Z48
+ | 35,00 € | Z49
+
+Table p.5 #1:
+Služba | Mesačne | Kód
+Práca technika (každá začatá hodina) | 30,00 € | K1
+Znovupripojenie po omeškaní platby | 25,00 € | K2
+Prechod z vyššieho balíka na nižší počas viazanosti (maximálne 1 stupeň) | 20,00 € | K3
+Preloženie prípojky | 19,90 € | K4
+IEC koncovka - samček | 2,00 € | K5
+Spojka RJ45 | 5,00 € | K6
+Kábel FTP Cat. 5E | 0,55 €/m | K7
+Upomienka za oneskorenú platbu | 4,00 € | K8
+Konektor RJ - 45 | 2,00 € | K9
+Rozbočovač 2-tý s F kon. | 10,00 € | K10
+Rozbočovač 3-tý s F kon. | 15,00 € | K11
+Rozbočovač 4-tý s F kon. | 25,00 € | K12
+Domový zosilovač DVB-C + 20 dB zos. | 40,00 € | K13
+Koaxiálny kábel 75 Ohm indoor RG6 | 0,70 €/m | K14
+Koaxiálny kábel 75 Ohm outdoor RG6 | 0,90 €/m | K15
+Kompresný vodotesný F konektor s inšt. | 0,50 € | K16
+Napájací injektor pre LNB 12-18 V | 15,00 € | K17
+Konzola malá | 15,00 € | K18
+Konzola špeciálna | od 35,00 € | K19
+TV ovládač | 20,00 € | K20
+POE napájací adaptér 24 V | 20,00 € | K21
+Inštalácia digitálnej TV prípojky (viazanosť 24 mesiacov) | 25,00 € | K22
+Inštalácia analógovej TV prípojky (viazanosť 24 mesiacov) | 10,00 € | K23
+Expresná inštalácia služby (do 24 h) / príplatok k inštal. poplatku | 9,90 € | K24
+Zriadenie prípojky bez viazanosti | 125,00 € | K25
+Lustrácia zmlúv a dokladov v archíve | 20,00 € | K26
+Demontáž zariadení po ukončení zmluvného vzťahu | 35,00 € | K27
+Doprava | 0,35 €/km | K28
+Vyjadrenie k projektovej dokumentácii | od 25,00 € | K29
+Vytýčenie sietí | 50,00 €/hod | K30
+Zriadenie prípojky (bez zľavy) | 120,00 € | K31
+
+Table p.5 #2:
+Všetky ceny sú uvedené v EUR s DPH.
+KONFER net, s.r.o. si vyhradzuje právo na zmenu cien z dôvodov priamo alebo nepriamo vyvolaných zmenou všeobecne záväzného právneho pred-
+pisu alebo rozhodnutím príslušného orgánu verejnej správy alebo orgánu Európskej únie; takouto zmenou všeobecne záväzného predpisu môže byť
+napríklad zmena zákona č. 351/2011 Z.z. o elektronických komunikáciách v znení neskorších predpisov, zmena predpisov týkajúcich sa ochrany spo-
+trebiteľa, zmena predpisov týkajúcich sa spracúvania osobných údajov, zmena zákona č. 222/2004 Z.z. o dani z pridanej hodnoty v znení neskorších
+predpisov alebo iného daňového právneho predpisu, ako aj zmena alebo nahradenie iného všeobecne záväzného právneho predpisu.

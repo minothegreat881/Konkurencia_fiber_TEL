@@ -1,0 +1,231 @@
+=== PDF: https://www.cadcanet.sk/images/stories/DOKUMENTY/Cennik.pdf ===
+Operator nr: 119
+Operator: Ing. Petr Martinčík ČadcaNet
+Pages: 4
+
+--- Page 1 ---
+ČadcaNet - cenník služieb platný od 19. 2. 2021
+Všetky ceny sú konečné.
+Cenník mesačných paušálov – INTERNET
+Internet pre domácnosti
+TARIFA Optika UTP a AD AC AN Mesačne
+Mini 50/10 Mb/s 50/10 Mb/s 20/4 Mb/s 10/2 Mb/s 12,90 €
+Základný 200/40 Mb/s 100/20 Mb/s 30/6 Mb/s 15/3 Mb/s 14,90 €
+Extra 500/100 Mb/s 200/40 Mb/s 50/10 Mb/s 20/4 Mb/s 19,90 €
+Fyzická agregácia u rezidentných tarifou je max. 1:5 a logická 0,7, čo znamená, že rýchlosť
+pri špičke neklesá pod 70 % nominálnej rýchlosti.
+Internet pre živnostníkov - agregácia 1:3, verejná IP, vyšší Upload
+TARIFA Optika UTP a AD AC AN Mesačne
+OfficeNet S 50/20 Mb/s 50/20 Mb/s 20/8 Mb/s 10/4 Mb/s 17,20 €
+OfficeNet M 200/80 Mb/s 100/40 Mb/s 30/12 Mb/s 15/6 Mb/s 19,90 €
+OfficeNet L 500/200 Mb/s 200/80 Mb/s 50/20 Mb/s 20/8 Mb/s 26,50 €
+Inštalačné poplatky
+UTP, AD, AC a AN
+Viazanosť - počet mesiacov 0 mesiacov 12 mesiacov 24 mesiacov
+Jednorázový poplatok 40 € 20 € 0 €
+Optika
+Viazanosť - počet mesiacov 0 mesiacov 12 mesiacov 24 mesiacov
+Jednorázový poplatok 99 € 79 € 59 €
+Poznámka:
+*Pri využití ročnej platby je ZĽAVA 1€ z mesačného paušálu.
+*Inštalačný poplatok zahŕňa paušálny poplatok za prácu technika, jeho dopravu a
+štandardnú inštaláciu.
+*Mesačný poplatok sa platí po celú dobu využívania našich služieb.
+
+--- Page 2 ---
+Cenník mesačných paušálov – TELEVÍZIA
+Televízia s naším internetom
+Balík TV Obsah balíku TV Mesačne
+TV Štart Štart a Štart+ 5,00 €
+TV Basic Štart, Štart+ a BASIC SK 17,99 €
+TV Max Štart, Štart+ a MAX SK 19,99 €
+Televízia bez nášho internetu
+Balík TV Obsah balíku TV Mesačne
+TV Štart Štart a Štart+ 10 €
+TV Basic Štart, Štart+ a BASIC SK 23 €
+TV Max Štart, Štart+ a MAX SK 25 €
+Ponuka TV balíčkov
+Balík TV Mesačne
+balík HBO 6,80 €
+balík HBO GO 6,99 €
+balík BASIC SK 12,99 €
+balík FILMBOX 5,00 €
+balík DETSKÝ 2,49 €
+balík DOKU 3,79 €
+balík ŠPORT 8,49 €
+balík Filmový SK 5,59 €
+balík Filmy 4,68 €
+balík RELAXXX 9,99 €
+balík HBO Maxpack SK 10,90 €
+balík MAX SK 14,99 €
+balík MAXI SK + HBO GO 24,99 €
+balík Mojich 7 5,90 €
+balík Maďarský SK 3,00 €
+balík Ruský 3,90 €
+
+--- Page 3 ---
+Ponuka rozšírených služieb
+Rozšírené služby Mesačne
+Timeshift – Spätné prehrávanie až 7 dní + nahrávky 50 hodín 1,99 €
+Nahrávky 120 hodín 3,50 €
+Set-top Box Apple TV 1,30 €
+Smart TV 3x 3,49 €
+Dva streamy 1,99 €
+HD kvalita
+Možnosti podľa tarify alebo mesačného paušálu Mesačne
+Internet s rýchlosťou do 20Mbit alebo mesačný paušál do 10 € 1 €
+Internet s rýchlosťou nad 20Mbit alebo mesačný paušál nad 10 € 2 €
+Internet s rýchlosťou nad 50Mbit alebo mesačný paušál nad 12 € 0 €
+Inštalačné poplatky
+Viazanosť - počet mesiacov 0 mesiacov 12 mesiacov 24 mesiacov
+Jednorázový poplatok 40 € 20 € 0 €
+Na akých televízoroch naša IPTV funguje?
+Smart TV – stiahnite si apku zadarmo – nič viac netreba!
+Staršia TV – je potrebný STB v hodnote 95€ jednorázovo alebo 4€/mesačne k
+mesačnému paušálu
+Poznámka:
+*Inštalačný poplatok zahŕňa paušálny poplatok za prácu technika, jeho dopravu a
+štandardnú inštaláciu.
+*Mesačný poplatok sa platí po celú dobu využívania našich služieb.
+*Prehľad TV programov u jednotlivých balíčkov nájdete na https://www.cadcanet.sk/televizia
+*Vysielanie HD je funkčné prostredníctvom nového kodeku 5 na
+nových typoch STB a niektorých vybraných TV zariadeniach.
+Na poskytnutie tejto služby nie je právny nárok a možnosť poskytovania je
+závislá na voľnej kapacite siete v danej lokalite. Pre aktuálnu dostupnosť
+je nutné kontaktovať obchodné oddelenie.
+*Službu TV zabezpečuje a za prípadné zmeny programovej štruktúry
+zodpovedá sledovanietv.sk. Funkčnosť aplikácie na SmartTV sa môže
+líšiť v závislosti od typu Smart TV. V prípade zlej funkčnosti aplikácie
+odporúčame zakúpiť Set-top box sledovanietv.sk.
+*Podľa nariadenia Európskej únie o cezhraničnej prenosnosti online služieb poskytujúcich
+obsah v rámci vnútorného trhu, je možné využívať našu službu aj na území iného štátu
+EU. Je však nutné mať trvalý pobyt v SR. Typicky sa jedná o dočasný pobyt, ako je napr.
+dovolenka, služobná cesta alebo študijný pobyt.
+
+--- Page 4 ---
+Cenník ostatných služieb
+Servisné práce – výškové, zlé počasie (započatá hodina) 20 €/hod.
+Servisné práce – PC, interiéry (započatá hodina) 12 €/hod.
+Servisné práce – oprávnená reklamácia zdarma
+Práca s nadštandardným rebríkom 20 €/deň
+Verejná IP adresa 4 €/mes.
+Rekonfigurácia IP protokolu, prepis MAC, IP navyše 4 €/ks
+Odvírovanie PC 12 €/ks
+Reinštalácia PC 33 €/ks
+Zaslanie vytlačeného daňového dokladu 2 €/ks
+1.písomná upomienka 5 €/ks
+2.písomná upomienka 10 €
+Vrátenie chybne zaslanej platby 4 €
+Ručné dohľadanie a priradenie platby 4 €
+Poplatok za prijatie platby v hotovosti 1 €
+Poplatok za vrátenie platby 1 €
+Obnovenie poskytovania služby po prerušení 20 €
+Poplatok za zaslanie odstúpenia od zmluvy 5 €
+Poplatok za admin. úkon spojený s odstúpením od zmluvy 20 €
+Úroky z omeškania platby 0,05 %/deň
+Doprava 0,50 €/km
+Prerušenie služby na žiadosť klienta 4 €
+Spustenie služby na žiadosť klienta 4 €
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+Internet pre domácnosti |  |  |  |  | 
+TARIFA | Optika | UTP a AD | AC | AN | Mesačne
+Mini | 50/10 Mb/s | 50/10 Mb/s | 20/4 Mb/s | 10/2 Mb/s | 12,90 €
+Základný | 200/40 Mb/s | 100/20 Mb/s | 30/6 Mb/s | 15/3 Mb/s | 14,90 €
+Extra | 500/100 Mb/s | 200/40 Mb/s | 50/10 Mb/s | 20/4 Mb/s | 19,90 €
+
+Table p.1 #2:
+Internet pre živnostníkov - agregácia 1:3, verejná IP, vyšší Upload |  |  |  |  | 
+TARIFA | Optika | UTP a AD | AC | AN | Mesačne
+OfficeNet S | 50/20 Mb/s | 50/20 Mb/s | 20/8 Mb/s | 10/4 Mb/s | 17,20 €
+OfficeNet M | 200/80 Mb/s | 100/40 Mb/s | 30/12 Mb/s | 15/6 Mb/s | 19,90 €
+OfficeNet L | 500/200 Mb/s | 200/80 Mb/s | 50/20 Mb/s | 20/8 Mb/s | 26,50 €
+
+Table p.1 #3:
+Viazanosť - počet mesiacov | 0 mesiacov | 12 mesiacov | 24 mesiacov
+Jednorázový poplatok | 40 € | 20 € | 0 €
+
+Table p.1 #4:
+Viazanosť - počet mesiacov | 0 mesiacov | 12 mesiacov | 24 mesiacov
+Jednorázový poplatok | 99 € | 79 € | 59 €
+
+Table p.2 #1:
+Televízia s naším internetom |  | 
+Balík TV | Obsah balíku TV | Mesačne
+TV Štart | Štart a Štart+ | 5,00 €
+TV Basic | Štart, Štart+ a BASIC SK | 17,99 €
+TV Max | Štart, Štart+ a MAX SK | 19,99 €
+
+Table p.2 #2:
+Televízia bez nášho internetu |  | 
+Balík TV | Obsah balíku TV | Mesačne
+TV Štart | Štart a Štart+ | 10 €
+TV Basic | Štart, Štart+ a BASIC SK | 23 €
+TV Max | Štart, Štart+ a MAX SK | 25 €
+
+Table p.2 #3:
+Ponuka TV balíčkov | 
+Balík TV | Mesačne
+balík HBO | 6,80 €
+balík HBO GO | 6,99 €
+balík BASIC SK | 12,99 €
+balík FILMBOX | 5,00 €
+balík DETSKÝ | 2,49 €
+balík DOKU | 3,79 €
+balík ŠPORT | 8,49 €
+balík Filmový SK | 5,59 €
+balík Filmy | 4,68 €
+balík RELAXXX | 9,99 €
+balík HBO Maxpack SK | 10,90 €
+balík MAX SK | 14,99 €
+balík MAXI SK + HBO GO | 24,99 €
+balík Mojich 7 | 5,90 €
+balík Maďarský SK | 3,00 €
+balík Ruský | 3,90 €
+
+Table p.3 #1:
+Ponuka rozšírených služieb | 
+Rozšírené služby | Mesačne
+Timeshift – Spätné prehrávanie až 7 dní + nahrávky 50 hodín | 1,99 €
+Nahrávky 120 hodín | 3,50 €
+Set-top Box Apple TV | 1,30 €
+Smart TV 3x | 3,49 €
+Dva streamy | 1,99 €
+
+Table p.3 #2:
+HD kvalita | 
+Možnosti podľa tarify alebo mesačného paušálu | Mesačne
+Internet s rýchlosťou do 20Mbit alebo mesačný paušál do 10 € | 1 €
+Internet s rýchlosťou nad 20Mbit alebo mesačný paušál nad 10 € | 2 €
+Internet s rýchlosťou nad 50Mbit alebo mesačný paušál nad 12 € | 0 €
+
+Table p.3 #3:
+Viazanosť - počet mesiacov | 0 mesiacov | 12 mesiacov | 24 mesiacov
+Jednorázový poplatok | 40 € | 20 € | 0 €
+
+Table p.4 #1:
+Servisné práce – výškové, zlé počasie (započatá hodina) | 20 €/hod.
+Servisné práce – PC, interiéry (započatá hodina) | 12 €/hod.
+Servisné práce – oprávnená reklamácia | zdarma
+Práca s nadštandardným rebríkom | 20 €/deň
+Verejná IP adresa | 4 €/mes.
+Rekonfigurácia IP protokolu, prepis MAC, IP navyše | 4 €/ks
+Odvírovanie PC | 12 €/ks
+Reinštalácia PC | 33 €/ks
+Zaslanie vytlačeného daňového dokladu | 2 €/ks
+1.písomná upomienka | 5 €/ks
+2.písomná upomienka | 10 €
+Vrátenie chybne zaslanej platby | 4 €
+Ručné dohľadanie a priradenie platby | 4 €
+Poplatok za prijatie platby v hotovosti | 1 €
+Poplatok za vrátenie platby | 1 €
+Obnovenie poskytovania služby po prerušení | 20 €
+Poplatok za zaslanie odstúpenia od zmluvy | 5 €
+Poplatok za admin. úkon spojený s odstúpením od zmluvy | 20 €
+Úroky z omeškania platby | 0,05 %/deň
+Doprava | 0,50 €/km
+Prerušenie služby na žiadosť klienta | 4 €
+Spustenie služby na žiadosť klienta | 4 €

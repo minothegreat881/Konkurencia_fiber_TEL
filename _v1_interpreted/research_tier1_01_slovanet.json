@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 1,
+    "web_url": "https://www.slovanet.sk",
+    "region": "celoslovensky; silná pozícia v menších mestách a vidieckych oblastiach, vlastná optická sieť cca 100 000 domácností, MSI pokrytie 726 989 SUs",
+    "owner_group": "SNET GROUP, a.s. (100% slovenský kapitál); v roku 2026 prebieha akvizícia spoločnosťou 4ka/SWAN (schvaľuje PMÚ) - po dokončení bude Slovanet súčasťou skupiny SWAN/4ka",
+    "has_fiber": "yes",
+    "has_tv": "yes",
+    "has_mobile": "no",
+    "has_convergence": "no",
+    "bundle_internet_tv_price": 13.00,
+    "bundle_all_price": null,
+    "convergence_discount_eur": 0.00,
+    "score_price_aggression": 4,
+    "score_product_quality": 3,
+    "score_convergence_threat": 2,
+    "score_regional_strength": 5,
+    "score_price_stability": 3,
+    "recommended_telekom_response": "Proti samotnému Slovanetu stačí štandardná Magenta 1 konvergencia (Ideál M1 16.50€) - Slovanet nemá mobil ani konvergenčnú zľavu, preto Telekom má prirodzenú výhodu cez M1 bundle. KRITICKÉ: sledovať akvizíciu 4ka/SWAN - po zlúčení vznikne nový konvergentný hráč (fix Slovanet + mobil 4ka + SWAN TV), ktorý bude priamou konkurenciou M1. Pripraviť retenčné ponuky v MSI oblastiach Slovanetu (hlavne menšie mestá), zvýrazniť kvalitu Magenta TV a stabilitu ceny. Ceny Optik 100 (16.40€) a Optik 400 (19.48€) sú výrazne pod Telekom Ideál/Extra - potrebné taktické zľavy pre akvizíciu/retenciu v regiónoch s Slovanet optikou.",
+    "competitive_advantage": "Agresívna akciová cena Optik 800+TV za 14€/mes (50% zľava, po akcii 27.99€), silná regionálna sieť v menších mestách, 100% slovenský kapitál - vníma sa ako 'domáci' operátor, stabilný B2B segment (štátne zákazky), široká lokálna prítomnosť a know-how v menej lukratívnych oblastiach kde Telekom nie je dominantný.",
+    "notes": "Slovanet NEMÁ vlastnú mobilnú službu ani MVNO - prevádzkuje len TD-LTE 3500 MHz (band 42) pre fixný bezdrôtový broadband vo vidieckych oblastiach, nie klasický mobil. TV služba 'Slovanet TV' ponúka 70+ staníc, 7-dňový archív, až 4 zariadenia, nahrávanie 50h (rozšíriteľné 120h). Akciové bundle ceny (z webu baliky-sluzieb): Optik 100+TV 23.00€, Optik 500+TV 13€ (50% zľava z 26€), Optik 800+TV 14€ (50% zľava z 27.99€). Interné FEE_NEW Telekom ceny (Optik 100 16.40€, Optik 400 19.48€, Optik 800 22.55€, Optik 1000 27.68€) sedia s trendom zlacnenia Optik 800 z 23.00€. KĽÚČOVÁ UDALOSŤ: marec 2026 - 4ka (SWAN skupina) oznámila akvizíciu Slovanetu, transakcia čaká na súhlas PMÚ. Po dokončení sa cca 100 000 fixných klientov Slovanetu dostane pod 4ka, vznikne silný konvergentný hráč 3. v poradí za Telekomom a O2/UPC.",
+    "research_status": "researched_2026-04-23"
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "nr": 61,
+    "operator_name": "DTNET (Teatro)",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://teatro.eu/dtnet/",
+    "urls_tried": [
+      {"url": "https://teatro.eu/dtnet/", "purpose": "homepage", "status": "403 on fetch, info via search"},
+      {"url": "https://teatro.eu/dtnet-informacie-pre-koncovych-uzivatelov/", "purpose": "pricelist", "status": "403"},
+      {"url": "https://teatro.eu/dokumenty/dtnet/cennik.pdf", "purpose": "pricelist_pdf", "status": "403"},
+      {"url": "https://teatro.eu/teatro-internet/", "purpose": "internet_tariffs", "status": "403"},
+      {"url": "https://teatro.eu/balicky-sluzieb/", "purpose": "bundles", "status": "403"}
+    ],
+    "region": "Detva, Vígľaš, Zvolen okolie (stredné Slovensko)",
+    "owner_group": "TeatrO / DTnet Detva s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Súčasť skupiny TeatrO (DTNET, LCNET, RSNET, ZHNET značky). WebFetch vracia 403 (WAF). Info z vyhľadávania.",
+    "tariffs": [
+      {
+        "tariff_name": "Internet standalone (vstupná ponuka)",
+        "tariff_category": "internet",
+        "price_raw": "od 9,90 € / mes.",
+        "monthly_price_eur": 9.90,
+        "price_notes": "starter cena, 2024",
+        "vat_included": true,
+        "speed_raw": "N/A",
+        "speed_down_mbps": null,
+        "speed_up_mbps": null,
+        "data_limit_raw": "neobmedzený",
+        "data_limit_gb": null,
+        "is_unlimited_data": true,
+        "includes_tv": false,
+        "includes_mobile": false,
+        "includes_calls": false,
+        "included_services": [],
+        "binding_months": 24,
+        "promo_eur": null,
+        "promo_months": null,
+        "promo_notes": "24M viazanosť, rental zariadenia platí TeatrO",
+        "technology": "FTTH/OPTIC",
+        "source_url": "https://teatro.eu/dtnet/",
+        "source_type": "search_snippet",
+        "raw_excerpt": "DTNET Detva offers standalone internet starting from 9.90€ and internet with television starting from 12.90€"
+      },
+      {
+        "bundle_name": "Internet + TV (vstupný bundle)",
+        "tariff_name": "Internet + TV",
+        "tariff_category": "bundle",
+        "price_raw": "od 12,90 € / mes.",
+        "monthly_price_eur": 12.90,
+        "price_notes": "starter cena, 2024",
+        "vat_included": true,
+        "speed_raw": "N/A",
+        "speed_down_mbps": null,
+        "speed_up_mbps": null,
+        "data_limit_raw": "neobmedzený",
+        "data_limit_gb": null,
+        "is_unlimited_data": true,
+        "includes_tv": true,
+        "includes_mobile": false,
+        "includes_calls": false,
+        "included_services": ["IPTV"],
+        "binding_months": 24,
+        "technology": "FTTH/OPTIC",
+        "source_url": "https://teatro.eu/dtnet/",
+        "source_type": "search_snippet",
+        "raw_excerpt": "internet with television starting from 12.90€"
+      }
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 62,
+    "operator_name": "SpišNet Computers, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_website",
+    "website_url": "",
+    "urls_tried": [
+      {"url": "search: SpišNet Computers internet Spišská", "purpose": "find_website", "status": "no_results"},
+      {"url": "search: spisnet.sk / spisnet.net / spisnet.eu", "purpose": "domain_probe", "status": "no_results"},
+      {"url": "search: SpišNet Smižany / Prakovce / Krompachy", "purpose": "find_website", "status": "no_results"},
+      {"url": "search: SpišNet Computers finstat", "purpose": "registry", "status": "no_company_profile_found"}
+    ],
+    "region": "Spiš region (predpoklad Spišská Nová Ves okolie)",
+    "owner_group": "N/A",
+    "has_tv_service": null,
+    "has_mobile_service": false,
+    "notes": "Oficiálny web nenájdený. V oblasti operujú konkurenti CHOICE, RUPKKI, villaNET, netIQ, ANTIK - SpišNet Computers nemá online prezentáciu.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 63,
+    "operator_name": "T-net, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_website",
+    "website_url": "",
+    "urls_tried": [
+      {"url": "search: t-net.sk / tnet.sk cennik", "purpose": "domain_probe", "status": "no_results"},
+      {"url": "search: T-net s.r.o. Bratislava/Prešov/Poprad/Kysuce/Nitra/Bánovce", "purpose": "find_website", "status": "no_results"},
+      {"url": "search: T-net s.r.o. finstat obchodný register", "purpose": "registry", "status": "no_results"}
+    ],
+    "region": "neznáma",
+    "owner_group": "N/A",
+    "has_tv_service": null,
+    "has_mobile_service": false,
+    "notes": "Oficiálny web nenájdený. Bežné meno - viaceré T-nety v ČR ale nie s.r.o. aktívny v SK ISP segmente.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 64,
+    "operator_name": "WaTel",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "http://www.watel.sk/",
+    "urls_tried": [
+      {"url": "http://www.watel.sk/", "purpose": "homepage", "status": "522/timeouts - server down"},
+      {"url": "https://www.rychlost.sk/isp/vaclav-ilov-watel/", "purpose": "isp_directory", "status": "ok"}
+    ],
+    "region": "Vranov nad Topľou a okolie",
+    "owner_group": "Václav Ilov - WaTel (živnosť)",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Web nedostupný (ERR 522). Info z externých zdrojov. Technológia WiFi 5GHz, od 7€ do 25€/mes., zriadenie 50€.",
+    "tariffs": [
+      {
+        "tariff_name": "WiFi 5GHz (rozsah cien)",
+        "tariff_category": "internet",
+        "price_raw": "7,00 € až 25,00 € / mes.",
+        "monthly_price_eur": null,
+        "price_notes": "rozsah cien podľa balíčka, presné názvy a rýchlosti nezistené (web offline)",
+        "vat_included": true,
+        "speed_raw": "N/A - WiFi 5GHz",
+        "speed_down_mbps": null,
+        "speed_up_mbps": null,
+        "data_limit_raw": "N/A",
+        "data_limit_gb": null,
+        "is_unlimited_data": null,
+        "includes_tv": false,
+        "includes_mobile": false,
+        "includes_calls": false,
+        "included_services": ["zriadenie 50€ - montáž prijímača + kábel"],
+        "binding_months": null,
+        "promo_eur": null,
+        "promo_months": 1,
+        "promo_notes": "Odporúčanie/prechod od iného poskytovateľa = 1 mesiac zadarmo",
+        "technology": "FWA (WiFi 5GHz)",
+        "source_url": "http://www.watel.sk/",
+        "source_type": "external_snippet",
+        "raw_excerpt": "Mesačné ceny internetu sa pohybujú v rozmedzí od 7 eur do 25 eur vrátane DPH. Zriadenie 50 eur."
+      }
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 65,
+    "operator_name": "DaKra Zvolen",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.dakranet.sk/",
+    "urls_tried": [
+      {"url": "https://www.dakranet.sk/internet.htm", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Zvolen, Dobrá Niva, Budča",
+    "owner_group": "DaKra Zvolen s.r.o. (IČO 36645354)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Dve rady: bytovky (optika) a rodinné domy (5G/60GHz). Bez viazanosti, ale €100 penále ak zrušené do 12M.",
+    "tariffs": [
+      {"tariff_name": "Optik M", "tariff_category": "internet", "price_raw": "8,00 € / mes.", "monthly_price_eur": 8.00, "speed_raw": "50/10 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 10, "data_limit_raw": "bez obmedzenia", "is_unlimited_data": true, "includes_tv": false, "binding_months": 0, "technology": "FTTB/OPTIC", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "Optik M 50/10 Mbps €8.00, +€5 for TV"},
+      {"tariff_name": "Optik L", "tariff_category": "internet", "price_raw": "11,00 € / mes.", "monthly_price_eur": 11.00, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "is_unlimited_data": true, "includes_tv": false, "binding_months": 0, "technology": "FTTB/OPTIC", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "Optik L 100/50 Mbps €11.00"},
+      {"tariff_name": "Optik XL", "tariff_category": "internet", "price_raw": "14,00 € / mes.", "monthly_price_eur": 14.00, "speed_raw": "200/100 Mbps", "speed_down_mbps": 200, "speed_up_mbps": 100, "is_unlimited_data": true, "includes_tv": false, "binding_months": 0, "technology": "FTTB/OPTIC", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "Optik XL 200/100 Mbps €14.00"},
+      {"tariff_name": "Optik XXL", "tariff_category": "internet", "price_raw": "18,00 € / mes.", "monthly_price_eur": 18.00, "speed_raw": "1000/300 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 300, "is_unlimited_data": true, "includes_tv": false, "binding_months": 0, "technology": "FTTB/OPTIC", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "Optik XXL 1000/300 Mbps €18.00"},
+      {"tariff_name": "5G line S", "tariff_category": "internet", "price_raw": "7,00 € / mes.", "monthly_price_eur": 7.00, "speed_raw": "10/2 Mbps", "speed_down_mbps": 10, "speed_up_mbps": 2, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line S 10/2 Mbps €7.00"},
+      {"tariff_name": "5G line M", "tariff_category": "internet", "price_raw": "8,00 € / mes.", "monthly_price_eur": 8.00, "speed_raw": "20/5 Mbps", "speed_down_mbps": 20, "speed_up_mbps": 5, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line M 20/5 Mbps €8.00"},
+      {"tariff_name": "5G line L", "tariff_category": "internet", "price_raw": "11,00 € / mes.", "monthly_price_eur": 11.00, "speed_raw": "40/10 Mbps", "speed_down_mbps": 40, "speed_up_mbps": 10, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line L 40/10 Mbps €11.00"},
+      {"tariff_name": "5G line XL", "tariff_category": "internet", "price_raw": "14,00 € / mes.", "monthly_price_eur": 14.00, "speed_raw": "80/20 Mbps", "speed_down_mbps": 80, "speed_up_mbps": 20, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line XL 80/20 Mbps €14.00"},
+      {"tariff_name": "5G line XXL", "tariff_category": "internet", "price_raw": "18,00 € / mes.", "monthly_price_eur": 18.00, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line XXL 100/50 Mbps €18.00"},
+      {"tariff_name": "5G line 2XXL", "tariff_category": "internet", "price_raw": "24,00 € / mes.", "monthly_price_eur": 24.00, "speed_raw": "150/100 Mbps", "speed_down_mbps": 150, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FWA 5GHz/60GHz", "source_url": "https://www.dakranet.sk/internet.htm", "raw_excerpt": "5G line 2XXL 150/100 Mbps €24.00"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 66,
+    "operator_name": "WIFINET, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://www.wifinet.sk/",
+    "urls_tried": [
+      {"url": "https://www.wifinet.sk/", "purpose": "homepage", "status": "ok"}
+    ],
+    "region": "Zvolen",
+    "owner_group": "WIFINET, s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": true,
+    "notes": "Balíčky na stránke popísané v tier formáte 'Základný/Internet+TV'. Rýchlosti a ceny zodpovedajú viac zahraničným plánom. Overiť z lokálneho cenníka.",
+    "tariffs": [
+      {"tariff_name": "Basic Internet", "tariff_category": "internet", "price_raw": "24,99 € / mes.", "monthly_price_eur": 24.99, "speed_raw": "do 20 Mbps", "speed_down_mbps": 20, "speed_up_mbps": null, "is_unlimited_data": null, "includes_tv": false, "includes_mobile": true, "included_services": ["mobile connection", "99% uptime"], "technology": "FWA/WiFi", "source_url": "https://www.wifinet.sk/", "raw_excerpt": "Basic Internet up to 20 Mbps €24.99/month, 1-3 devices"},
+      {"tariff_name": "Internet + TV", "tariff_category": "bundle", "price_raw": "40,99 € / mes.", "monthly_price_eur": 40.99, "speed_raw": "do 40 Mbps", "speed_down_mbps": 40, "includes_tv": true, "includes_mobile": true, "included_services": ["150+ TV kanálov"], "technology": "FWA/WiFi", "source_url": "https://www.wifinet.sk/", "raw_excerpt": "Internet + TV 40 Mbps €40.99, 150+ channels"},
+      {"tariff_name": "Internet + TV Premium", "tariff_category": "bundle", "price_raw": "70,99 € / mes.", "monthly_price_eur": 70.99, "speed_raw": "do 80 Mbps", "speed_down_mbps": 80, "includes_tv": true, "includes_mobile": true, "included_services": ["200+ TV kanálov"], "technology": "FWA/WiFi", "source_url": "https://www.wifinet.sk/", "raw_excerpt": "Internet + TV Premium 80 Mbps €70.99, 200+ channels"},
+      {"tariff_name": "MW 100", "tariff_category": "internet", "price_raw": "19,90 € / mes.", "monthly_price_eur": 19.90, "speed_raw": "100/10 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 10, "technology": "FWA", "source_url": "https://www.wifinet.sk/", "raw_excerpt": "MW 100 (100/10) Mbit package for €19.90"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 67,
+    "operator_name": "PrimaTEL",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://primatel.sk/",
+    "urls_tried": [
+      {"url": "https://primatel.sk/internet-pre-domacnost/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Slovensko (mestá + obce)",
+    "owner_group": "PrimaTEL Internet",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Ceny mesačne pri viazanosti s TV. Dve technológie WiFi (Prima +) a fiber (Prima Optik).",
+    "tariffs": [
+      {"tariff_name": "Prima Zelená +", "tariff_category": "internet", "price_raw": "14,90 € / mes.", "monthly_price_eur": 14.90, "speed_raw": "600/100 Mbps", "speed_down_mbps": 600, "speed_up_mbps": 100, "is_unlimited_data": true, "includes_tv": false, "binding_months": 24, "technology": "WiFi/FTTH", "source_url": "https://primatel.sk/internet-pre-domacnost/", "raw_excerpt": "Prima Zelená + 600/100 Mbps €14.90/mes."},
+      {"tariff_name": "Prima Žltá +", "tariff_category": "internet", "price_raw": "18,90 € / mes.", "monthly_price_eur": 18.90, "speed_raw": "800/200 Mbps", "speed_down_mbps": 800, "speed_up_mbps": 200, "is_unlimited_data": true, "binding_months": 24, "technology": "WiFi/FTTH", "source_url": "https://primatel.sk/internet-pre-domacnost/", "raw_excerpt": "Prima Žltá + 800/200 Mbps €18.90/mes."},
+      {"tariff_name": "Prima Fialová +", "tariff_category": "internet", "price_raw": "25,90 € / mes.", "monthly_price_eur": 25.90, "speed_raw": "900/500 Mbps", "speed_down_mbps": 900, "speed_up_mbps": 500, "is_unlimited_data": true, "binding_months": 24, "technology": "WiFi/FTTH", "source_url": "https://primatel.sk/internet-pre-domacnost/", "raw_excerpt": "Prima Fialová + 900/500 Mbps €25.90/mes."},
+      {"tariff_name": "Prima Zlatá +", "tariff_category": "internet", "price_raw": "45,90 € / mes.", "monthly_price_eur": 45.90, "speed_raw": "1000/1000 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 1000, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH", "source_url": "https://primatel.sk/internet-pre-domacnost/", "raw_excerpt": "Prima Zlatá + 1000/1000 Mbps €45.90/mes."}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 68,
+    "operator_name": "Peers",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://peers.sk/",
+    "urls_tried": [
+      {"url": "https://peers.sk/domaci-internet/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Slovensko",
+    "owner_group": "PEERS",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Ceny s ročnou platbou. Inštalácia €39 s viazanosťou alebo €200 bez. Router rental €1/mes.",
+    "tariffs": [
+      {"tariff_name": "Smart 1", "tariff_category": "internet", "price_raw": "13,99 € / mes.", "monthly_price_eur": 13.99, "speed_raw": "200/100 Mbps", "speed_down_mbps": 200, "speed_up_mbps": 100, "is_unlimited_data": true, "binding_months": 24, "technology": "OPTIC/CABLE", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Smart 1 200/100 Mbps €13.99 ročná platba, 24m"},
+      {"tariff_name": "Smart 2", "tariff_category": "internet", "price_raw": "16,99 € / mes.", "monthly_price_eur": 16.99, "speed_raw": "500/150 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 150, "is_unlimited_data": true, "binding_months": 24, "technology": "OPTIC/CABLE", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Smart 2 500/150 Mbps €16.99"},
+      {"tariff_name": "Smart 3", "tariff_category": "internet", "price_raw": "18,99 € / mes.", "monthly_price_eur": 18.99, "speed_raw": "800/300 Mbps", "speed_down_mbps": 800, "speed_up_mbps": 300, "is_unlimited_data": true, "binding_months": 24, "technology": "OPTIC/CABLE", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Smart 3 800/300 Mbps €18.99"},
+      {"tariff_name": "Smart 4", "tariff_category": "internet", "price_raw": "23,99 € / mes.", "monthly_price_eur": 23.99, "speed_raw": "1000/600 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 600, "is_unlimited_data": true, "binding_months": 24, "technology": "OPTIC/CABLE", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Smart 4 1000/600 Mbps €23.99"},
+      {"tariff_name": "Home 1", "tariff_category": "internet", "price_raw": "7,99 € / mes.", "monthly_price_eur": 7.99, "speed_raw": "15/2 Mbps", "speed_down_mbps": 15, "speed_up_mbps": 2, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 1 15/2 €7.99"},
+      {"tariff_name": "Home 2", "tariff_category": "internet", "price_raw": "10,99 € / mes.", "monthly_price_eur": 10.99, "speed_raw": "30/3 Mbps", "speed_down_mbps": 30, "speed_up_mbps": 3, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 2 30/3 €10.99"},
+      {"tariff_name": "Home 3", "tariff_category": "internet", "price_raw": "13,99 € / mes.", "monthly_price_eur": 13.99, "speed_raw": "50/5 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 5, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 3 50/5 €13.99"},
+      {"tariff_name": "Home 4", "tariff_category": "internet", "price_raw": "17,99 € / mes.", "monthly_price_eur": 17.99, "speed_raw": "70/7 Mbps", "speed_down_mbps": 70, "speed_up_mbps": 7, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 4 70/7 €17.99"},
+      {"tariff_name": "Home 5", "tariff_category": "internet", "price_raw": "21,99 € / mes.", "monthly_price_eur": 21.99, "speed_raw": "100/10 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 10, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 5 100/10 €21.99"},
+      {"tariff_name": "Home 6", "tariff_category": "internet", "price_raw": "26,99 € / mes.", "monthly_price_eur": 26.99, "speed_raw": "250/25 Mbps", "speed_down_mbps": 250, "speed_up_mbps": 25, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 6 250/25 €26.99"},
+      {"tariff_name": "Home 7", "tariff_category": "internet", "price_raw": "36,99 € / mes.", "monthly_price_eur": 36.99, "speed_raw": "500/50 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 50, "is_unlimited_data": true, "binding_months": 24, "technology": "FWA", "source_url": "https://peers.sk/domaci-internet/", "raw_excerpt": "Home 7 500/50 €36.99"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 69,
+    "operator_name": "COMP-SHOP (NUO)",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://comp-shop.sk",
+    "urls_tried": [
+      {"url": "https://comp-shop.sk", "purpose": "homepage", "status": "ok"},
+      {"url": "https://comp-shop.sk/internet-bytca/", "purpose": "pricelist", "status": "returns NUO page"},
+      {"url": "https://www.nuo.sk/", "purpose": "nuo_brand", "status": "ok"}
+    ],
+    "region": "Bytča (Žilinský kraj)",
+    "owner_group": "COMP-SHOP, s.r.o. / NUO brand (spoločná prevádzka)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "COMP-SHOP predáva pod značkou NUO. Detailné rýchlosti a tier ceny nie sú publikované verejne, iba vstupné ceny.",
+    "tariffs": [
+      {"tariff_name": "NUO Optický Internet", "tariff_category": "internet", "price_raw": "od 12,00 € / mes.", "monthly_price_eur": 12.00, "speed_raw": "až 1 Gb/s", "speed_down_mbps": 1000, "speed_up_mbps": null, "data_limit_raw": "neobmedzený", "is_unlimited_data": true, "includes_tv": false, "technology": "FTTH/OPTIC", "source_url": "https://www.nuo.sk/", "raw_excerpt": "NUO Optický Internet od 12€/mes., až 1 Gb/s, bez obmedzenia dát"},
+      {"tariff_name": "NUO Digitálna TV", "tariff_category": "tv_only", "price_raw": "od 19,99 € / mes.", "monthly_price_eur": 19.99, "includes_tv": true, "included_services": ["240+ kanálov HD", "30-dňový archív", "Android/iOS/Smart TV"], "technology": "IPTV", "source_url": "https://www.nuo.sk/", "raw_excerpt": "NUO Digitálna TV od 19.99€, 240+ kanálov HD"},
+      {"bundle_name": "NUO Internet + TV", "tariff_name": "NUO Internet + TV", "tariff_category": "bundle", "price_raw": "od 12,99 € / mes.", "monthly_price_eur": 12.99, "includes_tv": true, "technology": "FTTH/OPTIC", "source_url": "https://www.nuo.sk/", "raw_excerpt": "NUO Internet + TV od 12.99€"},
+      {"tariff_name": "Optický Internet ULTRA", "tariff_category": "internet", "price_raw": "N/A", "monthly_price_eur": null, "speed_raw": "550/55 Mbps", "speed_down_mbps": 550, "speed_up_mbps": 55, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://comp-shop.sk/internet-bytca/", "raw_excerpt": "Optical Internet ULTRA 550/55 Mbps, unlimited data, stability for online gaming"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 70,
+    "operator_name": "free-zona s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "http://www.free-zona.sk/",
+    "urls_tried": [
+      {"url": "http://www.free-zona.sk/internet/", "purpose": "pricelist", "status": "self-signed certificate error"},
+      {"url": "https://www.obecrostar.sk/2023/06/21/free-zona/", "purpose": "external_info", "status": "ok"}
+    ],
+    "region": "Rožňava (Šafárikova 22), Roštár a okolie (Gemer)",
+    "owner_group": "free-zona s.r.o. (IČO 44356358, providerId 1265)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Web používa self-signed cert (WebFetch blokuje). Ponúka unlimited bez FUP, agregácia Full/Half podľa lokality. Presné tarify a ceny nezistené.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 71,
+    "operator_name": "Szari Solutions s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://szari.net/",
+    "urls_tried": [
+      {"url": "https://szari.net/", "purpose": "homepage", "status": "ECONNREFUSED"}
+    ],
+    "region": "neznáma (lokálny ISP)",
+    "owner_group": "Szari Solutions s.r.o. / AIR-Optic Solutions s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Web (szari.net) nedostupný - connection refused. Pripravujú IPTV službu bez set-top boxu (testovacia prevádzka). Presné tarify nezistené.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 72,
+    "operator_name": "PLAYMAX s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.playmax.sk/",
+    "urls_tried": [
+      {"url": "https://www.playmax.sk/Internet/Cennik/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Považská Bystrica",
+    "owner_group": "PLAYMAX s.r.o. (IČO 44636849)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "PlayMAX Telka IPTV od 7€. Viaceré tech. rady: Fibre štandard, Fibre XXL (vybrané lokality), Cable, WiFi 5GHz.",
+    "tariffs": [
+      {"tariff_name": "PlayMAX Fibre MINI", "tariff_category": "internet", "price_raw": "12,50 € / mes.", "monthly_price_eur": 12.50, "speed_raw": "50/25 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 25, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "PlayMAX Fibre MINI 50/25 Mbps €12.50/month"},
+      {"tariff_name": "PlayMAX Fibre HOME", "tariff_category": "internet", "price_raw": "14,50 € / mes.", "monthly_price_eur": 14.50, "speed_raw": "50/50 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre HOME 50/50 €14.50"},
+      {"tariff_name": "PlayMAX Fibre ULTRA", "tariff_category": "internet", "price_raw": "18,50 € / mes.", "monthly_price_eur": 18.50, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre ULTRA 100/50 €18.50"},
+      {"tariff_name": "PlayMAX Fibre EXTREME", "tariff_category": "internet", "price_raw": "25,50 € / mes.", "monthly_price_eur": 25.50, "speed_raw": "150/100 Mbps", "speed_down_mbps": 150, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre EXTREME 150/100 €25.50"},
+      {"tariff_name": "PlayMAX Fibre MINI XXL", "tariff_category": "internet", "price_raw": "12,50 € / mes.", "monthly_price_eur": 12.50, "speed_raw": "100/100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FTTH/OPTIC (vybrané lokality)", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre MINI XXL 100/100 €12.50"},
+      {"tariff_name": "PlayMAX Fibre HOME XXL", "tariff_category": "internet", "price_raw": "14,50 € / mes.", "monthly_price_eur": 14.50, "speed_raw": "500/200 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 200, "is_unlimited_data": true, "technology": "FTTH/OPTIC (vybrané lokality)", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre HOME XXL 500/200 €14.50"},
+      {"tariff_name": "PlayMAX Fibre ULTRA XXL", "tariff_category": "internet", "price_raw": "18,50 € / mes.", "monthly_price_eur": 18.50, "speed_raw": "900/300 Mbps", "speed_down_mbps": 900, "speed_up_mbps": 300, "is_unlimited_data": true, "technology": "FTTH/OPTIC (vybrané lokality)", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre ULTRA XXL 900/300 €18.50"},
+      {"tariff_name": "PlayMAX Fibre EXTREME XXL", "tariff_category": "internet", "price_raw": "25,50 € / mes.", "monthly_price_eur": 25.50, "speed_raw": "1000/500 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 500, "is_unlimited_data": true, "technology": "FTTH/OPTIC (vybrané lokality)", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "Fibre EXTREME XXL 1000/500 €25.50"},
+      {"tariff_name": "PlayMAX WiFi 5", "tariff_category": "internet", "price_raw": "12,50 € / mes.", "monthly_price_eur": 12.50, "speed_raw": "5/1 Mbps", "speed_down_mbps": 5, "speed_up_mbps": 1, "technology": "FWA 5GHz", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "PlayMAX WiFi 5 5/1 Mbps €12.50"},
+      {"tariff_name": "PlayMAX WiFi 7", "tariff_category": "internet", "price_raw": "15,50 € / mes.", "monthly_price_eur": 15.50, "speed_raw": "7/2 Mbps", "speed_down_mbps": 7, "speed_up_mbps": 2, "technology": "FWA 5GHz", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "WiFi 7 7/2 €15.50"},
+      {"tariff_name": "PlayMAX WiFi 12", "tariff_category": "internet", "price_raw": "17,50 € / mes.", "monthly_price_eur": 17.50, "speed_raw": "12/2 Mbps", "speed_down_mbps": 12, "speed_up_mbps": 2, "technology": "FWA 5GHz", "source_url": "https://www.playmax.sk/Internet/Cennik/", "raw_excerpt": "WiFi 12 12/2 €17.50"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 73,
+    "operator_name": "RAINSIDE",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://rainside.sk/",
+    "urls_tried": [
+      {"url": "https://rainside.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://info.rainside.sk/produkty-domacnost.html", "purpose": "pricelist", "status": "TLS cert error"}
+    ],
+    "region": "Bratislava (optické siete)",
+    "owner_group": "RAINSIDE s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Primárne B2B/corporate ISP. Ponúkajú aj domácnosti (IPTV, VoIP), ale ceny nepublikované - nutné kontaktovať obchod@rainside.sk.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 74,
+    "operator_name": "Slavconet s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.slavconet.sk/",
+    "urls_tried": [
+      {"url": "https://www.slavconet.sk/internet/cennik-sluzieb", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Sabinov (J. Jesenského 634/60)",
+    "owner_group": "Slavconet s.r.o. (IČO 44662939)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Ceny vrátane 23% DPH. Bez časového a dátového obmedzenia.",
+    "tariffs": [
+      {"tariff_name": "WiFi 5G 10", "tariff_category": "internet", "price_raw": "12,00 € / mes.", "monthly_price_eur": 12.00, "speed_raw": "10 Mbps", "speed_down_mbps": 10, "is_unlimited_data": true, "technology": "FWA 5GHz", "source_url": "https://www.slavconet.sk/internet/cennik-sluzieb", "raw_excerpt": "WiFi 5G 10 10 Mbps €12.00"},
+      {"tariff_name": "WiFi 5G 15", "tariff_category": "internet", "price_raw": "14,00 € / mes.", "monthly_price_eur": 14.00, "speed_raw": "15 Mbps", "speed_down_mbps": 15, "is_unlimited_data": true, "technology": "FWA 5GHz", "source_url": "https://www.slavconet.sk/internet/cennik-sluzieb", "raw_excerpt": "WiFi 5G 15 €14.00"},
+      {"tariff_name": "WiFi 5G 20", "tariff_category": "internet", "price_raw": "15,50 € / mes.", "monthly_price_eur": 15.50, "speed_raw": "20 Mbps", "speed_down_mbps": 20, "is_unlimited_data": true, "technology": "FWA 5GHz", "source_url": "https://www.slavconet.sk/internet/cennik-sluzieb", "raw_excerpt": "WiFi 5G 20 €15.50"},
+      {"tariff_name": "Optika 100", "tariff_category": "internet", "price_raw": "12,00 € / mes.", "monthly_price_eur": 12.00, "speed_raw": "100 Mbps", "speed_down_mbps": 100, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.slavconet.sk/internet/cennik-sluzieb", "raw_excerpt": "Optika 100 €12.00"},
+      {"tariff_name": "Optika 200", "tariff_category": "internet", "price_raw": "15,50 € / mes.", "monthly_price_eur": 15.50, "speed_raw": "200 Mbps", "speed_down_mbps": 200, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.slavconet.sk/internet/cennik-sluzieb", "raw_excerpt": "Optika 200 €15.50"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 75,
+    "operator_name": "WAN Slovakia, spol. s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "http://www.wan1.sk/",
+    "urls_tried": [
+      {"url": "http://www.wan1.sk/", "purpose": "homepage", "status": "ECONNREFUSED"},
+      {"url": "http://www.wan1.sk/index.php?id=cennik", "purpose": "pricelist", "status": "ECONNREFUSED"}
+    ],
+    "region": "Levice (Fr. Hečku 1)",
+    "owner_group": "WAN Slovakia spol. s r.o. (IČO 36754609), zlúčená s Carisma od 02/2019 → internito.sk",
+    "has_tv_service": null,
+    "has_mobile_service": false,
+    "notes": "Pôvodný web wan1.sk nedostupný. Od 02/2019 zlúčená s Carisma; zákazníci presmerovaní na internito.sk. MSI 7997 stále vykazuje WAN Slovakia ako entita.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 76,
+    "operator_name": "HMZ RÁDIOKOMUNIKÁCIE, spol. s r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://bluenet.sk/",
+    "urls_tried": [
+      {"url": "https://www.hmz.sk/", "purpose": "corporate_page", "status": "ok"},
+      {"url": "https://bluenet.sk/", "purpose": "brand_homepage", "status": "ok"}
+    ],
+    "region": "Žilina (Rajecká cesta 17/2806, 010 01)",
+    "owner_group": "HMZ RÁDIOKOMUNIKÁCIE spol. s r.o. (IČO 36373303)",
+    "has_tv_service": null,
+    "has_mobile_service": true,
+    "notes": "Značka pre ISP = Bluenet. Oprávnená poskytovať EKS celoslovensky. MNC 231/10. Homepage Bluenet spomína Terra internet do 100 Mbit/s, ceny nie sú v extrahovateľnej forme.",
+    "tariffs": [
+      {"tariff_name": "Terra internet (vstupná ponuka)", "tariff_category": "internet", "price_raw": "N/A - ceny neuvedené verejne", "monthly_price_eur": null, "speed_raw": "až 100 Mbit/s", "speed_down_mbps": 100, "speed_up_mbps": null, "data_limit_raw": "N/A", "is_unlimited_data": null, "includes_tv": false, "technology": "FWA/Terra", "source_url": "https://bluenet.sk/", "raw_excerpt": "Terra internet offering speeds až 100 Mbit/s, najvýhodnejší internet pre domácnosti za výhodné ceny, bez skrytých poplatkov"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 77,
+    "operator_name": "PNET Communications s. r. o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.pnetcom.online/",
+    "urls_tried": [
+      {"url": "https://www.pnetcom.online/pricing-plans/list", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Chotín (Športová 404), Komárno, Nové Zámky",
+    "owner_group": "PNET Communications s. r. o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Ponúka tri rady: FiberNet (FTTH), WiFiber (FWA), IPTV a Watcher camera monitoring.",
+    "tariffs": [
+      {"tariff_name": "FiberNet Start", "tariff_category": "internet", "price_raw": "17,00 € / mes.", "monthly_price_eur": 17.00, "speed_raw": "300/100 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 100, "is_unlimited_data": true, "includes_tv": false, "included_services": ["Connection fee €99"], "technology": "FTTH/OPTIC", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "FiberNet Start €17/month 300/100 Mbps, connection fee €99"},
+      {"tariff_name": "FiberNet Pro", "tariff_category": "internet", "price_raw": "19,90 € / mes.", "monthly_price_eur": 19.90, "speed_raw": "500/100 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 100, "is_unlimited_data": true, "included_services": ["Connection fee €49"], "technology": "FTTH/OPTIC", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "FiberNet Pro €19.90 500/100, fee €49"},
+      {"tariff_name": "FiberNet Max", "tariff_category": "internet", "price_raw": "25,00 € / mes.", "monthly_price_eur": 25.00, "speed_raw": "1000/200 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 200, "is_unlimited_data": true, "included_services": ["Connection fee €1"], "technology": "FTTH/OPTIC", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "FiberNet Max €25 1000/200, fee €1"},
+      {"tariff_name": "WiFiber Home Start", "tariff_category": "internet", "price_raw": "14,00 € / mes.", "monthly_price_eur": 14.00, "speed_raw": "10/1 Mbps", "speed_down_mbps": 10, "speed_up_mbps": 1, "technology": "FWA", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "WiFiber Home Start €14 10/1"},
+      {"tariff_name": "WiFiber Home Pro", "tariff_category": "internet", "price_raw": "18,50 € / mes.", "monthly_price_eur": 18.50, "speed_raw": "20/2 Mbps", "speed_down_mbps": 20, "speed_up_mbps": 2, "technology": "FWA", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "WiFiber Home Pro €18.50 20/2"},
+      {"tariff_name": "WiFiber Home Max", "tariff_category": "internet", "price_raw": "23,00 € / mes.", "monthly_price_eur": 23.00, "speed_raw": "30/3 Mbps", "speed_down_mbps": 30, "speed_up_mbps": 3, "technology": "FWA", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "WiFiber Home Max €23 30/3"},
+      {"tariff_name": "IPTV Start", "tariff_category": "tv_only", "price_raw": "9,90 € / mes.", "monthly_price_eur": 9.90, "includes_tv": true, "technology": "IPTV", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "IPTV Start €9.90"},
+      {"tariff_name": "IPTV Plus", "tariff_category": "tv_only", "price_raw": "13,90 € / mes.", "monthly_price_eur": 13.90, "includes_tv": true, "technology": "IPTV", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "IPTV Plus €13.90"},
+      {"tariff_name": "IPTV Pro", "tariff_category": "tv_only", "price_raw": "19,90 € / mes.", "monthly_price_eur": 19.90, "includes_tv": true, "technology": "IPTV", "source_url": "https://www.pnetcom.online/pricing-plans/list", "raw_excerpt": "IPTV Pro €19.90"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 78,
+    "operator_name": "PetroComp, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.petrocomp.sk/",
+    "urls_tried": [
+      {"url": "https://www.petrocomp.sk/internet/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Vrbové (Oslobodenia 794/24)",
+    "owner_group": "PetroComp s.r.o. (Peter Doskočil)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Tri rady: Optika (FTTH), AirFiber (hybridná optika), WiFi 5G. Ceny rovnaké naprieč technológiami.",
+    "tariffs": [
+      {"tariff_name": "Basic", "tariff_category": "internet", "price_raw": "10,00 € / mes.", "monthly_price_eur": 10.00, "speed_raw": "10/2 Mbps", "speed_down_mbps": 10, "speed_up_mbps": 2, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "Basic 10/2 Mbps €10"},
+      {"tariff_name": "Mini", "tariff_category": "internet", "price_raw": "12,95 € / mes.", "monthly_price_eur": 12.95, "speed_raw": "15/3 Mbps", "speed_down_mbps": 15, "speed_up_mbps": 3, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "Mini 15/3 €12.95"},
+      {"tariff_name": "Klasik (Optika)", "tariff_category": "internet", "price_raw": "16,60 € / mes.", "monthly_price_eur": 16.60, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "Klasik 100/50 €16.60, 24m viazanosť 1€ zriadenie"},
+      {"tariff_name": "Expres", "tariff_category": "internet", "price_raw": "24,90 € / mes.", "monthly_price_eur": 24.90, "speed_raw": "200/20 Mbps", "speed_down_mbps": 200, "speed_up_mbps": 20, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "Expres 200/20 €24.90"},
+      {"tariff_name": "Ultra", "tariff_category": "internet", "price_raw": "33,20 € / mes.", "monthly_price_eur": 33.20, "speed_raw": "300/30 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 30, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "Ultra 300/30 €33.20"},
+      {"tariff_name": "AirFiber Klasik", "tariff_category": "internet", "price_raw": "16,60 € / mes.", "monthly_price_eur": 16.60, "speed_raw": "100/10 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 10, "is_unlimited_data": true, "technology": "AirFiber (hybrid)", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "AirFiber Klasik 100/10 €16.60"},
+      {"tariff_name": "WiFi 5G Klasik", "tariff_category": "internet", "price_raw": "16,60 € / mes.", "monthly_price_eur": 16.60, "speed_raw": "30/3 Mbps", "speed_down_mbps": 30, "speed_up_mbps": 3, "is_unlimited_data": true, "technology": "FWA 5GHz", "source_url": "https://www.petrocomp.sk/internet/", "raw_excerpt": "WiFi 5G Klasik 30/3 €16.60"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 79,
+    "operator_name": "AnTechNet, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://www.antechnet.sk/",
+    "urls_tried": [
+      {"url": "https://www.antechnet.sk/", "purpose": "homepage", "status": "ok but no prices"},
+      {"url": "https://www.antechnet.sk/isp/isp.php", "purpose": "pricelist", "status": "linked ale nenačítané"}
+    ],
+    "region": "Kysucké Nové Mesto (1. mája 58), Radoľa",
+    "owner_group": "AnTechNet s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Gigabitová optická sieť (FTTH) v Kysuckom Novom Meste + Radoľa. Cenník verzie 01/2025 existujú ale WebFetch nezachytil detaily.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 80,
+    "operator_name": "Norttel s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "http://www.norttel.sk/",
+    "urls_tried": [
+      {"url": "http://www.norttel.sk/index.php/internet/internet", "purpose": "pricelist", "status": "ECONNREFUSED"}
+    ],
+    "region": "Stará Ľubovňa (Nám. gen. Štefánika 6)",
+    "owner_group": "Norttel s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Web connection refused počas scrape. Ponúka optický internet do 500 Mbit/s, bezdrôtový do 40 Mbit/s. Nový cenník platný od 16.06.2025.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 81,
+    "operator_name": "Regiotel s.r.o",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "no_pricing_page",
+    "website_url": "https://www.regiotel.sk/",
+    "urls_tried": [
+      {"url": "https://www.regiotel.sk/", "purpose": "homepage", "status": "ok"},
+      {"url": "https://www.regiotel.sk/informacie_pre_koncovych_uzivatelov.html", "purpose": "end_user_info", "status": "referencovaná"}
+    ],
+    "region": "Lučenec, Rimavská Sobota, Revúca (100+ obcí stredné Slovensko)",
+    "owner_group": "Regiotel s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Brand Regiomax. Homepage popisná, konkrétne tarify nedostupné na extrahovanej stránke.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 82,
+    "operator_name": "Regiotel Fiľakovo s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.regiotelfilakovo.sk/",
+    "urls_tried": [
+      {"url": "https://www.regiotelfilakovo.sk/shop/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Fiľakovo (Lučenec okres)",
+    "owner_group": "Regiotel Fiľakovo s.r.o. (filleck.sk partner)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "FTTH G-PON, kde nedostupné poskytujú Internet S. TV Mini zadarmo pri internete.",
+    "tariffs": [
+      {"tariff_name": "INTERNET – STANDARD 100 Mbps", "tariff_category": "internet", "price_raw": "15,99 € / mes.", "monthly_price_eur": 15.99, "speed_raw": "100 Mbps", "speed_down_mbps": 100, "is_unlimited_data": true, "includes_tv": false, "included_services": ["Router v cene"], "technology": "FTTH/OPTIC (G-PON)", "source_url": "https://www.regiotelfilakovo.sk/shop/", "raw_excerpt": "INTERNET STANDARD 100 Mbps €15.99, router v cene"},
+      {"tariff_name": "INTERNET – PREMIUM 400 Mbps", "tariff_category": "internet", "price_raw": "19,99 € / mes.", "monthly_price_eur": 19.99, "speed_raw": "400 Mbps", "speed_down_mbps": 400, "is_unlimited_data": true, "included_services": ["Router v cene"], "technology": "FTTH/OPTIC (G-PON)", "source_url": "https://www.regiotelfilakovo.sk/shop/", "raw_excerpt": "INTERNET PREMIUM 400 Mbps €19.99"},
+      {"tariff_name": "INTERNET – MAXIMUM 1000 Mbps", "tariff_category": "internet", "price_raw": "20,99 € / mes.", "monthly_price_eur": 20.99, "speed_raw": "1000 Mbps", "speed_down_mbps": 1000, "is_unlimited_data": true, "technology": "FTTH/OPTIC (G-PON)", "source_url": "https://www.regiotelfilakovo.sk/shop/", "raw_excerpt": "INTERNET MAXIMUM 1000 Mbps €20.99"},
+      {"tariff_name": "TV MINI", "tariff_category": "tv_only", "price_raw": "2,00 - 5,99 € / mes.", "monthly_price_eur": 5.99, "includes_tv": true, "included_services": ["21 kanálov, 20 v HD"], "technology": "IPTV", "source_url": "https://www.regiotelfilakovo.sk/shop/", "raw_excerpt": "TV MINI €2.00-€5.99/mes., 21 kanálov 20 HD"},
+      {"tariff_name": "TV MINI k Internetu", "tariff_category": "tv_only", "price_raw": "0,00 € / mes.", "monthly_price_eur": 0.00, "includes_tv": true, "included_services": ["22 kanálov, 20 HD, pri internete zadarmo"], "technology": "IPTV", "source_url": "https://www.regiotelfilakovo.sk/shop/", "raw_excerpt": "TV MINI k Internetu €0/mes., 22 kanálov 20 HD"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 83,
+    "operator_name": "O - NET, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.internetnmnv.sk/",
+    "urls_tried": [
+      {"url": "https://www.internetnmnv.sk/", "purpose": "homepage/pricelist", "status": "ok"}
+    ],
+    "region": "Nové Mesto nad Váhom (Klčové 2088)",
+    "owner_group": "O-NET s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "10 Gbps backbone. Cenníky publikované: NMNV02A (business), REG01A (residential), AIR01A (wireless), IPTV.",
+    "tariffs": [
+      {"tariff_name": "Optic Town 50", "tariff_category": "internet", "price_raw": "11,00 € / mes.", "monthly_price_eur": 11.00, "speed_raw": "50/20 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 20, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.internetnmnv.sk/", "raw_excerpt": "Optic Town 50 50/20 Mbps €11, 24m viazanosť (search snippet)"},
+      {"tariff_name": "Optic Town 100", "tariff_category": "internet", "price_raw": "15,00 € / mes.", "monthly_price_eur": 15.00, "speed_raw": "100/20 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 20, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.internetnmnv.sk/", "raw_excerpt": "Optic Town 100 100/20 Mbps €15"},
+      {"tariff_name": "Optic Town 1000", "tariff_category": "internet", "price_raw": "27,00 € / mes.", "monthly_price_eur": 27.00, "speed_raw": "1000/200 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 200, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.internetnmnv.sk/", "raw_excerpt": "Optic Town 1000 1000/200 Mbps €27"},
+      {"tariff_name": "Starter (IPTV)", "tariff_category": "tv_only", "price_raw": "8,70 € / mes.", "monthly_price_eur": 8.70, "includes_tv": true, "included_services": ["111 TV kanálov, 115 rádio staníc, 7-dňový archív"], "technology": "IPTV", "source_url": "https://www.internetnmnv.sk/", "raw_excerpt": "Starter Package €8.70, 111 TV + 115 rádio, 7-day playback"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 84,
+    "operator_name": "IMAFEX, spol. s r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.imafex.sk/",
+    "urls_tried": [
+      {"url": "https://www.imafex.sk/produkty/internet/", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Liptovský Mikuláš (Belopotockého 4253/4), Banská Bystrica, Ružomberok",
+    "owner_group": "IMAFEX spol. s r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Pôsobí 25+ rokov. VoIP telefonia 20+ rokov. IPTV 15+ rokov. Zriadenie 39€ pre 24M zmluvy.",
+    "tariffs": [
+      {"tariff_name": "IMAFiber S+ 300", "tariff_category": "internet", "price_raw": "11,50 € / mes.", "monthly_price_eur": 11.50, "speed_raw": "300/150 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 150, "is_unlimited_data": true, "includes_tv": false, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.imafex.sk/produkty/internet/", "raw_excerpt": "IMAFiber S+ 300/150 Mbps €11.50, 24m, zriadenie €39"},
+      {"tariff_name": "IMAFiber M+ 550", "tariff_category": "internet", "price_raw": "14,50 € / mes.", "monthly_price_eur": 14.50, "speed_raw": "550/275 Mbps", "speed_down_mbps": 550, "speed_up_mbps": 275, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.imafex.sk/produkty/internet/", "raw_excerpt": "IMAFiber M+ 550/275 €14.50"},
+      {"tariff_name": "IMAFiber L+ 850", "tariff_category": "internet", "price_raw": "16,50 € / mes.", "monthly_price_eur": 16.50, "speed_raw": "850/425 Mbps", "speed_down_mbps": 850, "speed_up_mbps": 425, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.imafex.sk/produkty/internet/", "raw_excerpt": "IMAFiber L+ 850/425 €16.50"},
+      {"tariff_name": "IMAFiber XL 1Gbps", "tariff_category": "internet", "price_raw": "23,00 € / mes.", "monthly_price_eur": 23.00, "speed_raw": "1000/500 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 500, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.imafex.sk/produkty/internet/", "raw_excerpt": "IMAFiber XL 1Gbps 1000/500 €23.00"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 85,
+    "operator_name": "KABEL TELEKOM, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.kabeltelekom.sk/",
+    "urls_tried": [
+      {"url": "https://www.kabeltelekom.sk/kablovy-internet.php?id=8", "purpose": "cable_pricelist", "status": "ok"},
+      {"url": "https://www.kabeltelekom.sk/opticky-internet.php?id=9", "purpose": "optic_pricelist", "status": "linked only"}
+    ],
+    "region": "Lučenec, Rimavská Sobota, Levoča (nie DS)",
+    "owner_group": "KABEL TELEKOM s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Kabelový (EuroDOCSIS 3.0) + optický. Optické tarify v dokumente Tarifa FTTH 2025 optika.pdf, ale nezachytené na prekontorolovanej stránke.",
+    "tariffs": [
+      {"tariff_name": "LIGHT", "tariff_category": "internet", "price_raw": "11,30 € / mes.", "monthly_price_eur": 11.30, "speed_raw": "30/5 Mbps", "speed_down_mbps": 30, "speed_up_mbps": 5, "is_unlimited_data": true, "includes_tv": false, "technology": "CABLE/DOCSIS", "source_url": "https://www.kabeltelekom.sk/kablovy-internet.php?id=8", "raw_excerpt": "LIGHT 30/5 €11.30, EuroDOCSIS"},
+      {"tariff_name": "JUNIOR", "tariff_category": "internet", "price_raw": "14,60 € / mes.", "monthly_price_eur": 14.60, "speed_raw": "40/5 Mbps", "speed_down_mbps": 40, "speed_up_mbps": 5, "is_unlimited_data": true, "technology": "CABLE/DOCSIS", "source_url": "https://www.kabeltelekom.sk/kablovy-internet.php?id=8", "raw_excerpt": "JUNIOR 40/5 €14.60"},
+      {"tariff_name": "CLASSIC", "tariff_category": "internet", "price_raw": "17,60 € / mes.", "monthly_price_eur": 17.60, "speed_raw": "80/10 Mbps", "speed_down_mbps": 80, "speed_up_mbps": 10, "is_unlimited_data": true, "technology": "CABLE/DOCSIS", "source_url": "https://www.kabeltelekom.sk/kablovy-internet.php?id=8", "raw_excerpt": "CLASSIC 80/10 €17.60"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 86,
+    "operator_name": "PPNet s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "http://www.ppnetsala.sk/",
+    "urls_tried": [
+      {"url": "http://www.ppnetsala.sk/cennik", "purpose": "pricelist", "status": "TLS ERR_TLS_CERT_ALTNAME_INVALID"}
+    ],
+    "region": "Šaľa (Diakovce, Tešedíkovo, Kráľov Brod)",
+    "owner_group": "PPNet s.r.o.",
+    "has_tv_service": null,
+    "has_mobile_service": false,
+    "notes": "Web používa nesprávny TLS cert. Dostupnosť 80%, agregácia 1:3 a FUP na programoch. FAST/FASTEST programy po konzultácii. Presné tarify nezistené.",
+    "tariffs": [],
+    "bundles": []
+  },
+  {
+    "nr": 87,
+    "operator_name": "e -Net, s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.e-net.sk/",
+    "urls_tried": [
+      {"url": "https://www.e-net.sk/", "purpose": "homepage/pricelist", "status": "ok"}
+    ],
+    "region": "Senec, Galanta, Trnava, Dunajská Streda, Pezinok",
+    "owner_group": "e-Net s.r.o.",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "SuperTV + PREMIUMNET optika. PREMIUMNET 2500 má nesymetrickú rýchlosť 2500/1000.",
+    "tariffs": [
+      {"tariff_name": "PREMIUMNET 100", "tariff_category": "internet", "price_raw": "17,00 € / mes.", "monthly_price_eur": 17.00, "speed_raw": "100/100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 100, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.e-net.sk/", "raw_excerpt": "PREMIUMNET 100 €17 100/100, 24M"},
+      {"tariff_name": "PREMIUMNET 500", "tariff_category": "internet", "price_raw": "20,00 € / mes.", "monthly_price_eur": 20.00, "speed_raw": "500/500 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 500, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.e-net.sk/", "raw_excerpt": "PREMIUMNET 500 €20 500/500"},
+      {"tariff_name": "PREMIUMNET 1.000", "tariff_category": "internet", "price_raw": "23,00 € / mes.", "monthly_price_eur": 23.00, "speed_raw": "1000/1000 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 1000, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.e-net.sk/", "raw_excerpt": "PREMIUMNET 1000 €23 1000/1000"},
+      {"tariff_name": "PREMIUMNET 2.500", "tariff_category": "internet", "price_raw": "30,00 € / mes.", "monthly_price_eur": 30.00, "speed_raw": "2500/1000 Mbps", "speed_down_mbps": 2500, "speed_up_mbps": 1000, "is_unlimited_data": true, "binding_months": 24, "technology": "FTTH/OPTIC", "source_url": "https://www.e-net.sk/", "raw_excerpt": "PREMIUMNET 2500 €30 2500/1000"},
+      {"tariff_name": "SUPERNET 500", "tariff_category": "bundle", "price_raw": "29,26 € / mes. (promo 26,26 €)", "monthly_price_eur": 29.26, "promo_eur": 26.26, "promo_months": null, "speed_raw": "500 Mbps", "speed_down_mbps": 500, "includes_tv": true, "includes_calls": true, "technology": "FTTH/OPTIC", "source_url": "https://www.e-net.sk/", "raw_excerpt": "SUPERNET 500 500 Mb/s €29.26, promo €26.26, vrátane TV + telefón"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 88,
+    "operator_name": "kiki",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://www.kiki.sk/",
+    "urls_tried": [
+      {"url": "https://www.kiki.sk/internet", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Trenčiansky kraj (Bánovce, Ilava, Púchov, Trenčín, Dubnica n/V)",
+    "owner_group": "kiki internet",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "30 dní zadarmo trial. Pri prechode 1-3 mesiace zadarmo. Bez explicitnej viazanosti.",
+    "tariffs": [
+      {"tariff_name": "ŠTART (radio)", "tariff_category": "internet", "price_raw": "6,99 € / mes.", "monthly_price_eur": 6.99, "speed_raw": "5/1 Mbps", "speed_down_mbps": 5, "speed_up_mbps": 1, "is_unlimited_data": true, "technology": "FWA", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "ŠTART 5/1 €6.99"},
+      {"tariff_name": "KLASIK (radio)", "tariff_category": "internet", "price_raw": "10,99 € / mes.", "monthly_price_eur": 10.99, "speed_raw": "15/2 Mbps", "speed_down_mbps": 15, "speed_up_mbps": 2, "is_unlimited_data": true, "technology": "FWA", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "KLASIK 15/2 €10.99"},
+      {"tariff_name": "AKTIV (radio)", "tariff_category": "internet", "price_raw": "14,99 € / mes.", "monthly_price_eur": 14.99, "speed_raw": "25/4 Mbps", "speed_down_mbps": 25, "speed_up_mbps": 4, "is_unlimited_data": true, "technology": "FWA", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "AKTIV 25/4 €14.99"},
+      {"tariff_name": "MAXI (radio)", "tariff_category": "internet", "price_raw": "19,99 € / mes.", "monthly_price_eur": 19.99, "speed_raw": "60/6 Mbps", "speed_down_mbps": 60, "speed_up_mbps": 6, "is_unlimited_data": true, "technology": "FWA", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "MAXI 60/6 €19.99"},
+      {"tariff_name": "Optik M", "tariff_category": "internet", "price_raw": "13,99 € / mes.", "monthly_price_eur": 13.99, "speed_raw": "150/50 Mbps", "speed_down_mbps": 150, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "Optik M 150/50 €13.99"},
+      {"tariff_name": "Optik L", "tariff_category": "internet", "price_raw": "14,99 € / mes.", "monthly_price_eur": 14.99, "speed_raw": "300/100 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "Optik L 300/100 €14.99"},
+      {"tariff_name": "Optik XL", "tariff_category": "internet", "price_raw": "15,99 € / mes.", "monthly_price_eur": 15.99, "speed_raw": "500/200 Mbps", "speed_down_mbps": 500, "speed_up_mbps": 200, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "Optik XL 500/200 €15.99"},
+      {"tariff_name": "Optik XXL", "tariff_category": "internet", "price_raw": "17,99 € / mes.", "monthly_price_eur": 17.99, "speed_raw": "800/300 Mbps", "speed_down_mbps": 800, "speed_up_mbps": 300, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "Optik XXL 800/300 €17.99"},
+      {"tariff_name": "Optik S (P1)", "tariff_category": "internet", "price_raw": "10,99 € / mes.", "monthly_price_eur": 10.99, "speed_raw": "50/10 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 10, "is_unlimited_data": true, "technology": "FTTH/OPTIC", "source_url": "https://www.kiki.sk/internet", "raw_excerpt": "Optik S (P1) 50/10 €10.99"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 89,
+    "operator_name": "CHARINET Slovakia",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "ok",
+    "website_url": "https://charinet.sk/",
+    "urls_tried": [
+      {"url": "https://charinet.sk/internetove-baliky/pre-domacnost", "purpose": "pricelist", "status": "ok"}
+    ],
+    "region": "Ružomberok a okolité obce",
+    "owner_group": "CHARINET Slovakia s.r.o. (IČO 48036986)",
+    "has_tv_service": false,
+    "has_mobile_service": false,
+    "notes": "Bez FUP, dynamická agregácia. Tri rady: WiFi (bezdrôt), CITY FTTB, FIBER FTTH. Prvý mesiac zadarmo.",
+    "tariffs": [
+      {"tariff_name": "WIFI-XS", "tariff_category": "internet", "price_raw": "9,00 € / mes.", "monthly_price_eur": 9.00, "speed_raw": "10/2 Mbps", "speed_down_mbps": 10, "speed_up_mbps": 2, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-XS 10/2 €9"},
+      {"tariff_name": "WIFI-S", "tariff_category": "internet", "price_raw": "13,00 € / mes.", "monthly_price_eur": 13.00, "speed_raw": "15/5 Mbps", "speed_down_mbps": 15, "speed_up_mbps": 5, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-S 15/5 €13"},
+      {"tariff_name": "WIFI-M", "tariff_category": "internet", "price_raw": "15,00 € / mes.", "monthly_price_eur": 15.00, "speed_raw": "20/10 Mbps", "speed_down_mbps": 20, "speed_up_mbps": 10, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-M 20/10 €15"},
+      {"tariff_name": "WIFI-L", "tariff_category": "internet", "price_raw": "18,00 € / mes.", "monthly_price_eur": 18.00, "speed_raw": "40/20 Mbps", "speed_down_mbps": 40, "speed_up_mbps": 20, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-L 40/20 €18"},
+      {"tariff_name": "WIFI-XL", "tariff_category": "internet", "price_raw": "21,00 € / mes.", "monthly_price_eur": 21.00, "speed_raw": "60/30 Mbps", "speed_down_mbps": 60, "speed_up_mbps": 30, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-XL 60/30 €21"},
+      {"tariff_name": "WIFI-XXL", "tariff_category": "internet", "price_raw": "30,00 € / mes.", "monthly_price_eur": 30.00, "speed_raw": "100/50 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-XXL 100/50 €30"},
+      {"tariff_name": "WIFI-RAKETA", "tariff_category": "internet", "price_raw": "35,00 € / mes.", "monthly_price_eur": 35.00, "speed_raw": "300/50 Mbps", "speed_down_mbps": 300, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FWA/WiFi", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "WIFI-RAKETA 300/50 €35"},
+      {"tariff_name": "CITY-S", "tariff_category": "internet", "price_raw": "8,00 € / mes.", "monthly_price_eur": 8.00, "speed_raw": "50/50 Mbps", "speed_down_mbps": 50, "speed_up_mbps": 50, "is_unlimited_data": true, "technology": "FTTB", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "CITY-S 50/50 €8"},
+      {"tariff_name": "CITY-M", "tariff_category": "internet", "price_raw": "10,00 € / mes.", "monthly_price_eur": 10.00, "speed_raw": "100/100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FTTB", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "CITY-M 100/100 €10"},
+      {"tariff_name": "CITY-L", "tariff_category": "internet", "price_raw": "13,00 € / mes.", "monthly_price_eur": 13.00, "speed_raw": "350/350 Mbps", "speed_down_mbps": 350, "speed_up_mbps": 350, "is_unlimited_data": true, "technology": "FTTB", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "CITY-L 350/350 €13"},
+      {"tariff_name": "CITY-XL", "tariff_category": "internet", "price_raw": "16,00 € / mes.", "monthly_price_eur": 16.00, "speed_raw": "700/500 Mbps", "speed_down_mbps": 700, "speed_up_mbps": 500, "is_unlimited_data": true, "technology": "FTTB", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "CITY-XL 700/500 €16"},
+      {"tariff_name": "CITY-XXL", "tariff_category": "internet", "price_raw": "23,00 € / mes.", "monthly_price_eur": 23.00, "speed_raw": "1000/500 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 500, "is_unlimited_data": true, "technology": "FTTB", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "CITY-XXL 1000/500 €23"},
+      {"tariff_name": "FIBER-M", "tariff_category": "internet", "price_raw": "10,00 € / mes.", "monthly_price_eur": 10.00, "speed_raw": "100/100 Mbps", "speed_down_mbps": 100, "speed_up_mbps": 100, "is_unlimited_data": true, "technology": "FTTH", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "FIBER-M 100/100 €10"},
+      {"tariff_name": "FIBER-L", "tariff_category": "internet", "price_raw": "13,00 € / mes.", "monthly_price_eur": 13.00, "speed_raw": "350/350 Mbps", "speed_down_mbps": 350, "speed_up_mbps": 350, "is_unlimited_data": true, "technology": "FTTH", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "FIBER-L 350/350 €13"},
+      {"tariff_name": "FIBER-XL", "tariff_category": "internet", "price_raw": "16,00 € / mes.", "monthly_price_eur": 16.00, "speed_raw": "700/700 Mbps", "speed_down_mbps": 700, "speed_up_mbps": 700, "is_unlimited_data": true, "technology": "FTTH", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "FIBER-XL 700/700 €16"},
+      {"tariff_name": "FIBER-XXL", "tariff_category": "internet", "price_raw": "25,00 € / mes.", "monthly_price_eur": 25.00, "speed_raw": "1000/1000 Mbps", "speed_down_mbps": 1000, "speed_up_mbps": 1000, "is_unlimited_data": true, "technology": "FTTH", "source_url": "https://charinet.sk/internetove-baliky/pre-domacnost", "raw_excerpt": "FIBER-XXL 1000/1000 €25"}
+    ],
+    "bundles": []
+  },
+  {
+    "nr": 90,
+    "operator_name": "SkyNet Telecom s.r.o.",
+    "scraped_at": "2026-04-23T23:45:00Z",
+    "fetch_status": "partial",
+    "website_url": "https://skytel.sk/",
+    "urls_tried": [
+      {"url": "https://skytel.sk/", "purpose": "homepage", "status": "ok - no detailed tariffs"}
+    ],
+    "region": "Humenné (cable + FTTH)",
+    "owner_group": "SkyNet Telecom s.r.o. (IČO 46085955)",
+    "has_tv_service": true,
+    "has_mobile_service": false,
+    "notes": "Web popisný, konkrétne tariff rady nezverejnené verejne. Vstupná cena od 11,25€.",
+    "tariffs": [
+      {"tariff_name": "Optický internet (vstupná ponuka)", "tariff_category": "internet", "price_raw": "od 11,25 € / mes.", "monthly_price_eur": 11.25, "data_limit_raw": "neobmedzený", "is_unlimited_data": true, "includes_tv": false, "technology": "FTTH/OPTIC", "source_url": "https://skytel.sk/", "raw_excerpt": "od 11,25€ mesačne, stabilný a bezpečný, časovo aj dátovo neobmedzený"}
+    ],
+    "bundles": []
+  }
+]

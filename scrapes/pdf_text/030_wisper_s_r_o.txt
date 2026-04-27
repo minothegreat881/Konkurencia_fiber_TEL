@@ -1,0 +1,153 @@
+=== PDF: https://www.wisper.sk/sites/default/files/subory/wisper_cennik_internet_(od_1.1.2025).pdf ===
+Operator nr: 30
+Operator: Wisper s.r.o.
+Pages: 1
+
+--- Page 1 ---
+Cenník internetových služieb
+Cenník platný od 1.1.2025
+Optické pripojenie
+(1)
+Rýchlosť Zriadenie
+Program Cena
+Bonusy
+Download Upload 24 mes. 12 mes. bez pri 24 mes. viazanosti
+viazanosť viazanosť viazanosti
+Speed Mini 1 100 Mbit/s 50 Mbit/s 12,30 Eur 0 Eur 29 Eur 49 Eur Wifi router ZADARMO
+Speed Maxi 1 800 Mbit/s 100 Mbit/s 17,43 Eur 0 Eur 29 Eur 49 Eur Wifi router ZADARMO
+Dostupné v lokalite: Šaľa-Veča (všetky panelové domy / činžiaky, radové domy na Rímskej a Fraňa Kráľa)
+Optické pripojenie
+(2)
+Rýchlosť Zriadenie
+Program Cena
+Bonusy
+Download Upload 24 mes. 12 mes. bez pri 24 mes. viazanosti
+viazanosť viazanosť viazanosti
+Speed Mini 2 100 Mbit/s 50 Mbit/s 17,43 Eur 0 Eur 29 Eur 99 Eur Wifi router ZADARMO
+Speed Maxi 2 300 Mbit/s 100 Mbit/s 22,55 Eur 0 Eur 29 Eur 99 Eur Wifi router ZADARMO
+Dostupné v lokalite: Bešeňov, Branovo, Jatov, Malý Jatov, Kendereš, Nová Trstená, Poľný Kesov, Rúbaň, Strekov
+Optické pripojenie
+(3)
+Rýchlosť Zriadenie
+Program Cena
+Bonusy
+Download Upload 24 mes. 12 mes. bez pri 24 mes. viazanosti
+viazanosť viazanosť viazanosti
+Speed Mini 3 300 Mbit/s 50 Mbit/s 17,43 Eur 0 Eur 29 Eur 99 Eur Wifi router ZADARMO
+Speed Maxi 3 1000 Mbit/s 100 Mbit/s 22,55 Eur 0 Eur 29 Eur 99 Eur Wifi router ZADARMO
+Dostupné v lokalite: Andovce, Hurbanovo, Pribeta
+5G pripojenie
+Rýchlosť Zriadenie
+Program Cena
+Bonusy
+Download Upload 2
+vi
+4
+az
+m
+an
+e
+o
+s
+s
+.
+ť
+1
+vi
+2
+az
+m
+an
+e
+o
+s
+s
+.
+ť via
+b
+za
+e
+n
+z
+o sti
+pri 24 mes. viazanosti
+5G Mini 10 Mbit/s 1 Mbit/s 12,30 Eur 49 Eur 79 Eur 99 Eur Wifi router ZADARMO
+5G Ideal 20 Mbit/s 2 Mbit/s 17,43 Eur 0 Eur 49 Eur 99 Eur Wifi router ZADARMO
+5G Maxi 30 Mbit/s 3 Mbit/s 22,55 Eur 0 Eur 49 Eur 99 Eur Wifi router ZADARMO
+Cenník ostatných poplatkov
+Služba Cena s DPH
+Prevádzka verejnej statickej IP adresy 4 € / mesačne
+Zaslanie upomienky z dôvodu neuhradenia faktúr 5 € / jednorázovo
+Aktivácia z dôvodu neuhradenia faktúr 10 € / jednorázovo
+Prekládka služby 50 € / jednorázovo
+Wi-Fi router (vrátane konfigurácie a inštalácie) 30 € / jednorázovo
+Výjazd technika pri neoprávnenej reklamácií 20 € / jednorázovo
+Inštalačné a servisné práce u zákazníka 15 € / každá začatá ½ hod.
+Cestovné náklady 1 € / km
+Porušenie všeobecných podmienok 200 € / jednorázovo
+Zriadenie optického pripojenia zahŕňa zavedenie káblového vedenia do bytu/domu alebo priestoru účastníka a jeho ukončenie
+pri jednom počítači alebo routery, nastavenie sieťového pripojenia na počítači, aktiváciu pripojenia v systéme poskytovateľa. V
+cene nie je zahrnutý kábel pre vedenie v byte/priestore zákazníka, inštalačné práce v byte/priestore zákazníka, sieťová karta ani
+jej inštalácia.
+Zriadenie 5G pripojenia zahŕňa montáž prijímacieho rádiového zariadenia bezdrôtovej technológie pre pripojenie sieti, zvedenie
+káblového vedenia do objektu bez lištovania, nastavenie sieťového pripojenia na počítači, a aktiváciu pripojenia
+v systéme poskytovateľa. V cene nie je zahrnutá konzola pre uchytenie zariadenia ani jej montáž, lištovacie práce, sieťová
+karta ani jej inštalácia. Prijímacie zariadenie je majetkom poskytovateľa a je užívateľovi zapožičané na dobu trvania zmluvy.
+Wisper s.r.o., Jánošíkova 10, 940 78 Nové Zámky Cenník internetových služieb a ostatných poplatkov
+tel.č.: 0905 869 560 e-mail: wisper@wisper.sk
+
+
+=== EXTRACTED TABLES ===
+
+Table p.1 #1:
+Program | Rýchlosť |  | Cena | Zriadenie |  |  | Bonusy
+pri 24 mes. viazanosti
+ | Download | Upload |  | 24 mes.
+viazanosť | 12 mes.
+viazanosť | bez
+viazanosti | 
+Speed Mini 1 | 100 Mbit/s | 50 Mbit/s | 12,30 Eur | 0 Eur | 29 Eur | 49 Eur | Wifi router ZADARMO
+Speed Maxi 1 | 800 Mbit/s | 100 Mbit/s | 17,43 Eur | 0 Eur | 29 Eur | 49 Eur | Wifi router ZADARMO
+
+Table p.1 #2:
+Program | Rýchlosť |  | Cena | Zriadenie |  |  | Bonusy
+pri 24 mes. viazanosti
+ | Download | Upload |  | 24 mes.
+viazanosť | 12 mes.
+viazanosť | bez
+viazanosti | 
+Speed Mini 2 | 100 Mbit/s | 50 Mbit/s | 17,43 Eur | 0 Eur | 29 Eur | 99 Eur | Wifi router ZADARMO
+Speed Maxi 2 | 300 Mbit/s | 100 Mbit/s | 22,55 Eur | 0 Eur | 29 Eur | 99 Eur | Wifi router ZADARMO
+
+Table p.1 #3:
+Program | Rýchlosť |  | Cena | Zriadenie |  |  | Bonusy
+pri 24 mes. viazanosti
+ | Download | Upload |  | 24 mes.
+viazanosť | 12 mes.
+viazanosť | bez
+viazanosti | 
+Speed Mini 3 | 300 Mbit/s | 50 Mbit/s | 17,43 Eur | 0 Eur | 29 Eur | 99 Eur | Wifi router ZADARMO
+Speed Maxi 3 | 1000 Mbit/s | 100 Mbit/s | 22,55 Eur | 0 Eur | 29 Eur | 99 Eur | Wifi router ZADARMO
+
+Table p.1 #4:
+Program | Rýchlosť |  | Cena | Zriadenie |  |  | Bonusy
+pri 24 mes. viazanosti
+ | Download | Upload |  | 24 mes.
+viazanosť | 12 mes.
+viazanosť | bez
+viazanosti | 
+5G Mini | 10 Mbit/s | 1 Mbit/s | 12,30 Eur | 49 Eur | 79 Eur | 99 Eur | Wifi router ZADARMO
+5G Ideal | 20 Mbit/s | 2 Mbit/s | 17,43 Eur | 0 Eur | 49 Eur | 99 Eur | Wifi router ZADARMO
+5G Maxi | 30 Mbit/s | 3 Mbit/s | 22,55 Eur | 0 Eur | 49 Eur | 99 Eur | Wifi router ZADARMO
+
+Table p.1 #5:
+Služba | Cena s DPH
+Prevádzka verejnej statickej IP adresy | 4 € / mesačne
+Zaslanie upomienky z dôvodu neuhradenia faktúr | 5 € / jednorázovo
+Aktivácia z dôvodu neuhradenia faktúr | 10 € / jednorázovo
+Prekládka služby | 50 € / jednorázovo
+Wi-Fi router (vrátane konfigurácie a inštalácie) | 30 € / jednorázovo
+Výjazd technika pri neoprávnenej reklamácií | 20 € / jednorázovo
+Inštalačné a servisné práce u zákazníka | 15 € / každá začatá ½ hod.
+Cestovné náklady | 1 € / km
+Porušenie všeobecných podmienok | 200 € / jednorázovo

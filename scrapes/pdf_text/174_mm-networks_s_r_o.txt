@@ -1,0 +1,133 @@
+=== PDF: https://www.2mnet.sk/data/cennik-internet.pdf ===
+Operator nr: 174
+Operator: MM-Networks s.r.o.
+Pages: 5
+
+--- Page 1 ---
+Podrobný Cenník INTERNET
+Služby
+FIBER-Start 2022 - Rýchlosť Download: 60Mbit/s , Upload 20Mbit/s
+Agregácia 1:10, ,cena 24 mes . viazanosť : 11 Eur, cena bez viazanosti 20Eur/mes
+FIBER Home 2022- Rýchlosť Download: 100Mbit/s , Upload 30Mbit/s
+Agregácia 1:10, ,cena 24 mes . viazanosť : 13 Eur, cena bez viazanosti 22Eur/mes
+*FIBER Standard 2022 - Rýchlosť Download: 400Mbit/s , Upload 100Mbit/s
+Agregácia 1:10, cena 24 mes. viazanosti : 16Eur, cena bez viazanosti 30Eur/mes
+*FIBER-Profesional 2022 - Rýchlosť Download: 800Mbit/s , Upload 200Mbit/s
+Agregácia 1:10, cena 24 mes. viazanosti : 22 Eur, cena bez viazanosti 35 Eur/mes
+*FIBER-Power 2022 - Rýchlosť Download: 1000Mbit/s , Upload 300Mbit/s
+Agregácia 1:10, cena 24 mes. viazanosti : 27 Eur, cena bez viazanosti 40 Eur/mes
+**Wifi NET: 5GAC – 15/2 - Rýchlosť Download: 15Mbit/s , Upload 1Mbit/s
+Agregácia 1:30, cena 18 mes. viazanosti : 10 Eur, cena bez viazanosti 18 Eur/mes
+* Platí pre lokality a obce s Optickou infraštruktúrou a GPON/ xPON technológiou.
+Ako aj bytove domy s aktívnou Optickou sieťou „10G technológiou“ V inom prípade môžu byť
+dosahované rýchlosti nižšie. Bližšie info na HOTLINE tel. čísle.
+** Platí pre lokalitu s AC technológiou
+MM Networks s.r.o. , Krivianska 8/503 , 08271 Lipany, HOTLINE 0800 727 222
+
+--- Page 2 ---
+Zriadenie / Aktivácia služby
+Aktivácia FIBER/WIFI Paušál viazanosť 24 mes - 1Eur / jednorazovo.
+Aktivácia FIBER bez viazanosti - 41Eur / jednorazovo.
+Aktivácia WIFI bez viazanosti - 21Eur / jednorazovo
+Zriadenie FIBER pripojenia GPON - 30Eur / *1Eur jednorazovo.
+Zriadenie FIBER pripojenia ETH - 25Eur /* 1Eur jednorazovo
+Zriadenie Wifi pripojenia - 40Eur / *1 jednorazovo
+Zriadenie / Štandardná inštalácia :
+Jedna sa o cenu za štandardnú inštaláciu – zriadenie prípojky našim technikom. Neobsahuje cenu potrebného HW
+pre využívanie služieb.
+FIBER : Štandardné technické riešenie: opticky kábel uložený v chráničke v zemi pripadne výdušné vedenie v maximálnej
+dĺžke 30 m ukončeného optickou zásuvkou v interiéri, doplnkové vedenie metalického rozvodu v dĺžke max 5m. 1x prieraz
+stenou do 40cm /8mm priemer. V cene riešenia nie je inštalácia kabeláže do líšt v byte účastníka. V cene riešenia nie vykop
+pripadne kotvenie vzdušného vedenia na doplnkové podperné body.
+WiFi : Inštalácia Klientskej jednotky v exteriéry vrátane 1ks konzoly, 10m kabeláže po napájač v interiéri. 1x prieraz stenou
+do 40cm /8mm priemer . V cene riešenia nie je inštalácia kabeláže do líšt v byte účastníka.
+-Ceny inštalačných a aktivačných poplatkov sa môžu upravovať podľa aktuálnych akciových ponúk Firmy MM-Networks
+s.r.o. napr. AKCIA zriadenie za 1Eur . Jedná sa o zmeny cien týkajúcich sa napr. klientov podpisujúcich viazanosť 24 a viac
+mes pri prechode od iných operátorov
+- Pre zdravotne postihnuté osoby s preukazom ZTP a študentov poskytujeme zľavu 20% z ceny mesačných poplatkov za
+služby.
+- V prípade ukončenia využívania služieb po skončení zmluvných viazanosti je potrebné nainštalované technológie odovzdať
+v sídle spoločnosti v adekvátnej kondícii. V prípade poškodenia vrátených zariadení si vyhradzujeme právo na náhradu škody
+až do 100% hodnoty veci.
+- Pri typoch poškodenia zariadení na ktoré sa nevzťahuje záruka „poškodenia prepätím, rozbitie ,živel“ je klient povinný
+v čase viazanosti uhradiť poskytovateľovi finančnú náhradu za výmenu nového zariadenia.
+- V prípade ponechania si zariadení po skončení viazanosti /zmluvným ukončením vzťahov/ má klient možnosť odkúpenia
+zariadenia za zostatkovú hodnotu: Wifi jednotka – 5 Eur , GPON jednotka – 10Eur
+- V prípade nedodržania viazanosti je klient povinný uhradiť plnú cenu zriadenia a aktivácie bez viazanosti.
+MM Networks s.r.o. , Krivianska 8/503 , 08271 Lipany, HOTLINE 0800 727 222
+
+--- Page 3 ---
+Ceny najmú koncové zariadení potrebných pre prevádzku služieb
+Služby FTTH
+*ONU Raisecom + Wifi router podľa ponuky - 2Eur/ mes
+*ONU Raisecom s Integrovanou Wifi - 2Eur/ mes
+*ONU Huawei + Wifi router podľa ponuky - 2Eur/ mes
+*ONU Huawei s Integrovanou Wifi - 2Eur/ mes
+Služby WiFi
+* CPE - UBNT airmax 5Ghz AC - 2Eur/ mes
+*Nevyhnutné zariadenie pre ukončenie domácej optickej prípojky na FTTH pripojení.
+-Zákazník má nárok na bezplatnú výmenu ONU po 5 rokoch platenia nájmu. Na zariadenie v nájme sa vzťahuje záruka počas
+celej doby nájmu. Na poškodenia zariadenia prepätím, nesprávnym používaním , pripadne fyzické poškodenia sa záruka
+nevzťahuje.
+Ceny koncových zariadení /iný HW
+Router TP-Link C6 AC1200 - 49 Eur
+Router Mikrotik hAP ac2, RBD52G-5HacD2HnD-TC – 89Eur
+Mikrotik Hex S, RB760iGS – 80Eur
+GPON ONU Raisecom ISCOM HT803G W/4xGLAN,VOIP,integrovany router/– 67Eur
+GPON ONU Raisecom ISCOM HT803G 1GE /1port/ - 29 Eur
+GPON ONU HUAWEI HUAWEI EG8145V5 / 4xGLAN,VOIP,integrovany router / – 75Eur
+GPON ONU HUAWEI HUAWEI HG8310M /1x GLAN/ – 25Eur
+SWITCH nemanažovateľny 5 port OEM – 16Eur
+MM Networks s.r.o. , Krivianska 8/503 , 08271 Lipany, HOTLINE 0800 727 222
+
+--- Page 4 ---
+Ceny inštalačného materiálu
+UTP – kábel - 0,40 Eur/m
+FTP – kábel - 0,60 Eur/ m
+SPOJKA RJ45 - 2,60 Eur/ks
+Konektor RJ 45 - 0,40 Eur/ m
+Lišta 12mm pre ETH kábel – 0,60 Eur/m
+Mikrotrubička HDPE 7/3,5 mm – 0,40Eur /m
+Mikrotrubička HDPE 12/8 mm – 0,60 Eur/m
+Spojka HDPE 7mm – 2,9 Eur/ ks
+Spojka HDPE 12mm – 4,20 Eur/ ks
+2vl – optický zväzok Airbreeze 0,9mm – 0,54 Eur/m
+Iné poplatky / Služby
+Inštalácia/ konfigurácia koncového zariadenia : 1 zariadenie - 10Eur/ Jednorazovo/*
+Montáž inštalačnej lišty mikrotrubičky /UTP /FTP kábla na stenu – 2Eur /m
+Inštalácia optického kábla - zafúknutie do mikrotrubičky – 0,50Eur /m
+Inštalácia optického kábla - vzdušný preves – 0,30Eur /m
+Uloženie chráničky zem - ručný / strojný vykop - 6Eur/m **
+Opticky zvar 1vl /oprava/ - 15Eur/ks
+Konektorovanie UTP/FTP kábla – 2Eur
+Verejná IP adresa - 10Eur/mesiac
+Reinštalácia PC /odvírenie PC/záchrana dát - 12Eur/hod
+Pozastavenie/prerušenie služby - 15Eur / Jednorázovo
+Znovu obnovenie služby - 15Eur/ Jednorázovo
+Servis /neoprávnená reklamácia poruchy / - 20 Eur /výjazd + každa začatá hodina 15Eur
+E-mailová schránka – 0Eur
+*Vlastné zariadenie zákazníka
+MM Networks s.r.o. , Krivianska 8/503 , 08271 Lipany, HOTLINE 0800 727 222
+
+--- Page 5 ---
+-Vyššie uvedené ceny platia pre našich zákazníkov / zákazníkov s objednávkou na prípojku a služby od našej spoločnosti.
+- Pre zdravotne postihnuté osoby s preukazom ZTP a študentov poskytujeme zľavu 20% z ceny mesačných poplatkov za
+služby.
+- V prípade ukončenia využívania služieb po skončení zmluvných viazanosti je potrebné nainštalované technológie odovzdať
+v sídle spoločnosti v adekvátnej kondícii. V prípade poškodenia vrátených zariadení si vyhradzujeme právo na náhradu škody
+až do 100% hodnoty veci.
+- Pri typoch poškodenia zariadení na ktoré sa nevzťahuje záruka „poškodenia prepätím, rozbitie ,živel“ je klient povinný
+v čase viazanosti uhradiť poskytovateľovi finančnú náhradu za výmenu nového zariadenia.
+- V prípade ponechania si zariadení po skončení viazanosti /zmluvným ukončením vzťahov/ má klient možnosť odkúpenia
+zariadenia za zostatkovú hodnotu: Wifi jednotka – 5 Eur , GPON jednotka – 10Eur
+- V prípade nedodržania viazanosti je klient povinný uhradiť plnú cenu zriadenia a aktivácie bez viazanosti.
+Všetky ceny v tomto cenníku sú uvádzane s DPH. Pri aktuálnej sadzbe DPH 20%
+V Lipanoch : 1.8.2022 Platný od : 1.9.2022
+MM Networks s.r.o. , Krivianska 8/503 , 08271 Lipany, HOTLINE 0800 727 222
+
+
+=== EXTRACTED TABLES ===
+
+Table p.3 #1:
+GPON ONU HUAWEI HUAWEI HG8310M /1x GLAN/ – 25Eur
+SWITCH nemanažovateľny 5 port OEM – 16Eur

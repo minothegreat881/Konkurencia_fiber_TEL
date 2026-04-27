@@ -1,0 +1,661 @@
+=== PDF: https://www.radiolan.sk/dokumenty/tarifa_tvnet_5.pdf ===
+Operator nr: 53
+Operator: RadioLAN, spol. s r.o.
+Pages: 7
+
+--- Page 1 ---
+TARIFA BALÍČKOV INTERNETOVÉHO PRIPOJENIA A TELEVÍZIE
+SPOLOČNOSTI RADIOLAN, SPOL. S R.O.
+vydala spoločnosť RadioLAN, spol. s r.o., Záhradnícka 151, 821 08 Bratislava, IČO 35 892 641, IČ DPH SK2021847982
+platná od 01.08.2022
+ÚVODNÉ A VŠEOBECNÉ USTANOVENIA
+ÚVODNÉ USTANOVENIA
+1. Všetky ceny sú uvedené v EUR s DPH.
+2. Poskytované služby sú bez časových a dátových obmedzení, ak Zmluva alebo samotný účel služby neuvádza inak.
+3. Parametre služieb uvedené v tejto tarife sú maximálne parametre, ktorých hodnota môže kolísať v závislosti od zaťaženia
+siete.
+4. Maximálna prenosová rýchlosť je teoreticky dosiahnuteľná rýchlosť meraná na transportnej vrstve výlučne v sieti RadioLANu.
+Dosiahnutie tejto rýchlosti, spoločnosť RadioLAN koncovým užívateľom negarantuje; tým však nie sú dotknuté práva súvisiace
+s uplatnením prostriedkov nápravy.
+5. Dosiahnutie uvedených rýchlostí internetového prístupu je možné za bežných prevádzkových podmienok Siete (bez úplných
+alebo čiastočných výpadkov, vyplývajúcich z vopred nepredvídateľných a náhodných okolností dočasného charakteru mimo
+kontroly RadioLANu, ako aj plánovaných odstávok Služby internetového prístupu).
+6. Významné odchýlky od Maximálnej rýchlosti môžu na čas trvania významnej odchýlky obmedziť alebo znemožniť využívanie
+dátovo náročnejších obsahov.
+7. Uvedené charakteristiky a hodnoty jednotlivých druhov rýchlostí sú na strane Účastníka podmienené spôsobom a kvalitou
+pripojenia koncových zariadení, ich rýchlosťou, kvalitou a množstvom.
+8. Na kvalitatívne parametre Služby vplýva zaťaženosť serverov, na ktoré sa Účastník pripája, technické parametre zariadení a
+siete ako aj počet Účastníkov zapojených v danej lokalite; čím viac Účastníkov spolu používa šírku pásma v rovnakom časovom
+okamihu, tým je bežne dostupná rýchlosť nižšia.
+9. Poskytovateľ RadioLAN, spol. s r.o. neposkytuje „iné služby, než sú služby prístupu k internetu, ktoré sú optimalizované pre
+špecifický obsah, aplikácie alebo služby, alebo ich kombináciu“ v zmysle čl. 3, ods. 5 Nariadenia Európskeho parlamentu a Rady
+(EÚ) 2015/2120. Poskytovateľ svoje poskytované služby, v zmysle uvedeného Nariadenia, žiadnym spôsobom nereguluje.
+VŠEOBECNÉ USTANOVENIA K POSKYTOVANIU SLUŽBY BALÍČKA INTERNETOVÉHO PRIPOJENIA A TELEVÍZIE
+1. Zmena služby z vyššej cenovej kategórie na nižšiu nie je možná počas trvania obdobia viazanosti. Takáto zmena je možná vždy
+ku dňu konca doby viazanosti.
+2. Zmena v osobe užívateľa je možná maximálne jedenkrát počas celej doby pripojenia.
+3. Premiestnenie pripojenia je možné po vykonaní obhliadky na novej, účastníkom navrhovanej adrese, ktorá bola vyhodnotená
+ako úspešná s možnosťou pripojenia, t. j. s priamou viditeľnosťou na prístupový bod RadioLAN.
+3.1. Poskytovateľ môže zamietnuť účastníkovu žiadosť o premiestnenie pripojenia, na základe neúspešnej obhliadky.
+3.2. Pri premiestnení pripojenia je fakturovaný poplatok za:
+a) samotné premiestnenie vo výške poplatku, podľa tejto Tarify, za každú začatú hodinu,
+b) dopravné náklady,
+c) použitý inštalačný materiál,
+d) iné položky, riadne evidované a účastníkovi predložené formou preberacieho/servisného protokolu.
+4. V prípade neuhradenia vystavenej faktúry, ani po spoplatnenej upomienke, je predmetná služba odpojená, podľa
+Všeobecných podmienok, a jej opätovné pripojenie, ďalej aj „znovuzapojenie“, je spoplatnené podľa tejto Tarify.
+5. Na základe požiadavky zo strany účastníka môže poskytovateľ zaslať papierovú faktúru, nad rámec základnej úrovne
+rozpísaných faktúr (tzv. Rozpis platieb), ktorá je spoplatnená podľa tejto Tarify.
+6. V prípade vystavenia spoplatnenej upomienky z dôvodu neskorého, neúplného alebo vôbec nevykonaného uhradenia faktúry
+za poskytované služby, nie je v takejto spoplatnenej upomienke zaúčtované DPH.
+7. Na základe nahláseného nedostatku/poruchy u účastníka, ktoré nemôžu byť odstránené a napravené na diaľku, môže byť
+vykonaný servisný výjazd technického pracovníka za účelom odstránenia predmetného nedostatku.
+7.1. V prípade, že sa počas servisného výjazdu zistí, že predmetný nedostatok nebol spôsobený zavinením neodborného a /
+alebo neoprávneného zásahu zo strany účastníka, je tento servisný výjazd bezplatný.
+7.2. V prípade, že sa počas servisného výjazdu zistí, že predmetný nedostatok bol spôsobený zavinením neodborného a /
+alebo neoprávneného zásahu zo strany účastníka, je tento servisný výjazd spoplatnený podľa tejto Tarify.
+1
+
+--- Page 2 ---
+7.3. V prípade vykonania spoplatneného servisného výjazdu, podľa bodu 7. a 7.2. Všeobecných ustanovení k poskytovaniu
+služby balíčka internetového pripojenia a televízie tejto Tarify, je účastníkovi fakturovaný poplatok za:
+a) servisný výjazd na základe neoprávneného nahlásenia poruchy,
+b) dopravné náklady,
+c) použitý inštalačný materiál.
+8. Na základe požiadavky zo strany účastníka môže byť vykonaný servisný výjazd súvisiaci s demontážou zariadení, ktoré je
+účastník povinný vrátiť poskytovateľovi po zániku Zmluvy.
+8.1. Pri takomto servisnom výjazde sú zariadenia demontované z predmetného miesta pripojenia a následne sa považujú za
+riadne odovzdané poskytovateľovi.
+8.2. Pri demontáži zariadení je fakturovaný poplatok za:
+a) servisný výjazd za účelom demontáže zariadení,
+b) dopravné náklady.
+9. Výlučne na základe požiadavky zo strany účastníka môže byť vykonaný servisný výjazd, nesúvisiaci s poskytovanou službou,
+ktorý je spoplatnený podľa tejto Tarify.
+9.1. V prípade vykonania servisného výjazdu, podľa bodu 9. Všeobecných ustanovení k poskytovaniu služby balíčka
+internetového pripojenia a televízie tejto Tarify, je účastníkovi fakturovaný poplatok za:
+a) servisný výjazd nesúvisiaci s poskytovanou službou,
+b) dopravné náklady,
+c) použitý inštalačný materiál.
+10. Dopravné náklady sa počítajú na základe počtu prejazdených kilometrov z adresy najbližšieho výjazdového depa spoločnosti
+RadioLAN ku zákazníkovi a späť do toho istého depa.
+10.1. Naše výjazdové depá sa nachádzajú na adresách:
+a) Opletalova ulica 7102, 841 07 Bratislava - Devínska Nová Ves,
+b) Kračanská cesta 40, 929 01 Dunajská Streda,
+c) Hurbanova 664/20, 907 01 Myjava,
+d) Hlavná ulica 957/32, 951 35 Veľké Zálužie,
+e) Zlatovská 22, 911 05 Trenčín-Zlatovce
+10.2. Bližšie informácie nájdete na našom webovom sídle v sekcii Pobočky.
+11. Dokumenty, ktoré sú určené na podpísanie predmetnou oprávnenou osobou, doručujeme výlučne kuriérom. Takéto
+doručenie je spoplatnené podľa tejto Tarify jednorazovým poplatkom, ktorý zahŕňa aj spiatočnú cestu kuriéra.
+12. V prípade využitia ponuky s 24 mesačnou viazanosťou s ročnou platbou je potrebné služby uhradiť jednorazovým poplatkom
+na rok vopred, aj keď je v ponuke uvedený mesačný ekvivalent príslušného ročného poplatku.
+13. Doplnkové služby je možné objednať a využívať výlučne v rovnakom formáte platby, aký má poskytovaná služba
+internetového pripojenia, ku ktorej doplnková služba prislúcha.
+14. V rámci poskytovania jednej hlavnej služby, t. j. balíčka internetového pripojenia a televízie, je účastníkovi v cene hlavnej
+služby a jej zriadenia poskytnutý, t. j. zapožičaný do doby ukončenia poskytovania predmetnej služby, výlučne jeden STB.
+14.1. Účastník môže požiadať o ďalšie STB, ktoré mu môžu byť poskytnuté za príslušný jednorazový poplatok, podľa tejto
+Tarify. Uhradením jednorazového poplatku za ďalší STB si účastník tento STB riadne zakúpi.
+14.2. Maximálny možný počet STB v rámci poskytovania jednej hlavnej služby je počet 3, t. j. jeden v cene poskytovania hlavnej
+služby a v prípade záujmu účastníka najviac ďalšie dva STB.
+14.3. V prípade, že má účastník záujem o vyšší počet STB ako 3, je potrebné zriadiť ďalšiu hlavnú službu (služba samostatná
+televízia alebo balíček internetového pripojenia a televízie).
+14.4. Poskytovanie služieb na každom ďalšom STB je zároveň spoplatnené pravidelným poplatkom, podľa tejto Tarify.
+15. Služba je spojením dvoch elektronických služieb do jedného balíčka, ktorý je tak poskytovaný ako jedna služba za odplatu,
+podľa tejto Tarify.
+15.1. Televízia je v rámci balíčka poskytovaná v dvoch formátoch:
+a) formát TV Basic obsahuje viac ako 20 základných TV kanálov a viac ako 100 bonusových TV kanálov,
+b) formát TV Plus obsahuje viac ako 85 základných TV kanálov a viac ako 100 bonusových TV kanálov.
+15.2. Aktuálny zoznam základných a bonusových kanálov, a zoznam kanálov v rámci doplnkových balíkov (Filmový zážitok,
+Maďarský balík) nájdete na našom webovom sídle v sekcii Dokumenty a tarify (Aktuálny kanálový raster).
+15.3. Spoločnosť RadioLAN, spol. s r.o., ako Prevádzkovateľ služby televízia, negarantuje stálosť a nemennosť zoznamov
+kanálov, nakoľko tieto sa menia v závislosti od vykonaných zmien v týchto zoznamoch zo strany Poskytovateľa služby
+televízia, t. j. spoločnosť Antik Telecom, s.r.o.
+16. V prípade platby v hotovosti je vystavený administratívny poplatok, podľa tejto Tarify.
+2
+
+--- Page 3 ---
+PONUKA BALÍČKOV INTERNETOVÉHO PRIPOJENIA A TELEVÍZIE
+1. ZRIADENIE SLUŽBY
+TYP ZRIADENIA CENA S DPH
+Jednorazové zriadenie služby s 24 mesačnou viazanosťou, s ročnou platbou 99,00 €
+Jednorazové zriadenie služby s 24 mesačnou viazanosťou, s mesačnou platbou 99,00 €
+Jednorazové zriadenie služby s 12 mesačnou viazanosťou, s mesačnou platbou 139,00 €
+Jednorazové zriadenie služby bez viazanosti, s mesačnou platbou 149,00 €
+2. POPLATKY ZA ZLUŽBY S JEDNOTLIVÝMI VIAZANOSŤAMI A SPÔSOBMI PLATIEB
+A. SLUŽBY DOSTUPNÉ BEZDRÔTOVOU TECHNOLÓGIOU S TV BASIC
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+15 Mbps 165,60 €
++ TV Basic 16,30 € 18,80 € 21,30 €
+1,5 Mbps (13,80 €)
+20 Mbps 177,60 €
++ TV Basic 17,30 € 19,80 € 22,30 €
+2 Mbps (14,80 €)
+25 Mbps 189,60 €
++ TV Basic 18,30 € 20,80 € 23,30 €
+2,5 Mbps (15,80 €)
+30 Mbps 201,60 €
++ TV Basic 19,30 € 21,80 € 24,30 €
+3 Mbps (16,80 €)
+35 Mbps 213,60 €
++ TV Basic 20,30 € 22,80 € 25,30 €
+3,5 Mbps (17,80 €)
+40 Mbps 225,60 €
++ TV Basic 21,30 € 23,80 € 26,30 €
+4 Mbps (18,80 €)
+45 Mbps 237,60 €
++ TV Basic 22,30 € 24,80 € 27,30 €
+4,5 Mbps (19,80 €)
+50 Mbps 249,60 €
++ TV Basic 23,30 € 25,80 € 28,30 €
+5 Mbps (20,80 €)
+55 Mbps 261,60 €
++ TV Basic 24,30 € 26,80 € 29,30 €
+5,5 Mbps (21,80 €)
+60 Mbps 273,60 €
++ TV Basic 25,30 € 27,80 € 30,30 €
+6 Mbps (22,80 €)
+65 Mbps 285,60 €
++ TV Basic 26,30 € 28,80 € 31,30 €
+6,5 Mbps (23,80 €)
+90 Mbps 309,60 €
++ TV Basic 28,30 € 30,80 € 33,30 €
+9 Mbps (25,80 €)
+120 Mbps 333,60 €
++ TV Basic 30,30 € 32,80 € 35,30 €
+12 Mbps (27,80 €)
+155 Mbps 357,60 €
++ TV Basic 32,30 € 34,80 € 37,30 €
+15 Mbps (29,80 €)
+195 Mbps 381,60 €
++ TV Basic 34,30 € 36,80 € 39,30 €
+19 Mbps (31,80 €)
+240 Mbps 405,60 €
++ TV Basic 36,30 € 38,80 € 41,30 €
+24 Mbps (33,80 €)
+295 Mbps 429,60 €
++ TV Basic 38,30 € 40,80 € 43,30 €
+29 Mbps (35,80 €)
+355 Mbps 453,60 €
++ TV Basic 40,30 € 42,80 € 45,30 €
+35 Mbps (37,80 €)
+420 Mbps 477,60 €
++ TV Basic 42,30 € 44,80 € 47,30 €
+42 Mbps (39,80 €)
+500 Mbps 501,60 €
++ TV Basic 44,30 € 46,80 € 49,30 €
+50 Mbps (41,80 €)
+3
+
+--- Page 4 ---
+B. SLUŽBY DOSTUPNÉ BEZDRÔTOVOU TECHNOLÓGIOU S TV PLUS
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+15 Mbps 249,60 €
++ TV Plus 23,30 € 25,80 € 28,30 €
+1,5 Mbps (20,80 €)
+20 Mbps 261,60 €
++ TV Plus 24,30 € 26,80 € 29,30 €
+2 Mbps (21,80 €)
+25 Mbps 273,60 €
++ TV Plus 25,30 € 27,80 € 30,30 €
+2,5 Mbps (22,80 €)
+30 Mbps 285,60 €
++ TV Plus 26,30 € 28,80 € 31,30 €
+3 Mbps (23,80 €)
+35 Mbps 297,60 €
++ TV Plus 27,30 € 29,80 € 32,30 €
+3,5 Mbps (24,80 €)
+40 Mbps 309,60 €
++ TV Plus 28,30 € 30,80 € 33,30 €
+4 Mbps (25,80 €)
+45 Mbps 321,60 €
++ TV Plus 29,30 € 31,80 € 34,30 €
+4,5 Mbps (26,80 €)
+50 Mbps 333,60 €
++ TV Plus 30,30 € 32,80 € 35,30 €
+5 Mbps (27,80 €)
+55 Mbps 345,60 €
++ TV Plus 31,30 € 33,80 € 36,30 €
+5,5 Mbps (28,80 €)
+60 Mbps 357,60 €
++ TV Plus 32,30 € 34,80 € 37,30 €
+6 Mbps (29,80 €)
+65 Mbps 369,60 €
++ TV Plus 33,30 € 35,80 € 38,30 €
+6,5 Mbps (30,80 €)
+90 Mbps 393,60 €
++ TV Plus 35,30 € 37,80 € 40,30 €
+9 Mbps (32,80 €)
+120 Mbps 417,60 €
++ TV Plus 37,30 € 39,80 € 42,30 €
+12 Mbps (34,80 €)
+155 Mbps 441,60 €
++ TV Plus 39,30 € 41,80 € 44,30 €
+15 Mbps (36,80 €)
+195 Mbps 465,60 €
++ TV Plus 41,30 € 43,80 € 46,30 €
+19 Mbps (38,80 €)
+240 Mbps 489,60 €
++ TV Plus 43,30 € 45,80 € 48,30 €
+24 Mbps (40,80 €)
+295 Mbps 513,60 €
++ TV Plus 45,30 € 47,80 € 50,30 €
+29 Mbps (42,80 €)
+355 Mbps 537,60 €
++ TV Plus 47,30 € 49,80 € 52,30 €
+35 Mbps (44,80 €)
+420 Mbps 561,60 €
++ TV Plus 49,30 € 51,80 € 54,30 €
+42 Mbps (46,80 €)
+500 Mbps 585,60 €
++ TV Plus 51,30 € 53,80 € 56,30 €
+50 Mbps (48,80 €)
+4
+
+--- Page 5 ---
+C. SLUŽBY DOSTUPNÉ OPTICKÝM PRIPOJENÍM S TV BASIC
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+100 Mbps 165,60 €
++ TV Basic 16,30 € 18,80 € 21,30 €
+20 Mbps (13,80 €)
+200 Mbps 177,60 €
++ TV Basic 17,30 € 19,80 € 22,30 €
+40 Mbps (14,80 €)
+300 Mbps 189,60 €
++ TV Basic 18,30 € 20,80 € 23,30 €
+60 Mbps (15,80 €)
+400 Mbps 201,60 €
++ TV Basic 19,30 € 21,80 € 24,30 €
+80 Mbps (16,80 €)
+500 Mbps 213,60 €
++ TV Basic 20,30 € 22,80 € 25,30 €
+100 Mbps (17,80 €)
+600 Mbps 225,60 €
++ TV Basic 21,30 € 23,80 € 26,30 €
+120 Mbps (18,80 €)
+700 Mbps 237,60 €
++ TV Basic 22,30 € 24,80 € 27,30 €
+140 Mbps (19,80 €)
+800 Mbps 249,60 €
++ TV Basic 23,30 € 25,80 € 28,30 €
+160 Mbps (20,80 €)
+900 Mbps 261,60 €
++ TV Basic 24,30 € 26,80 € 29,30 €
+180 Mbps (21,80 €)
+1000 Mbps (1 Gbps) 273,60 €
++ TV Basic 25,30 € 27,80 € 30,30 €
+200 Mbps (22,80 €)
+D. SLUŽBY DOSTUPNÉ OPTICKÝM PRIPOJENÍM S TV PLUS
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+100 Mbps 249,60 €
++ TV Plus 23,30 € 25,80 € 28,30 €
+20 Mbps (20,80 €)
+200 Mbps 261,60 €
++ TV Plus 24,30 € 26,80 € 29,30 €
+40 Mbps (21,80 €)
+300 Mbps 273,60 €
++ TV Plus 25,30 € 27,80 € 30,30 €
+60 Mbps (22,80 €)
+400 Mbps 285,60 €
++ TV Plus 26,30 € 28,80 € 31,30 €
+80 Mbps (23,80 €)
+500 Mbps 297,60 €
++ TV Plus 27,30 € 29,80 € 32,30 €
+100 Mbps (24,80 €)
+600 Mbps 309,60 €
++ TV Plus 28,30 € 30,80 € 33,30 €
+120 Mbps (25,80 €)
+700 Mbps 321,60 €
++ TV Plus 29,30 € 31,80 € 34,30 €
+140 Mbps (26,80 €)
+800 Mbps 333,60 €
++ TV Plus 30,30 € 32,80 € 35,30 €
+160 Mbps (27,80 €)
+900 Mbps 345,60 €
++ TV Plus 31,30 € 33,80 € 36,30 €
+180 Mbps (28,80 €)
+1000 Mbps (1 Gbps) 357,60 €
++ TV Plus 32,30 € 34,80 € 37,30 €
+200 Mbps (29,80 €)
+5
+
+--- Page 6 ---
+E. SLUŽBY FIBERLAN DOSTUPNÉ HYBRIDNOU TECHNOLÓGIOU S TV BASIC
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+100 Mbps 165,60 €
++ TV Basic 16,30 € 18,80 € 21,30 €
+20 Mbps (13,80 €)
+200 Mbps 189,60 €
++ TV Basic 18,30 € 20,80 € 22,30 €
+40 Mbps (15,80 €)
+300 Mbps 213,60 €
++ TV Basic 20,30 € 22,80 € 25,30 €
+60 Mbps (17,80 €)
+400 Mbps 237,60 €
++ TV Basic 22,30 € 24,80 € 27,30 €
+80 Mbps (19,80 €)
+500 Mbps 261,60 €
++ TV Basic 24,30 € 26,80 € 29,30 €
+100 Mbps (21,80 €)
+F. SLUŽBY FIBERLAN DOSTUPNÉ HYBRIDNOU TECHNOLÓGIOU S TV PLUS
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+100 Mbps 249,60 €
++ TV Plus 23,30 € 25,80 € 28,30 €
+20 Mbps (20,80 €)
+200 Mbps 273,60 €
++ TV Plus 25,30 € 27,80 € 30,30 €
+40 Mbps (22,80 €)
+300 Mbps 297,60 €
++ TV Plus 27,30 € 29,80 € 32,30 €
+60 Mbps (24,80 €)
+400 Mbps 321,60 €
++ TV Plus 29,30 € 31,80 € 34,30 €
+80 Mbps (26,80 €)
+500 Mbps 345,60 €
++ TV Plus 31,30 € 33,80 € 36,30 €
+100 Mbps (28,80 €)
+G. SLUŽBY DOSTUPNÉ METALICKÝM PRIPOJENÍM S TV BASIC
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+Rezident 65 165,60 €
++ TV Basic 16,30 € 18,80 € 21,30 €
+65 Mbps / 6,5 Mbps (13,80 €)
+Rezident Optik 195 165,60 €
++ TV Basic 16,30 € 18,80 € 21,30 €
+195 Mbps / 19 Mbps (13,80 €)
+H. SLUŽBY DOSTUPNÉ METALICKÝM PRIPOJENÍM S TV PLUS
+ROČNÁ PLATBA MESAČNÁ PLATBA
+PARAMETRE SLUŽBY 24 MESAČNÁ 24 MESAČNÁ 12 MESAČNÁ BEZ
+VIAZANOSŤ VIAZANOSŤ VIAZANOSŤ VIAZANOSTI
+Rezident 65 249,60 €
++ TV Plus 23,30 € 25,80 € 28,30 €
+65 Mbps / 6,5 Mbps (20,80 €)
+Rezident Optik 195 249,60 €
++ TV Plus 23,30 € 25,80 € 28,30 €
+195 Mbps / 19 Mbps (20,80 €)
+3. DOPLNKOVÉ SLUŽBY
+DRUH SLUŽBY ROČNÁ PLATBA MESAČNÁ PLATBA
+Filmový zážitok 130,80 € 10,90 €
+Maďarský balík 24,00 € 2,00 €
+Ďalší STB 34,80 € 2,90 €
+Dynamická verejná IP adresa 36,00 € 3,00 €
+Pevná verejná IP adresa 72,00 € 6,00 €
+6
+
+--- Page 7 ---
+4. OSTATNÉ SLUŽBY
+NÁZOV SLUŽBY CENA S DPH
+Jednorazový poplatok za ďalší STB 99,00 €/ks
+Premiestnenie pripojenia 30,00 €/hod
+Zmena v osobe užívateľa 10,00 €
+Znovupripojenie 20,00 €
+Zasielanie základnej úrovne rozpísaných faktúr v papierovej forme Bezplatne
+Zaslanie faktúry nad rámec základnej úrovne rozpísaných faktúr v papierovej forme 2,00 €/ks
+Zasielanie elektronickej faktúry Bezplatne
+Zaslanie písomnosti 2,00 €/ks
+Zaslanie dokumentov na podpísanie 15,00 €/ks
+Vyhotovenie kópie zmluvy o pripojení 8,00 €/ks
+1. písomná upomienka 5,00 €
+2. písomná upomienka 10,00 €
+Administratívny poplatok 2,00 €
+Vyjadrenie k existencii sietí 36,00 €
+Servis pripojenia RadioLAN – v dôsledku nedostatku nezavineného účastníkom Bezplatne
+Servis pripojenia RadioLAN – v dôsledku nedostatku zavineného účastníkom 17,00 €/hod
+Servis nesúvisiaci s pripojením na vyžiadanie účastníka 30,00 €/hod
+Konzultácia k poskytovanej službe Deco P9 20,00 €
+Servisný výjazd súvisiaci s demontážou zariadení 30,00 €/hod
+Dopravné náklady (1 km) 0,30 €/km
+7
+
+
+=== EXTRACTED TABLES ===
+
+Table p.3 #1:
+ |  | 1. ZRIADENIE SLUŽBY |  |  |  | 
+ |  |  |  |  |  | 
+ | TYP ZRIADENIA |  |  |  | CENA S DPH | 
+ | Jednorazové zriadenie služby s 24 mesačnou viazanosťou, s ročnou platbou |  |  |  | 99,00 € | 
+ | Jednorazové zriadenie služby s 24 mesačnou viazanosťou, s mesačnou platbou |  |  |  | 99,00 € | 
+ | Jednorazové zriadenie služby s 12 mesačnou viazanosťou, s mesačnou platbou |  |  |  | 139,00 € | 
+ | Jednorazové zriadenie služby bez viazanosti, s mesačnou platbou |  |  |  | 149,00 € | 
+
+Table p.3 #2:
+ |  | A. SLUŽBY DOSTUPNÉ BEZDRÔTOVOU TECHNOLÓGIOU S TV BASIC |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 15 Mbps |  |  | + TV Basic |  | 165,60 € |  | 16,30 € |  |  | 18,80 € |  |  | 21,30 € |  | 
+ | 1,5 Mbps |  |  |  |  | (13,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 20 Mbps |  |  | + TV Basic |  | 177,60 € |  | 17,30 € |  |  | 19,80 € |  |  | 22,30 € |  | 
+ | 2 Mbps |  |  |  |  | (14,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 25 Mbps |  |  | + TV Basic |  | 189,60 € |  | 18,30 € |  |  | 20,80 € |  |  | 23,30 € |  | 
+ | 2,5 Mbps |  |  |  |  | (15,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 30 Mbps |  |  | + TV Basic |  | 201,60 € |  | 19,30 € |  |  | 21,80 € |  |  | 24,30 € |  | 
+ | 3 Mbps |  |  |  |  | (16,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 35 Mbps |  |  | + TV Basic |  | 213,60 € |  | 20,30 € |  |  | 22,80 € |  |  | 25,30 € |  | 
+ | 3,5 Mbps |  |  |  |  | (17,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 40 Mbps |  |  | + TV Basic |  | 225,60 € |  | 21,30 € |  |  | 23,80 € |  |  | 26,30 € |  | 
+ | 4 Mbps |  |  |  |  | (18,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 45 Mbps |  |  | + TV Basic |  | 237,60 € |  | 22,30 € |  |  | 24,80 € |  |  | 27,30 € |  | 
+ | 4,5 Mbps |  |  |  |  | (19,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 50 Mbps |  |  | + TV Basic |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 5 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 55 Mbps |  |  | + TV Basic |  | 261,60 € |  | 24,30 € |  |  | 26,80 € |  |  | 29,30 € |  | 
+ | 5,5 Mbps |  |  |  |  | (21,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 60 Mbps |  |  | + TV Basic |  | 273,60 € |  | 25,30 € |  |  | 27,80 € |  |  | 30,30 € |  | 
+ | 6 Mbps |  |  |  |  | (22,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 65 Mbps |  |  | + TV Basic |  | 285,60 € |  | 26,30 € |  |  | 28,80 € |  |  | 31,30 € |  | 
+ | 6,5 Mbps |  |  |  |  | (23,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 90 Mbps |  |  | + TV Basic |  | 309,60 € |  | 28,30 € |  |  | 30,80 € |  |  | 33,30 € |  | 
+ | 9 Mbps |  |  |  |  | (25,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 120 Mbps |  |  | + TV Basic |  | 333,60 € |  | 30,30 € |  |  | 32,80 € |  |  | 35,30 € |  | 
+ | 12 Mbps |  |  |  |  | (27,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 155 Mbps |  |  | + TV Basic |  | 357,60 € |  | 32,30 € |  |  | 34,80 € |  |  | 37,30 € |  | 
+ | 15 Mbps |  |  |  |  | (29,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 195 Mbps |  |  | + TV Basic |  | 381,60 € |  | 34,30 € |  |  | 36,80 € |  |  | 39,30 € |  | 
+ | 19 Mbps |  |  |  |  | (31,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 240 Mbps |  |  | + TV Basic |  | 405,60 € |  | 36,30 € |  |  | 38,80 € |  |  | 41,30 € |  | 
+ | 24 Mbps |  |  |  |  | (33,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 295 Mbps |  |  | + TV Basic |  | 429,60 € |  | 38,30 € |  |  | 40,80 € |  |  | 43,30 € |  | 
+ | 29 Mbps |  |  |  |  | (35,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 355 Mbps |  |  | + TV Basic |  | 453,60 € |  | 40,30 € |  |  | 42,80 € |  |  | 45,30 € |  | 
+ | 35 Mbps |  |  |  |  | (37,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 420 Mbps |  |  | + TV Basic |  | 477,60 € |  | 42,30 € |  |  | 44,80 € |  |  | 47,30 € |  | 
+ | 42 Mbps |  |  |  |  | (39,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Basic |  | 501,60 € |  | 44,30 € |  |  | 46,80 € |  |  | 49,30 € |  | 
+ | 50 Mbps |  |  |  |  | (41,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.4 #1:
+ |  | B. SLUŽBY DOSTUPNÉ BEZDRÔTOVOU TECHNOLÓGIOU S TV PLUS |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 15 Mbps |  |  | + TV Plus |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 1,5 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 20 Mbps |  |  | + TV Plus |  | 261,60 € |  | 24,30 € |  |  | 26,80 € |  |  | 29,30 € |  | 
+ | 2 Mbps |  |  |  |  | (21,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 25 Mbps |  |  | + TV Plus |  | 273,60 € |  | 25,30 € |  |  | 27,80 € |  |  | 30,30 € |  | 
+ | 2,5 Mbps |  |  |  |  | (22,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 30 Mbps |  |  | + TV Plus |  | 285,60 € |  | 26,30 € |  |  | 28,80 € |  |  | 31,30 € |  | 
+ | 3 Mbps |  |  |  |  | (23,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 35 Mbps |  |  | + TV Plus |  | 297,60 € |  | 27,30 € |  |  | 29,80 € |  |  | 32,30 € |  | 
+ | 3,5 Mbps |  |  |  |  | (24,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 40 Mbps |  |  | + TV Plus |  | 309,60 € |  | 28,30 € |  |  | 30,80 € |  |  | 33,30 € |  | 
+ | 4 Mbps |  |  |  |  | (25,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 45 Mbps |  |  | + TV Plus |  | 321,60 € |  | 29,30 € |  |  | 31,80 € |  |  | 34,30 € |  | 
+ | 4,5 Mbps |  |  |  |  | (26,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 50 Mbps |  |  | + TV Plus |  | 333,60 € |  | 30,30 € |  |  | 32,80 € |  |  | 35,30 € |  | 
+ | 5 Mbps |  |  |  |  | (27,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 55 Mbps |  |  | + TV Plus |  | 345,60 € |  | 31,30 € |  |  | 33,80 € |  |  | 36,30 € |  | 
+ | 5,5 Mbps |  |  |  |  | (28,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 60 Mbps |  |  | + TV Plus |  | 357,60 € |  | 32,30 € |  |  | 34,80 € |  |  | 37,30 € |  | 
+ | 6 Mbps |  |  |  |  | (29,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 65 Mbps |  |  | + TV Plus |  | 369,60 € |  | 33,30 € |  |  | 35,80 € |  |  | 38,30 € |  | 
+ | 6,5 Mbps |  |  |  |  | (30,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 90 Mbps |  |  | + TV Plus |  | 393,60 € |  | 35,30 € |  |  | 37,80 € |  |  | 40,30 € |  | 
+ | 9 Mbps |  |  |  |  | (32,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 120 Mbps |  |  | + TV Plus |  | 417,60 € |  | 37,30 € |  |  | 39,80 € |  |  | 42,30 € |  | 
+ | 12 Mbps |  |  |  |  | (34,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 155 Mbps |  |  | + TV Plus |  | 441,60 € |  | 39,30 € |  |  | 41,80 € |  |  | 44,30 € |  | 
+ | 15 Mbps |  |  |  |  | (36,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 195 Mbps |  |  | + TV Plus |  | 465,60 € |  | 41,30 € |  |  | 43,80 € |  |  | 46,30 € |  | 
+ | 19 Mbps |  |  |  |  | (38,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 240 Mbps |  |  | + TV Plus |  | 489,60 € |  | 43,30 € |  |  | 45,80 € |  |  | 48,30 € |  | 
+ | 24 Mbps |  |  |  |  | (40,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 295 Mbps |  |  | + TV Plus |  | 513,60 € |  | 45,30 € |  |  | 47,80 € |  |  | 50,30 € |  | 
+ | 29 Mbps |  |  |  |  | (42,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 355 Mbps |  |  | + TV Plus |  | 537,60 € |  | 47,30 € |  |  | 49,80 € |  |  | 52,30 € |  | 
+ | 35 Mbps |  |  |  |  | (44,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 420 Mbps |  |  | + TV Plus |  | 561,60 € |  | 49,30 € |  |  | 51,80 € |  |  | 54,30 € |  | 
+ | 42 Mbps |  |  |  |  | (46,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Plus |  | 585,60 € |  | 51,30 € |  |  | 53,80 € |  |  | 56,30 € |  | 
+ | 50 Mbps |  |  |  |  | (48,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.5 #1:
+ |  | C. SLUŽBY DOSTUPNÉ OPTICKÝM PRIPOJENÍM S TV BASIC |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 100 Mbps |  |  | + TV Basic |  | 165,60 € |  | 16,30 € |  |  | 18,80 € |  |  | 21,30 € |  | 
+ | 20 Mbps |  |  |  |  | (13,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 200 Mbps |  |  | + TV Basic |  | 177,60 € |  | 17,30 € |  |  | 19,80 € |  |  | 22,30 € |  | 
+ | 40 Mbps |  |  |  |  | (14,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 300 Mbps |  |  | + TV Basic |  | 189,60 € |  | 18,30 € |  |  | 20,80 € |  |  | 23,30 € |  | 
+ | 60 Mbps |  |  |  |  | (15,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 400 Mbps |  |  | + TV Basic |  | 201,60 € |  | 19,30 € |  |  | 21,80 € |  |  | 24,30 € |  | 
+ | 80 Mbps |  |  |  |  | (16,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Basic |  | 213,60 € |  | 20,30 € |  |  | 22,80 € |  |  | 25,30 € |  | 
+ | 100 Mbps |  |  |  |  | (17,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 600 Mbps |  |  | + TV Basic |  | 225,60 € |  | 21,30 € |  |  | 23,80 € |  |  | 26,30 € |  | 
+ | 120 Mbps |  |  |  |  | (18,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 700 Mbps |  |  | + TV Basic |  | 237,60 € |  | 22,30 € |  |  | 24,80 € |  |  | 27,30 € |  | 
+ | 140 Mbps |  |  |  |  | (19,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 800 Mbps |  |  | + TV Basic |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 160 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 900 Mbps |  |  | + TV Basic |  | 261,60 € |  | 24,30 € |  |  | 26,80 € |  |  | 29,30 € |  | 
+ | 180 Mbps |  |  |  |  | (21,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 1000 Mbps (1 Gbps) |  |  | + TV Basic |  | 273,60 € |  | 25,30 € |  |  | 27,80 € |  |  | 30,30 € |  | 
+ | 200 Mbps |  |  |  |  | (22,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.5 #2:
+ |  | D. SLUŽBY DOSTUPNÉ OPTICKÝM PRIPOJENÍM S TV PLUS |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 100 Mbps |  |  | + TV Plus |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 20 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 200 Mbps |  |  | + TV Plus |  | 261,60 € |  | 24,30 € |  |  | 26,80 € |  |  | 29,30 € |  | 
+ | 40 Mbps |  |  |  |  | (21,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 300 Mbps |  |  | + TV Plus |  | 273,60 € |  | 25,30 € |  |  | 27,80 € |  |  | 30,30 € |  | 
+ | 60 Mbps |  |  |  |  | (22,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 400 Mbps |  |  | + TV Plus |  | 285,60 € |  | 26,30 € |  |  | 28,80 € |  |  | 31,30 € |  | 
+ | 80 Mbps |  |  |  |  | (23,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Plus |  | 297,60 € |  | 27,30 € |  |  | 29,80 € |  |  | 32,30 € |  | 
+ | 100 Mbps |  |  |  |  | (24,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 600 Mbps |  |  | + TV Plus |  | 309,60 € |  | 28,30 € |  |  | 30,80 € |  |  | 33,30 € |  | 
+ | 120 Mbps |  |  |  |  | (25,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 700 Mbps |  |  | + TV Plus |  | 321,60 € |  | 29,30 € |  |  | 31,80 € |  |  | 34,30 € |  | 
+ | 140 Mbps |  |  |  |  | (26,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 800 Mbps |  |  | + TV Plus |  | 333,60 € |  | 30,30 € |  |  | 32,80 € |  |  | 35,30 € |  | 
+ | 160 Mbps |  |  |  |  | (27,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 900 Mbps |  |  | + TV Plus |  | 345,60 € |  | 31,30 € |  |  | 33,80 € |  |  | 36,30 € |  | 
+ | 180 Mbps |  |  |  |  | (28,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 1000 Mbps (1 Gbps) |  |  | + TV Plus |  | 357,60 € |  | 32,30 € |  |  | 34,80 € |  |  | 37,30 € |  | 
+ | 200 Mbps |  |  |  |  | (29,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.6 #1:
+ |  | E. SLUŽBY FIBERLAN DOSTUPNÉ HYBRIDNOU TECHNOLÓGIOU S TV BASIC |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 100 Mbps |  |  | + TV Basic |  | 165,60 € |  | 16,30 € |  |  | 18,80 € |  |  | 21,30 € |  | 
+ | 20 Mbps |  |  |  |  | (13,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 200 Mbps |  |  | + TV Basic |  | 189,60 € |  | 18,30 € |  |  | 20,80 € |  |  | 22,30 € |  | 
+ | 40 Mbps |  |  |  |  | (15,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 300 Mbps |  |  | + TV Basic |  | 213,60 € |  | 20,30 € |  |  | 22,80 € |  |  | 25,30 € |  | 
+ | 60 Mbps |  |  |  |  | (17,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 400 Mbps |  |  | + TV Basic |  | 237,60 € |  | 22,30 € |  |  | 24,80 € |  |  | 27,30 € |  | 
+ | 80 Mbps |  |  |  |  | (19,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Basic |  | 261,60 € |  | 24,30 € |  |  | 26,80 € |  |  | 29,30 € |  | 
+ | 100 Mbps |  |  |  |  | (21,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.6 #2:
+ |  | F. SLUŽBY FIBERLAN DOSTUPNÉ HYBRIDNOU TECHNOLÓGIOU S TV PLUS |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | 100 Mbps |  |  | + TV Plus |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 20 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 200 Mbps |  |  | + TV Plus |  | 273,60 € |  | 25,30 € |  |  | 27,80 € |  |  | 30,30 € |  | 
+ | 40 Mbps |  |  |  |  | (22,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 300 Mbps |  |  | + TV Plus |  | 297,60 € |  | 27,30 € |  |  | 29,80 € |  |  | 32,30 € |  | 
+ | 60 Mbps |  |  |  |  | (24,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 400 Mbps |  |  | + TV Plus |  | 321,60 € |  | 29,30 € |  |  | 31,80 € |  |  | 34,30 € |  | 
+ | 80 Mbps |  |  |  |  | (26,80 €) |  |  |  |  |  |  |  |  |  | 
+ | 500 Mbps |  |  | + TV Plus |  | 345,60 € |  | 31,30 € |  |  | 33,80 € |  |  | 36,30 € |  | 
+ | 100 Mbps |  |  |  |  | (28,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.6 #3:
+ |  | G. SLUŽBY DOSTUPNÉ METALICKÝM PRIPOJENÍM S TV BASIC |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | Rezident 65 |  |  | + TV Basic |  | 165,60 € |  | 16,30 € |  |  | 18,80 € |  |  | 21,30 € |  | 
+ | 65 Mbps / 6,5 Mbps |  |  |  |  | (13,80 €) |  |  |  |  |  |  |  |  |  | 
+ | Rezident Optik 195 |  |  | + TV Basic |  | 165,60 € |  | 16,30 € |  |  | 18,80 € |  |  | 21,30 € |  | 
+ | 195 Mbps / 19 Mbps |  |  |  |  | (13,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.6 #4:
+ |  | H. SLUŽBY DOSTUPNÉ METALICKÝM PRIPOJENÍM S TV PLUS |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+PARAMETRE SLUŽBY |  |  |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  |  |  |  |  |  | 
+ |  |  |  |  |  | 24 MESAČNÁ |  |  | 24 MESAČNÁ |  |  | 12 MESAČNÁ |  |  | BEZ | 
+ |  |  |  |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSŤ |  |  | VIAZANOSTI | 
+ | Rezident 65 |  |  | + TV Plus |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 65 Mbps / 6,5 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+ | Rezident Optik 195 |  |  | + TV Plus |  | 249,60 € |  | 23,30 € |  |  | 25,80 € |  |  | 28,30 € |  | 
+ | 195 Mbps / 19 Mbps |  |  |  |  | (20,80 €) |  |  |  |  |  |  |  |  |  | 
+
+Table p.6 #5:
+ |  | 3. DOPLNKOVÉ SLUŽBY |  |  |  |  |  |  | 
+DRUH SLUŽBY |  |  |  | ROČNÁ PLATBA |  |  | MESAČNÁ PLATBA |  | 
+ | Filmový zážitok |  |  |  | 130,80 € |  |  | 10,90 € | 
+ | Maďarský balík |  |  |  | 24,00 € |  |  | 2,00 € | 
+ | Ďalší STB |  |  |  | 34,80 € |  |  | 2,90 € | 
+ | Dynamická verejná IP adresa |  |  |  | 36,00 € |  |  | 3,00 € | 
+ | Pevná verejná IP adresa |  |  |  | 72,00 € |  |  | 6,00 € | 
+
+Table p.7 #1:
+ |  | 4. OSTATNÉ SLUŽBY |  |  |  | 
+ | NÁZOV SLUŽBY |  |  |  | CENA S DPH | 
+ | Jednorazový poplatok za ďalší STB |  |  |  | 99,00 €/ks | 
+Premiestnenie pripojenia 30,00 €/hod |  |  |  |  |  | 
+ | Zmena v osobe užívateľa |  |  |  | 10,00 € | 
+Znovupripojenie 20,00 € |  |  |  |  |  | 
+ | Zasielanie základnej úrovne rozpísaných faktúr v papierovej forme |  |  |  | Bezplatne | 
+Zaslanie faktúry nad rámec základnej úrovne rozpísaných faktúr v papierovej forme 2,00 €/ks |  |  |  |  |  | 
+ | Zasielanie elektronickej faktúry |  |  |  | Bezplatne | 
+Zaslanie písomnosti 2,00 €/ks |  |  |  |  |  | 
+ | Zaslanie dokumentov na podpísanie |  |  |  | 15,00 €/ks | 
+Vyhotovenie kópie zmluvy o pripojení 8,00 €/ks |  |  |  |  |  | 
+ | 1. písomná upomienka |  |  |  | 5,00 € | 
+2. písomná upomienka 10,00 € |  |  |  |  |  | 
+ | Administratívny poplatok |  |  |  | 2,00 € | 
+Vyjadrenie k existencii sietí 36,00 € |  |  |  |  |  | 
+ | Servis pripojenia RadioLAN – v dôsledku nedostatku nezavineného účastníkom |  |  |  | Bezplatne | 
+Servis pripojenia RadioLAN – v dôsledku nedostatku zavineného účastníkom 17,00 €/hod |  |  |  |  |  | 
+ | Servis nesúvisiaci s pripojením na vyžiadanie účastníka |  |  |  | 30,00 €/hod | 
+Konzultácia k poskytovanej službe Deco P9 20,00 € |  |  |  |  |  | 
+ | Servisný výjazd súvisiaci s demontážou zariadení |  |  |  | 30,00 €/hod | 
+Dopravné náklady (1 km) 0,30 €/km |  |  |  |  |  | 

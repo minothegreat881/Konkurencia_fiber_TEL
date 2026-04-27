@@ -1,0 +1,24 @@
+[
+  {
+    "nr": 7,
+    "web_url": "https://www.upc.sk",
+    "region": "BA, KE, NR, ZA, BB, PO, TN, TT — káblová sieť cca v 80 mestách SR, prevažne urbánne zóny; DOCSIS 3.1 / HFC, lokálne až 2,5 Gbit/s",
+    "owner_group": "O2 Slovakia (e& PPF Telecom Group) — akvizícia oznámená 12/2025 za 95 mil. EUR; uzavretie očakávané H1/2026 po regulačnom schválení. Dovtedy formálne Liberty Global. Vodafone UPC zostalo len v CZ/HU/RO (2019), SK ostalo pod Liberty až do teraz.",
+    "has_fiber": "partial",
+    "has_tv": "yes",
+    "has_mobile": "no",
+    "has_convergence": "no",
+    "bundle_internet_tv_price": null,
+    "bundle_all_price": null,
+    "convergence_discount_eur": null,
+    "score_price_aggression": 5,
+    "score_product_quality": 4,
+    "score_convergence_threat": 4,
+    "score_regional_strength": 4,
+    "score_price_stability": 2,
+    "recommended_telekom_response": "Pripraviť retenčnú kampaň v UPC-pokrytých mestách (BA, KE, NR, ZA, BB, PO, TN, TT) — nový UPC portfólio 1 Gbit za 19.90 EUR je pod Telekom Extra (24.49 EUR) o 4.59 EUR/mes. Zvýrazniť Magio TV a Magenta 1 konvergenčnú zľavu, ktorú UPC zatiaľ nemá. Po uzavretí akvizície O2 (H1/2026) očakávať fixed-mobile konvergenčný balík O2+UPC — treba pripraviť protiofenzívu na Q3/2026. Segmentovať zákazníkov do 500 m od HFC uzla a proaktívne upgradovať na Optik/FTTH tam, kde je to technicky možné.",
+    "competitive_advantage": "Veľmi agresívna cena nového portfólia (1 Gbit za 19.90 EUR, 600 Mbit za 12.90 EUR) — zlacnenie rádu 30–40 % oproti starému portfóliu. Silné pokrytie v urbánnych lokalitách (cca 600 000 domácností, 80 miest). DOCSIS 3.1 + 2,5 Gbit ponuka v BA. TV silná ponuka (155+ kanálov MEGA, HBO MAX v cene). Po akvizícii O2 získa celoslovenskú fixnú stopu a otvorí sa konvergenčný tlak.",
+    "notes": "KRITICKÉ: nový portfólio od 02/2025 je strategické re-pricing — cenová agresivita vysoká. Od 07/2025 mierne cenové úpravy (+1 až 1.50 EUR/mes) inflačné, neničia nové portfólio. UPC zatiaľ samostatný fix-only hráč bez mobilu a bez konvergencie — po integrácii do O2 (2026) sa profil radikálne zmení na konvergenčného hráča (O2 Fér mobil + UPC fix + TV). Liberty Global kompletne opúšťa CEE. Bundle ceny Internet+TV nie sú verejné (dynamické podľa adresy). Score price_stability nízky kvôli nadchádzajúcej integrácii a prebrandovaniu.",
+    "research_status": "researched_2026-04-23"
+  }
+]
